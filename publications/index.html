@@ -28,7 +28,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:alt" content="The Flat model marked 1.78% of a solid rectangle and 60.26% of its striped counterpart as hair. Means across 103 synthetic portraits and three seeds.">
-<script type="application/ld+json">{"@type":"ProfilePage","mainEntity":{"@type":"Person","@id":"https://hanishkeloth.github.io/strandkit-research/publications/#author","name":"Hanish Keloth","url":"https://hanishkeloth.github.io/strandkit-research/publications/","sameAs":["https://github.com/hanishkeloth","https://www.linkedin.com/in/hanishkeloth/","https://x.com/hanishkeloth","https://huggingface.co/Hanish"]},"name":"Hanish Keloth · Computer vision research and publications","url":"https://hanishkeloth.github.io/strandkit-research/publications/","description":"Research by Hanish Keloth on CPU hair segmentation and occlusion. Read the StrandKit preprint, cite it and reproduce its results with public code and data.","hasPart":[{"@type":"ScholarlyArticle","name":"Hair mask refinement under occlusion","url":"https://hanishkeloth.github.io/strandkit-research/paper/"}],"@context":"https://schema.org"}</script>
+<script type="application/ld+json">{"@type":"ProfilePage","mainEntity":{"@type":"Person","@id":"https://hanishkeloth.github.io/strandkit-research/publications/#author","name":"Hanish Keloth","url":"https://hanishkeloth.github.io/strandkit-research/publications/","sameAs":["https://github.com/hanishkeloth","https://www.linkedin.com/in/hanishkeloth/","https://x.com/hanishkeloth","https://huggingface.co/Hanish"]},"name":"Hanish Keloth · Computer vision research and publications","url":"https://hanishkeloth.github.io/strandkit-research/publications/","description":"Research by Hanish Keloth on CPU hair segmentation and occlusion. Read the StrandKit preprint, cite it and reproduce its results with public code and data.","hasPart":[{"@id":"https://hanishkeloth.github.io/strandkit-research/paper/#article","@type":"ScholarlyArticle","name":"Hair mask refinement under occlusion","url":"https://hanishkeloth.github.io/strandkit-research/paper/","identifier":"10.5281/zenodo.25569109","sameAs":["https://doi.org/10.5281/zenodo.25569109","https://www.alphaxiv.org/abs/2612.hair-mask-refinement-occlusion"]}],"@context":"https://schema.org"}</script>
 <link rel="icon" href="../demo/mark.svg">
 <link rel="stylesheet" href="../paper/screen.css">
 <link rel="stylesheet" href="../demo/research.css">
@@ -42,7 +42,7 @@
 </section>
 <section id="strandkit"><div class="kicker">Technical preprint 01 · 23 December 2026</div>
 <h2><a class="title" href="../paper/">Hair mask refinement under occlusion</a></h2>
-<p class="profile">Hanish Keloth · StrandKit Research · <a href="https://doi.org/10.5281/zenodo.25569109">DOI 10.5281/zenodo.25569109</a></p>
+<p class="profile">Hanish Keloth · StrandKit Research · <a href="https://doi.org/10.5281/zenodo.25569109">DOI 10.5281/zenodo.25569109</a> · <a href="https://www.alphaxiv.org/abs/2612.hair-mask-refinement-occlusion">alphaXiv AI Track</a></p>
 <p>The study compares a CPU hair mask refiner with the base segmenter and tests nine training runs against eight opaque objects. It reports results on 20 earlier synthetic portraits and 103 additional portraits separately.</p>
 <p>In the additional set, average overlap with estimated hair masks rose from 0.8555 to 0.9005 with the original refiner. The same refiner also selected 86.7% of a dark rectangle as hair. Training on solid objects reduced some errors, but patterned objects remained difficult.</p>
 <p class="note">AI-assisted research. This work has not been peer reviewed. Real-camera performance remains unmeasured.</p>
@@ -50,9 +50,11 @@
 <a href="../film/brief.pdf">One-page brief</a><a href="../paper/citation.bib">BibTeX</a><a href="../paper/citation.ris">RIS</a></div>
 </section>
 <section><h2>Try the experiment</h2>
-<p>Use <a href="../#solid">a solid rectangle</a> and then <a href="../#stripes">a striped one</a> on portrait B070. Both links use the Flat model and seed 6217. Compare that single case with the full dataset.</p>
+<p>On <a href="../explore/#B070/box/Flat/6217/error">portrait B070</a>, adding stripes raised the share of the patch mislabeled as hair from 0.35% to 85.72%. On <a href="../explore/#B051/box/Flat/6217/error">portrait B051</a>, it fell from 6.14% to zero. Both examples use the Flat model and training seed 6217.</p>
+<p>Run the <a href="../#solid">solid</a> and <a href="../#stripes">striped</a> tests on B070 in your browser, or <a href="https://huggingface.co/spaces/Hanish/strandkit-mask-explorer">open the explorer on Hugging Face</a>.</p>
 <div class="download"><a href="../film/">Watch the film</a><a href="../explore/">Compare masks</a><a href="../data/">Dataset</a><a href="https://github.com/hanishkeloth/strandkit-research">Training code</a><a href="https://huggingface.co/Hanish/strandkit-hair-mask-refiner">Model weights</a></div>
-<p class="source">Try the <a href="https://huggingface.co/spaces/Hanish/strandkit-mask-explorer">Hugging Face Space</a> or discuss the experiment on <a href="https://www.linkedin.com/posts/hanishkeloth_computervision-opensource-ugcPost-7541498376337432576-l5f-/">LinkedIn</a> or <a href="https://x.com/hanishkeloth/status/2135733309405872241">X</a>.</p>
+<p class="source">Read the <a href="https://www.quora.com/profile/Hanish-Keloth-1/When-does-a-hair-mask-mistake-stripes-for-hair">illustrated explanation on Quora</a> or join the <a href="https://www.reddit.com/r/computervision/comments/1yrvecp/a_hair_mask_refiner_mislabeled_178_of_a_solid/">methods discussion on r/computervision</a>. Reddit may ask you to sign in.</p>
+<p class="source">Watch the short demonstration on <a href="https://www.linkedin.com/posts/hanishkeloth_computervision-opensource-ugcPost-7541498376337432576-l5f-/">LinkedIn</a> or <a href="https://x.com/hanishkeloth/status/2135733309405872241">X</a>.</p>
 </section></main>
 <footer><a href="../publications/">Hanish Keloth</a><a href="../#stripes">Try the experiment</a>
 <a href="../paper/strandkit.pdf">Download PDF</a><a href="https://creativecommons.org/licenses/by/4.0/">Paper and data · CC BY 4.0</a></footer>

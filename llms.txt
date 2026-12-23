@@ -6,6 +6,7 @@
 
 - [Hair mask refinement under occlusion](https://hanishkeloth.github.io/strandkit-research/paper/): Full paper, methods, limitations and references.
 - [Version DOI 10.5281/zenodo.25569109](https://doi.org/10.5281/zenodo.25569109): Open preprint by Hanish Keloth on Zenodo.
+- [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.hair-mask-refinement-occlusion) hosts the same preprint. Cite the Zenodo DOI above.
 - [Interactive mask explorer](https://hanishkeloth.github.io/strandkit-research/explore/): All 8,240 binary outputs with individual measurements and paired comparisons.
 - [Hugging Face Space](https://huggingface.co/spaces/Hanish/strandkit-mask-explorer): The same explorer with case links and exportable research figures.
 - [Author and publications](https://hanishkeloth.github.io/strandkit-research/publications/): Hanish Keloth’s publication record for this project.
