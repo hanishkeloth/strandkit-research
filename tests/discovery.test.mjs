@@ -98,6 +98,25 @@ test('Canonical study pages have consistent author, citations and public links w
     }
     if(kind==='Dataset') assert.equal(markup.distribution[0].contentUrl,root+'data/occlusion.csv');
     if(kind==='ScholarlyArticle') {
+      const mirror='https://www.alphaxiv.org/abs/2612.hair-mask-refinement-occlusion';
+      const authorPage=read('publications/index.html');
+      const profile=JSON.parse(authorPage.match(/<script type="application\/ld\+json">(.+)<\/script>/)[1]);
+      assert.deepEqual(markup.sameAs,['https://doi.org/'+markup.identifier,mirror]);
+      assert.equal(profile.hasPart[0]['@id'],markup['@id']);
+      assert.deepEqual(profile.hasPart[0].sameAs,markup.sameAs);
+      assert.equal(profile.hasPart[0].identifier,markup.identifier);
+      assert(authorPage.includes('https://www.reddit.com/r/computervision/comments/1yrvecp/'));
+      assert(authorPage.includes('https://www.quora.com/profile/Hanish-Keloth-1/When-does-a-hair-mask-mistake-stripes-for-hair'));
+      for (const doc of [html,authorPage]) assert(doc.includes('href="'+mirror+'"'));
+      for (const doc of ['README.md','llms.txt']) assert(read(doc).includes(']('+mirror+')'));
+      for (const id of ['B070','B051']) {
+        const row=json('research/mixed.json').rows.find(r=>r.key===id);
+        assert(authorPage.includes('href="../explore/#'+id+'/box/Flat/6217/error"'));
+        for(const obj of ['flatBox','stripeBox']) {
+          const value=row[obj]['6217-covers'].inside;
+          assert(authorPage.includes(value===0?'to zero':(value*100).toFixed(2)+'%'));
+        }
+      }
       assert.equal(markup.headline,'Hair mask refinement under occlusion');
       assert.equal(markup.encoding.contentUrl,root+'paper/strandkit.pdf');
       assert(html.includes('name="citation_pdf_url" content="'+markup.encoding.contentUrl+'"'));

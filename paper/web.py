@@ -2,7 +2,7 @@
 
 from html import escape as e
 from pathlib import Path
-from discovery import meta, NAME, TITLE, DOI
+from discovery import meta, NAME, TITLE, DOI, ALPHAXIV
 
 site = "https://hanishkeloth.github.io/strandkit-research/"
 repo = "https://github.com/hanishkeloth/strandkit-research"
@@ -17,6 +17,7 @@ def start(title, author, edition):
     byline = f'<a href="../publications/">{e(author)}</a>' if public else e(author)
     if public and DOI:
         byline += f' · <a href="https://doi.org/{e(DOI)}">DOI {e(DOI)}</a>'
+        byline += f' · <a href="{e(ALPHAXIV)}">alphaXiv AI Track</a>'
     html.append(f"""<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8">

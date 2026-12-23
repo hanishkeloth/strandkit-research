@@ -4,7 +4,7 @@
 
 [**Try the demo**](https://hanishkeloth.github.io/strandkit-research/) · [Read the preprint](https://hanishkeloth.github.io/strandkit-research/paper/) · [Download the PDF](https://hanishkeloth.github.io/strandkit-research/paper/strandkit.pdf) · [Reproduce the experiments](research/README.md)
 
-**Hanish Keloth** · Technical preprint · 23 December 2026 · [DOI 10.5281/zenodo.25569109](https://doi.org/10.5281/zenodo.25569109)
+**Hanish Keloth** · Technical preprint · 23 December 2026 · [DOI 10.5281/zenodo.25569109](https://doi.org/10.5281/zenodo.25569109) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.hair-mask-refinement-occlusion)
 
 [Run the striped rectangle test](https://hanishkeloth.github.io/strandkit-research/#stripes) · [Explore 8,240 measurements](https://hanishkeloth.github.io/strandkit-research/data/) · [Author and publications](https://hanishkeloth.github.io/strandkit-research/publications/)
 

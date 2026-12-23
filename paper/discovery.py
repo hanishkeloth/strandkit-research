@@ -32,6 +32,9 @@ MEASUREMENTS = "https://huggingface.co/datasets/Hanish/strandkit-occlusion"
 SPACE = "https://huggingface.co/spaces/Hanish/strandkit-mask-explorer"
 LINKEDIN = "https://www.linkedin.com/posts/hanishkeloth_computervision-opensource-ugcPost-7541498376337432576-l5f-/"
 X_POST = "https://x.com/hanishkeloth/status/2135733309405872241"
+ALPHAXIV = "https://www.alphaxiv.org/abs/2612.hair-mask-refinement-occlusion"
+QUORA = "https://www.quora.com/profile/Hanish-Keloth-1/When-does-a-hair-mask-mistake-stripes-for-hair"
+DISCUSSION = "https://www.reddit.com/r/computervision/comments/1yrvecp/a_hair_mask_refiner_mislabeled_178_of_a_solid/"
 PNG = SITE + "demo/strandkit-preview.png"
 ALT = ("The Flat model marked 1.78% of a solid rectangle and 60.26% of its striped "
        "counterpart as hair. Means across 103 synthetic portraits and three seeds.")
@@ -62,12 +65,13 @@ COPY = {
 }
 # The version DOI identifies the archived paper. The software and CSV are separate.
 DOI = "10.5281/zenodo.25569109"
+PAPER_LINKS = (["https://doi.org/" + DOI] if DOI else []) + [ALPHAXIV]
 
 
 def article():
     result = {
         "@type": "ScholarlyArticle", "@id": PAPER + "#article", "url": PAPER,
-        "mainEntityOfPage": PAPER, "headline": TITLE, "name": TITLE, "author": PERSON,
+        "mainEntityOfPage": PAPER, "headline": TITLE, "name": TITLE, "author": PERSON, "sameAs": PAPER_LINKS,
         "datePublished": DATE, "inLanguage": "en", "isAccessibleForFree": True,
         "genre": "Technical preprint", "creativeWorkStatus": "Preprint", "version": "0.1.0",
         "license": CC, "image": PNG, "description": COPY["paper/"][1],
@@ -78,7 +82,7 @@ def article():
                       {"@type": "SoftwareSourceCode", "codeRepository": REPO, "name": "StrandKit Research"}],
     }
     if DOI:
-        result.update(identifier=DOI, sameAs="https://doi.org/" + DOI)
+        result["identifier"] = DOI
     return result
 
 
@@ -105,7 +109,8 @@ def meta(path):
         }
     elif path == "publications/":
         item = {"@type": "ProfilePage", "mainEntity": PERSON, "name": title, "url": url,
-                "description": desc, "hasPart": [{"@type": "ScholarlyArticle", "name": TITLE, "url": PAPER}]}
+                "description": desc, "hasPart": [{"@id": PAPER + "#article", "@type": "ScholarlyArticle",
+                  "name": TITLE, "url": PAPER, "identifier": DOI, "sameAs": PAPER_LINKS}]}
     elif path == "data/":
         item = {
             "@type": "Dataset", "@id": DATA + "#dataset", "name": "StrandKit occlusion measurements",
@@ -265,6 +270,15 @@ The <a href="{CODE}research/mixed.json">raw measurements</a> and
 <p>Keloth, H. (2026). <a href="../paper/"><i>{TITLE}</i></a>. StrandKit Research, technical preprint 01.
 <a href="https://doi.org/{DOI}">DOI {DOI}</a>. Data licensed under <a href="{CC}">CC BY 4.0</a>.</p>
 <p class="source"><a href="../paper/citation.bib">BibTeX</a> · <a href="../paper/citation.ris">RIS</a> · <a href="{REPO}/blob/main/paper/discovery.py">CSV export source</a></p></section>""")
+    # The short explanation and research thread show an exception as well as the headline case.
+    example = next(row for row in payload["rows"] if row["key"] == "B070")
+    reverse = next(row for row in payload["rows"] if row["key"] == "B051")
+
+    def percent_pair(record):
+        return [f'{100*record[obj]["6217-covers"]["inside"]:.2f}%' for obj in ("flatBox", "stripeBox")]
+
+    primary, exception = percent_pair(example), percent_pair(reverse)
+    assert primary == ["0.35%", "85.72%"] and exception == ["6.14%", "0.00%"]
     page("publications/", f"""
 <section><div class="kicker">Computer vision · Publications</div><h1>Hanish Keloth</h1>
 <p class="lead">I study where small computer vision models fail, and how to test those failures on a CPU.</p>
@@ -273,7 +287,7 @@ The <a href="{CODE}research/mixed.json">raw measurements</a> and
 </section>
 <section id="strandkit"><div class="kicker">Technical preprint 01 · 23 December 2026</div>
 <h2><a class="title" href="../paper/">{TITLE}</a></h2>
-<p class="profile">Hanish Keloth · StrandKit Research · <a href="https://doi.org/{DOI}">DOI {DOI}</a></p>
+<p class="profile">Hanish Keloth · StrandKit Research · <a href="https://doi.org/{DOI}">DOI {DOI}</a> · <a href="{ALPHAXIV}">alphaXiv AI Track</a></p>
 <p>The study compares a CPU hair mask refiner with the base segmenter and tests nine training runs against eight opaque objects. It reports results on 20 earlier synthetic portraits and 103 additional portraits separately.</p>
 <p>In the additional set, average overlap with estimated hair masks rose from 0.8555 to 0.9005 with the original refiner. The same refiner also selected 86.7% of a dark rectangle as hair. Training on solid objects reduced some errors, but patterned objects remained difficult.</p>
 <p class="note">AI-assisted research. This work has not been peer reviewed. Real-camera performance remains unmeasured.</p>
@@ -281,17 +295,17 @@ The <a href="{CODE}research/mixed.json">raw measurements</a> and
 <a href="../film/brief.pdf">One-page brief</a><a href="../paper/citation.bib">BibTeX</a><a href="../paper/citation.ris">RIS</a></div>
 </section>
 <section><h2>Try the experiment</h2>
-<p>Use <a href="../#solid">a solid rectangle</a> and then <a href="../#stripes">a striped one</a> on portrait B070. Both links use the Flat model and seed 6217. Compare that single case with the full dataset.</p>
+<p>On <a href="../explore/#B070/box/Flat/6217/error">portrait B070</a>, adding stripes raised the share of the patch mislabeled as hair from {primary[0]} to {primary[1]}. On <a href="../explore/#B051/box/Flat/6217/error">portrait B051</a>, it fell from {exception[0]} to zero. Both examples use the Flat model and training seed 6217.</p>
+<p>Run the <a href="../#solid">solid</a> and <a href="../#stripes">striped</a> tests on B070 in your browser, or <a href="{SPACE}">open the explorer on Hugging Face</a>.</p>
 <div class="download"><a href="../film/">Watch the film</a><a href="../explore/">Compare masks</a><a href="../data/">Dataset</a><a href="{REPO}">Training code</a><a href="{WEIGHTS}">Model weights</a></div>
-<p class="source">Try the <a href="{SPACE}">Hugging Face Space</a> or discuss the experiment on <a href="{LINKEDIN}">LinkedIn</a> or <a href="{X_POST}">X</a>.</p>
+<p class="source">Read the <a href="{QUORA}">illustrated explanation on Quora</a> or join the <a href="{DISCUSSION}">methods discussion on r/computervision</a>. Reddit may ask you to sign in.</p>
+<p class="source">Watch the short demonstration on <a href="{LINKEDIN}">LinkedIn</a> or <a href="{X_POST}">X</a>.</p>
 </section>""")
-    example = next(row for row in payload["rows"] if row["key"] == "B070")
     area = payload["areas"]["flatBox"][1]
     assert area == payload["areas"]["stripeBox"][1] == 3438
     # The video is a fixed export. Fail a rebuild if a reported number changes.
     sample = [example[obj]["6217-covers"]["inside"] for obj in ("flatBox", "stripeBox")]
     assert [round(x * area) for x in sample] == [12, 2947]
-    assert [f"{100*x:.2f}" for x in sample] == ["0.35", "85.72"]
     cases = [("flatBox", "covers"), ("stripeBox", "covers"), ("stripeBox", "mixed"),
              ("dark", "covers"), ("dark", "mixed")]
     assert [f"{100*summary[k]['inside'][m]:.2f}" for k, m in cases] == [
@@ -366,6 +380,7 @@ The <a href="{CODE}research/mixed.json">raw measurements</a> and
 
 - [{TITLE}]({PAPER}): Full paper, methods, limitations and references.
 - [Version DOI {DOI}](https://doi.org/{DOI}): Open preprint by Hanish Keloth on Zenodo.
+- [alphaXiv AI Track]({ALPHAXIV}) hosts the same preprint. Cite the Zenodo DOI above.
 - [Interactive mask explorer]({SITE}explore/): All 8,240 binary outputs with individual measurements and paired comparisons.
 - [Hugging Face Space]({SPACE}): The same explorer with case links and exportable research figures.
 - [Author and publications]({PROFILE}): Hanish Keloth’s publication record for this project.
