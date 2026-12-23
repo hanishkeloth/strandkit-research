@@ -30,7 +30,7 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:alt" content="The Flat model marked 1.78% of a solid rectangle and 60.26% of its striped counterpart as hair. Means across 103 synthetic portraits and three seeds.">
-    <script type="application/ld+json">{"@type":"WebApplication","name":"StrandKit mask explorer","url":"https://hanishkeloth.github.io/strandkit-research/explore/","description":"Compare 8,240 precomputed hair segmentation masks across 103 synthetic portraits. Inspect each mistake by test object, model and training seed.","author":{"@type":"Person","@id":"https://hanishkeloth.github.io/strandkit-research/publications/#author","name":"Hanish Keloth","url":"https://hanishkeloth.github.io/strandkit-research/publications/","sameAs":["https://github.com/hanishkeloth","https://www.linkedin.com/in/hanishkeloth/","https://x.com/hanishkeloth","https://huggingface.co/Hanish"]},"applicationCategory":"EducationalApplication","operatingSystem":"Any","isAccessibleForFree":true,"image":"https://hanishkeloth.github.io/strandkit-research/demo/strandkit-preview.png","browserRequirements":"JavaScript, WebP, Canvas and DecompressionStream","isBasedOn":{"@type":"Dataset","name":"StrandKit occlusion measurements","url":"https://hanishkeloth.github.io/strandkit-research/data/"},"citation":{"@type":"ScholarlyArticle","url":"https://hanishkeloth.github.io/strandkit-research/paper/","identifier":"10.5281/zenodo.25569109","name":"Hair mask refinement under occlusion"},"@context":"https://schema.org"}</script>
+    <script type="application/ld+json">{"@type":"WebApplication","name":"StrandKit mask explorer","url":"https://hanishkeloth.github.io/strandkit-research/explore/","sameAs":"https://huggingface.co/spaces/Hanish/strandkit-mask-explorer","description":"Compare 8,240 precomputed hair segmentation masks across 103 synthetic portraits. Inspect each mistake by test object, model and training seed.","author":{"@type":"Person","@id":"https://hanishkeloth.github.io/strandkit-research/publications/#author","name":"Hanish Keloth","url":"https://hanishkeloth.github.io/strandkit-research/publications/","sameAs":["https://github.com/hanishkeloth","https://www.linkedin.com/in/hanishkeloth/","https://x.com/hanishkeloth","https://huggingface.co/Hanish"]},"applicationCategory":"EducationalApplication","operatingSystem":"Any","isAccessibleForFree":true,"image":"https://hanishkeloth.github.io/strandkit-research/demo/strandkit-preview.png","browserRequirements":"JavaScript, WebP, Canvas and DecompressionStream","isBasedOn":{"@type":"Dataset","name":"StrandKit occlusion measurements","url":"https://hanishkeloth.github.io/strandkit-research/data/"},"citation":{"@type":"ScholarlyArticle","url":"https://hanishkeloth.github.io/strandkit-research/paper/","identifier":"10.5281/zenodo.25569109","name":"Hair mask refinement under occlusion"},"@context":"https://schema.org"}</script>
     <!-- discovery:end -->
   <link rel="icon" href="../demo/mark.svg">
   <link rel="stylesheet" href="lab.css">
@@ -101,6 +101,12 @@
           <p class="note" id="legend"></p>
         </div>
         <p class="sr" id="announce" aria-live="polite"></p>
+        <div class="outputs" aria-label="Share this comparison" role="group">
+          <button type="button" id="case-link" disabled>Copy case link</button>
+          <button type="button" id="figure" disabled>Save figure</button>
+          <span role="status" class="note" id="share-status"></span>
+          <input type="text" id="share-url" readonly hidden aria-label="Public link to the displayed case">
+        </div>
       </section>
       <section class="aggregate" aria-labelledby="all">
         <h2 id="all">All 103 portraits</h2>
