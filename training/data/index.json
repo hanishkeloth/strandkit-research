@@ -1,0 +1,1194 @@
+[
+  {
+    "file": "training-00.npz",
+    "sha256": "ab1c30e362d9bbdffcda626abd70781b2b3af2c4c1e213297aa8f6871514f426",
+    "split": "training",
+    "cases": [
+      {
+        "id": "french-bob",
+        "origin": "sheet",
+        "family": "french-bob"
+      },
+      {
+        "id": "butterfly",
+        "origin": "sheet",
+        "family": "butterfly"
+      },
+      {
+        "id": "pixie",
+        "origin": "sheet",
+        "family": "pixie"
+      },
+      {
+        "id": "top-knot",
+        "origin": "sheet",
+        "family": "top-knot"
+      },
+      {
+        "id": "textured-crop",
+        "origin": "replacement",
+        "sha256": "52b8617b471b4cb7e7c3815049e7f5c45c3ed0f6b86a3daa0541360fe073e48d",
+        "brief": "Frontal studio portrait, matte espresso French crop, broken fringe, loose waves, low taper and exposed ears. Diffuse daylight on a neutral gray background.",
+        "family": "textured-crop"
+      },
+      {
+        "id": "classic-quiff",
+        "origin": "sheet",
+        "family": "classic-quiff"
+      },
+      {
+        "id": "curly-fringe",
+        "origin": "sheet",
+        "family": "curly-fringe"
+      },
+      {
+        "id": "curtains",
+        "origin": "sheet",
+        "family": "curtains"
+      },
+      {
+        "id": "rounded-afro",
+        "origin": "sheet",
+        "family": "rounded-afro"
+      }
+    ]
+  },
+  {
+    "file": "training-01.npz",
+    "sha256": "6348aa79b903f40cdc16a6ac623a725434e5b2f6ba44deaa0fecc74360db6ac7",
+    "split": "training",
+    "cases": [
+      {
+        "id": "box-braids",
+        "origin": "sheet",
+        "family": "box-braids"
+      },
+      {
+        "id": "ringlet-bob",
+        "origin": "sheet",
+        "family": "ringlet-bob"
+      },
+      {
+        "id": "double-puffs",
+        "origin": "sheet",
+        "family": "double-puffs"
+      },
+      {
+        "id": "sleek-lob",
+        "origin": "sheet",
+        "family": "sleek-lob"
+      },
+      {
+        "id": "wolf-cut",
+        "origin": "sheet",
+        "family": "wolf-cut"
+      },
+      {
+        "id": "beach-waves",
+        "origin": "sheet",
+        "family": "beach-waves"
+      },
+      {
+        "id": "twin-braids",
+        "origin": "sheet",
+        "family": "twin-braids"
+      },
+      {
+        "id": "flipped-bob",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "24ada915767450c5c56e2d5a75f59558795beea427bfa7a8a5bd0f72630b72c1",
+        "family": "butterfly",
+        "prompt": "Change only the hair to a very voluminous side parted Italian bob haircut, chin length, thick swooping waves with the ends flipped out, one ear exposed. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "micro-fringe",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "39edf7562c748036d7c9490a4a88dd9392962ac43c1f4e277af572873be4911a",
+        "family": "french-bob",
+        "prompt": "Change only the hair to a short blunt geometric bob cropped at the earlobes with a very short straight micro fringe high above the eyebrows. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      }
+    ]
+  },
+  {
+    "file": "training-02.npz",
+    "sha256": "53fb20e7c562e80836ed99cc95d1c7a2c96340fa7527df64615d7c6ff2672895",
+    "split": "training",
+    "cases": [
+      {
+        "id": "buzz-fade",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "a62c2fd4ca2d16eb1087115095acff4a2e9e0a73c6fed1b4a3037efd50253ca9",
+        "family": "textured-crop",
+        "prompt": "Change only the hair to a high skin fade and an extremely short even buzz cut, no fringe, realistic short stubble hair at the top of the head, forehead exposed. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "pompadour",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "b272f1278428ddf44312c8c9ba1e9d24b1b359d6bc79514fac97f1fe4f984ab7",
+        "family": "classic-quiff",
+        "prompt": "Change only the hair to an immaculate high rockabilly pompadour haircut, voluminous high swept-back hair and a short sharp taper fade on both sides. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "modern-mullet",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "7f160c6b9a4ab07ba419c45c46efbaa0716646742dab432ce3e64a923d331787",
+        "family": "curtains",
+        "prompt": "Change only the hair to a modern mullet haircut, shaggy wavy jet black tousled long layers over the neck down to the collar and short bangs. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "tapered-coils",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "9c312118aad4bb82872e3c2bc1b22a6e3264c0f16ab1258b33623e54fae973bd",
+        "family": "rounded-afro",
+        "prompt": "Change only the hair to a classic tightly curled short tapered haircut, closely clipped hair on both sides and a high rounded crown with a precise hairline. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "side-braids",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "a8f16c55322b5d00671eaca5e5b28156accb966ccd2786b68836b71434120a09",
+        "family": "box-braids",
+        "prompt": "Change only the hair to a side part of medium-thick, defined, rope-like tight locs with dark brown hair down to the collarbones, sweeping across her forehead. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "side-braid",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "6bd607050234246df367ed7c9166078e42c41b0a9c9e3c1be45363a56dc480aa",
+        "family": "beach-waves",
+        "prompt": "Change only the hair to a single thick romantic loose braid over her right shoulder, wispy strands around the ears and forehead, show the braid. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "soft-bixie",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "f6ed8192c6b5a366a5dc7910b5d38e8afcd1a19c58502ce5b804ff13ebd28ca9",
+        "family": "pixie",
+        "prompt": "Change only the hair to a shaggy airy bixie, short ear length ash brown waves with little textured sideburns and tousled tiny bangs. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "silver-comb",
+        "origin": "replacement",
+        "sha256": "3dbbab6855d50364ae1400d2e9823d5526164c6a51a124c82045e1c8b56cb6fd",
+        "brief": "Frontal studio portrait with a soft side part, dark swept top, individual gray strands and salt-and-pepper temples. Diffuse daylight and no gel.",
+        "family": "classic-quiff"
+      },
+      {
+        "id": "curly-pixie",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "d830d93cab9d56e0194b2c9c1c522be23047e22f5d35cd3d76c9b355eaf55521",
+        "family": "ringlet-bob",
+        "prompt": "Change only the hair to an extremely short natural curly pixie, small defined espresso ringlets with a few tight curly bangs, cropped back and sides exposing both ears and the neck. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      }
+    ]
+  },
+  {
+    "file": "training-03.npz",
+    "sha256": "95782d8ae0e9371c75ab65b39c2cae15d22b1e07a30a903cf18a5c8fb03a0ab8",
+    "split": "training",
+    "cases": [
+      {
+        "id": "high-pony",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "0fac3e53d3e44ad00b70b5b7589ab780150d10c610c81099d9f2f2f5f5f43300",
+        "family": "top-knot",
+        "prompt": "Change only the hair to a single high athletic ponytail, smooth long chestnut hair tied on the crown then falling to one side over the right shoulder, unbroken sleek hairline with an open forehead. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "fringe-lob",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "d3082ddc201d147e5567e772a24be6233142f7a3ccde26766e7b91293b6c7495",
+        "family": "sleek-lob",
+        "prompt": "Change only the hair to a Japanese hime haircut, straight glossy black shoulder length hair, short blunt square sidelocks ending precisely at her cheekbones, smooth straight blunt fringe ending above eyebrows. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "spikes",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "707e2649e3e4eff25e4386867d5ff3152715ba8f98d30e48d1e8ed0a5791c907",
+        "family": "textured-crop",
+        "prompt": "Change only the hair to a sharp short spiky hairstyle with lots of separated upright chunky messy spikes, tapered sides, golden bleached tips with dark roots and the forehead exposed. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "braided-fringe",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "4b6bbca354ac6019f743396953c804d6048b6565c6314f47f1f55505b3dc884a",
+        "family": "rounded-afro",
+        "prompt": "Change only the hair to short thick twisted black locs with bronze brown tips down to the ears and an irregular parted fringe, thick rope texture and tapered sides, clear eyes. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "space-buns",
+        "origin": "replacement",
+        "sha256": "df3dc501da4666b080a64156c4fee3aab431f78ab10a3cc6bf5966b9acb565b9",
+        "brief": "Frontal portrait of an adult with two high dark espresso buns, a fine center part, short baby hairs and both ears visible. Diffuse light on cool neutral gray.",
+        "family": "twin-braids"
+      },
+      {
+        "id": "side-bob",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "98dd9dbfcffb552d725a731eefe720d0bd56417d34827a0b07444f0fd0c9d5a1",
+        "family": "french-bob",
+        "prompt": "Change only the hair to a very asymmetrical auburn bob, smooth with a very deep side part, the hair stops above one ear on one side and below the chin on the other, open forehead and no bangs. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "comma",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "4ec783210f5e2fc83e8b168ebe90e8350ebca7e9bc7d67d9ad8b0ae08fed56ec",
+        "family": "curtains",
+        "prompt": "Change only the hair to a Korean comma haircut. Short dark brown glossy hair with a 70/30 part. On one side a large C shaped curved bang swoops across the forehead. Short tapered sides and back with ears exposed. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "french-twist",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "a6cf9109dbd8d590702a6c49969571d9376813caa545dc6d2040bdef171eefc6",
+        "family": "french-bob",
+        "prompt": "Change only the hair to a smooth elegant formal French twist updo with soft volume at crown and a deep side part and one long thin tendril curling beside each cheek, all hair drawn up off the neck, exposed ears. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "long-glass",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "93053657d481d0a4049b73fe2156d7d156f8deab0e990ba220a2634426c1be1a",
+        "family": "beach-waves",
+        "prompt": "Change only the hair to a long meticulously straight center parted crown and silky glossy jet black hair flat ironed into a single blunt line several inches below the shoulders, no layers or bangs. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      }
+    ]
+  },
+  {
+    "file": "training-04.npz",
+    "sha256": "01543229e07b2537164ed1fa3b9255df2d676cac9cf1dc99c6fc7f8d03a1baf8",
+    "split": "training",
+    "cases": [
+      {
+        "id": "crew-cut",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "d96bcd291f9047c83e21d7989caf103349b76c7128959c6c63b24d59174129f7",
+        "family": "classic-quiff",
+        "prompt": "Change only the hair to a short military crew cut, dark short bristly top brushed slightly forward and up, a square defined hairline and a faded taper at sides, no line or part. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "long-fringe",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "61cdfc5028b34593e7a7f542439e91c6cfb1ca852146a12afb1464bd5834fb5f",
+        "family": "wolf-cut",
+        "prompt": "Change only the hair to long straight light copper colored hair with soft internal layers and a full dense fringe reaching both eyebrows, straight lengths down over the front of her shoulders. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "high-puff",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "a7ed5d269f291f0031c9305dff87197b424483c98f23b1827cc1d3b8acdec6ed",
+        "family": "double-puffs",
+        "prompt": "Change only the hair to just one large loose natural curly puff bun gathered high at the center of the crown with smooth slick sides and a few tiny ringlets near both temples, visible ears and open forehead. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "wavy-bob",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "a4c6a5de9f0ad5a455b277e068b01dad0262db5f9e15cd30d0b7a98ac13984ab",
+        "family": "sleek-lob",
+        "prompt": "Change only the hair to a chin length mid-parted soft blonde wavy bob with relaxed waves and uneven textured ends, no fringe, her neck fully uncovered. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "surfer",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "3940af59925ec65e87ff43afb4c9cd2309abaad8efad073e45345205a0353a20",
+        "family": "curtains",
+        "prompt": "Change only the hair to shoulder length golden brown highlighted tousled loose beach waves, brushed back at the top with a soft middle part, tanned surfer hair reaching the shoulders. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "braided-bun",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "4f67f50c65d1f2d4720a12ecc636ecb1e14eca8cdc921c09b2288ac9fb33e185",
+        "family": "box-braids",
+        "prompt": "Change only the hair to black tightly braided box braids braided close to her head and then gathered into one mid height thick braided bun at the top of the head, open forehead, exposed ears and clean bare neck. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "side-shave",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "412d6fa1668d8da00d32e07c9149f50ad9656ff89937c5c6fe20f61a92586e4e",
+        "family": "pixie",
+        "prompt": "Change only the hair to an edgy asymmetrical pixie haircut, one side very closely shaved exposing one ear and the other long side swept soft textured silver blonde fringe cutting diagonally toward her other ear. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "cornrows",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "ae06b31ce093ae4ca2415b593e326792806294411734e65593031097a493713b",
+        "family": "box-braids",
+        "prompt": "Change only the hair to neat individual braided cornrows running straight back over her scalp, visible clean part lines, two long narrow braids over the shoulders, open forehead and ears. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "coiled-fade",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "496633dbb07bddfb36529dcbf11dea393bc3a65fd788aea8ffb7d1cb91044194",
+        "family": "rounded-afro",
+        "prompt": "Change only the hair to a short precision high top fade haircut in tightly coiled black hair, the crown cut very flat horizontally at the top and sharp vertical sides with a tight low fade. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      }
+    ]
+  },
+  {
+    "file": "training-05.npz",
+    "sha256": "de1b9e815dd58ffa2ebd6dad666ac2de8fc7d69665b25304701d2c053389b51a",
+    "split": "training",
+    "cases": [
+      {
+        "id": "long-curls",
+        "origin": "edit",
+        "seed": 42,
+        "sha256": "25bb9f09c160a76b03419663e84d1f920c7d2c22ed50ce4fc41678e6d2ff762b",
+        "family": "beach-waves",
+        "prompt": "Change only the hair to long rich chocolate brown cascading spiral curls down past the collarbones, with a center part, plenty of volume and no bangs. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "vintage-wave",
+        "origin": "edit",
+        "seed": 968,
+        "sha256": "c87c4a15aab47af23d603da025e5af598297486c59385d9e701894825ac4d405",
+        "family": "pixie",
+        "prompt": "Change only the hair to a very short wavy 1920s hairstyle with large soft copper finger waves swept flat in flowing S curves, close sides tucked behind the ears. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "layered-bob",
+        "origin": "edit",
+        "seed": 969,
+        "sha256": "8d5247ef16238c7953afbd134f8dc852f39f238c78888b1809203a48e6473a22",
+        "family": "french-bob",
+        "prompt": "Change only the hair to a voluminous tousled layered short wavy bob with blunt ends exactly at chin level, a golden honey blonde center part and fine wispy curtain bangs. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "halo-twists",
+        "origin": "edit",
+        "seed": 970,
+        "sha256": "0276c4c5404a8aa2a7c9a7a37abb9635ecd22cbc97935c3672a097684ea0f0cb",
+        "family": "rounded-afro",
+        "prompt": "Change only the hair to natural Havana twists in a short soft rounded bob, with clearly visible wide chunky dark brown two-strand rope twists ending just below the chin and a side part, no bangs or beads. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "coiled-fringe",
+        "origin": "edit",
+        "seed": 971,
+        "sha256": "43d76ba104400ca187356c7cbe5dc075479482c6aac67aadc2a21b77cf52a422",
+        "family": "ringlet-bob",
+        "prompt": "Change only the hair to a rich espresso black Afro hairstyle with very tight small well defined dense soft coils to the jaw, a full coily fringe sweeping across her forehead, CURLY BANGS and curly afro bob shape. Keep the face, portrait, background and clothes identical. Show all of the hair inside the frame."
+      },
+      {
+        "id": "arched-bob",
+        "origin": "text",
+        "seed": 1764,
+        "sha256": "066ba5bce182a7ea695b17a1bf887dc0530f11e09a1452489015154c7072753d",
+        "family": "arched-bob",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 26 year old Japanese woman with a pale complexion and mid brown eyes. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: An immaculate glossy black bowl cut cropped at the top of the ears with a continuous rounded heavy fringe ending above the eyebrows. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "pageboy",
+        "origin": "text",
+        "seed": 1919,
+        "sha256": "b908dd7ab98ac0c2f3af287d35a8d982c7e99b4c3bb8ac52842e82ae58651dd6",
+        "family": "pageboy",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 32 year old woman with olive skin, deep brown eyes and freckles. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A classic precision auburn ear-length pageboy bob with a rounded undercurl and arched blunt bangs cut well above the eyes. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "barrel-fringe",
+        "origin": "text",
+        "seed": 1981,
+        "sha256": "c85c530378cca2388bd05c3b5472af0b0c40b772350772cbee65dd23fa38f5df",
+        "family": "barrel-fringe",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 30 year old Mexican woman with a warm complexion. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: An elegant retro updo with two high sculpted symmetrical victory rolls of dark auburn hair on either side of the forehead, hair tucked at the back in a concealed bun. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "low-drop",
+        "origin": "text",
+        "seed": 2012,
+        "sha256": "3c5494dc64724f3642181570aa0bd11c8f0528c27626ffdfd9fad9704e52b233",
+        "family": "low-drop",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 33 year old Black man with medium brown skin, clean shaven. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A short rounded high top of tightly coiled black hair with clean horizontal temple lines, an even low drop fade over each ear, open forehead. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      }
+    ]
+  },
+  {
+    "file": "training-06.npz",
+    "sha256": "f44d6e11b45fa600383f7b26a1f3abace3ec48a806f1214651acfa67f568a27d",
+    "split": "training",
+    "cases": [
+      {
+        "id": "bang-bun",
+        "origin": "text",
+        "seed": 2043,
+        "sha256": "e68ffcd6069f3aa89062ff4678a187ef240f6d52fd1ae599503e42626227dbac",
+        "family": "bang-bun",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 31 year old Indian woman with medium brown skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A single high rounded messy topknot on the crown with soft chestnut straight wispy full eyebrow grazing bangs, a fine loose strand at each ear. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "slick-waves",
+        "origin": "text",
+        "seed": 2105,
+        "sha256": "2fe7d53047e05e8df7f3fccfdba543acae10051ac66ed835a3d7ced083e1c79c",
+        "family": "slick-waves",
+        "prompt": "A square salon catalog portrait, one fictional adult, a Black 35 year old woman with rich deep brown skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A glossy black vintage finger wave bob close to the head, deep side part with sculpted S curves across the forehead ending in tiny curled sideburns at both ears. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "ridge-locs",
+        "origin": "text",
+        "seed": 2136,
+        "sha256": "697b5af8222b93cfb5968460bdb18987caa036b48e414bb24ffdc458a45bfade",
+        "family": "ridge-locs",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 46 year old African American man with dark skin and smooth shaven jaw. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Thick black short freeform locs sitting upright above the forehead, parted irregularly at the crown with a high tapered fade at the temples. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "opencurtain",
+        "origin": "text",
+        "seed": 2198,
+        "sha256": "8849b51fbc499510b05e41e7789a20348d7ded194ffcfb4ccbecd247181a87f7",
+        "family": "opencurtain",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 25 year old South Korean man with dark brown eyes and a clean shaven jaw. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A neat black K-style medium length two block cut, a wide open center part, long curtain bangs curling away from the forehead, sides tucked above the ears. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "bantu",
+        "origin": "text",
+        "seed": 2229,
+        "sha256": "c2ed9453b0b7f6f315b68daa0ecf98af1ad12bc6074ab1dfc4c974f322c8fed0",
+        "family": "bantu",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 29 year old Ghanaian woman with medium-dark warm brown skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Eight small neatly sectioned Bantu knots arranged symmetrically on the top and sides of the head, smooth ebony hair with fine curved baby hairs across the high forehead. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "short-shag",
+        "origin": "text",
+        "seed": 2260,
+        "sha256": "61676bf1b4b8565b6b1a63cf8a5077ff476e35f9ff12baae9ae94cf01b1a88c8",
+        "family": "short-shag",
+        "prompt": "A square salon catalog portrait, one fictional adult, a white 36 year old woman with a light complexion. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A light brown shaggy short haircut with tiny messy curtains on the open forehead, short feathered pieces at both ears and tousled spiky layers at the crown. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "gibson",
+        "origin": "text",
+        "seed": 2291,
+        "sha256": "d41c7609fbed9e224f0974cb02f917c86b5cf0df6bcdb9dfbb3d09f5e40b7c36",
+        "family": "gibson",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 32 year old woman with olive skin, deep brown eyes and freckles. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: An Edwardian Gibson tuck with dark chestnut hair swept up in a puffy rounded roll and smooth rolled sides, forehead and ears fully visible. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "temple-twist",
+        "origin": "text",
+        "seed": 2353,
+        "sha256": "509b7aa6e2b48de979d389d4775702a57b6a7b506ace5a3a27ea10fb7f35cc7d",
+        "family": "temple-twist",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 33 year old Black man with medium brown skin, clean shaven. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: An undercut with short thick two strand twists, short twisted tendrils falling towards the forehead and shaved sides. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "v-cut",
+        "origin": "text",
+        "seed": 2384,
+        "sha256": "8b1080c27c3be568e5717f9c4e8e62da46caf4602aedfb9ebddb837f92f8f40d",
+        "family": "v-cut",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 31 year old Indian woman with medium brown skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Very long cascading waist length black hair with a full center part, shiny straight graduated face-frame layers and delicately curled wispy ends. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      }
+    ]
+  },
+  {
+    "file": "training-07.npz",
+    "sha256": "9652f8491ae1c7ed62b77476a9ac7739f5b4a52ddcd417274cb279140abc04bc",
+    "split": "training",
+    "cases": [
+      {
+        "id": "bob-curtain",
+        "origin": "text",
+        "seed": 2415,
+        "sha256": "26d27105f34ff2c2d9d273a3b92a5b1ea3e559db6825a5ded4aaa4a36a16cf75",
+        "family": "bob-curtain",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 56 year old white woman with a freckled face. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Softly brushed honey blonde jaw length bob with long cheek-length curtain bangs parted at the center, ends tucked in towards the jaw. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "ripple",
+        "origin": "text",
+        "seed": 2446,
+        "sha256": "ad03549607e5b281b21bb86eec25c217ec1bb26b924cc454fa540afccd0ba95a",
+        "family": "ripple",
+        "prompt": "A square salon catalog portrait, one fictional adult, a Brazilian 39 year old woman with tan warm skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A chin length light brunette curly bob with big glossy spiral curls, no fringe, a deep side part and full volume around both ears. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "afro-fringe",
+        "origin": "text",
+        "seed": 2477,
+        "sha256": "75d33d4c6fe55edef006e96d178ec278241c381ba896c1dfdd3414ff8ccae6f9",
+        "family": "afro-fringe",
+        "prompt": "A square salon catalog portrait, one fictional adult, a Black 35 year old woman with rich deep brown skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A wide dense rounded natural afro with a full fringe of tiny reddish brown coils grazing the top of the eyebrows and dense sides. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "side-puff",
+        "origin": "text",
+        "seed": 2508,
+        "sha256": "15d6492d30f75eba7d919b860b918a0b3b097abf5dbe19259eb763d532c3cc58",
+        "family": "side-puff",
+        "prompt": "A square salon catalog portrait, one fictional adult, a Black 42 year old woman with medium deep skin and a soft wide smile. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: One big round natural afro puff tied distinctly on the upper right side of the head with smooth black hair pulled tight at the left temple. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "punk-fringe",
+        "origin": "text",
+        "seed": 2539,
+        "sha256": "52218024d237b5861f8efcba61aeb78cb8a1faaedb57f52a38b1baf61744a599",
+        "family": "punk-fringe",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 26 year old Japanese woman with a pale complexion and mid brown eyes. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A vivid pastel pink choppy short spiky punk pixie with a short jagged broken piecey fringe and short dark shaved sides. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "ivy-league",
+        "origin": "text",
+        "seed": 2570,
+        "sha256": "52fa76f6e31f26620b70bde94a93ae341a5f04e2f348d9eea23849217a49f878",
+        "family": "ivy-league",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 29 year old Northern European man with a clean shaven face and blue eyes. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: An Ivy League short haircut combed across to the right with a sharply defined part, low taper, ear visible, ash brown hair. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "sharp-crop",
+        "origin": "text",
+        "seed": 2601,
+        "sha256": "ba2b24a016be885174d4e66132d6cb73d5a14a5adefaf37f196e195630272903",
+        "family": "sharp-crop",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 39 year old man of Spanish descent, olive skin, clean shaven face. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A structured black short Edgar haircut with a blunt straight horizontal fringe high above the eyebrows, weight at the temples and a high skin fade. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "shag-wolf",
+        "origin": "text",
+        "seed": 2663,
+        "sha256": "041663741298f1b012297d5f45093b0d0f924184a397006a023f2181efa88ad7",
+        "family": "shag-wolf",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 30 year old Mexican woman with a warm complexion. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A pronounced cinnamon brown wolf haircut, feathery short volume on top, bottleneck bangs, spiked side layers framing the face and straight long hair below shoulders. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "windblown",
+        "origin": "text",
+        "seed": 2694,
+        "sha256": "aea3902b07a426bab0f354aae3a17f9e2f16b7e7ade92bb17258caa532782a97",
+        "family": "windblown",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 57 year old man with a sun kissed face and natural smile lines. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: An elegantly windswept medium length silver haircut with off center part and a thick single wave loosely swept across the forehead toward the temple. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      }
+    ]
+  },
+  {
+    "file": "training-08.npz",
+    "sha256": "99f575b2cda1ddeac85e8cee82e7386222444fdce7addcf6953e05156b4ba68f",
+    "split": "training",
+    "cases": [
+      {
+        "id": "goddess",
+        "origin": "text",
+        "seed": 2756,
+        "sha256": "23f90ffd72b945a79257bb56b7148068fe5b796c631df63a7c12d4142f5e3993",
+        "family": "goddess",
+        "prompt": "A square salon catalog portrait, one fictional adult, a Black 35 year old woman with rich deep brown skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Rich dark brown goddess braids with a center part and loose curled hair extensions blended in, falling in front onto both shoulders. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "microbraids",
+        "origin": "text",
+        "seed": 2787,
+        "sha256": "8324663c15b47e17f7f36fcc6c6cf58b2f846aa47a029ab12b7d4e53440695e9",
+        "family": "microbraids",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 29 year old Ghanaian woman with medium-dark warm brown skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Fine sunlit brown micro box braids in a deep side part, long loose individual narrow braids of even length falling down across both shoulders. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "braid-bob",
+        "origin": "text",
+        "seed": 2818,
+        "sha256": "c7ae4df042ae00592b35246b0660dc449b8c3fc6bfed1e0e6e311369c6f9cb6b",
+        "family": "braid-bob",
+        "prompt": "A square salon catalog portrait, one fictional adult, a Black 42 year old woman with medium deep skin and a soft wide smile. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A chin-length black bob formed of small box braids with tiny curled tips, precisely cut above the shoulders with a center part. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "brush-buzz",
+        "origin": "text",
+        "seed": 2849,
+        "sha256": "d6606c26609b6f6a06157ee9e87c1c7ec334dccfecff5110748476784387d59a",
+        "family": "brush-buzz",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 25 year old South Korean man with dark brown eyes and a clean shaven jaw. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Chiseled mushroom fade haircut with a dense straight dark canopy ending in a circular line just above the eyebrows, shaved undercut showing temples. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "octopus",
+        "origin": "text",
+        "seed": 2880,
+        "sha256": "7ff23ce201878c353c217eb95934c31efb92fe1b79a1d510a917f4dd9e0f8a4d",
+        "family": "octopus",
+        "prompt": "A square salon catalog portrait, one fictional adult, a white 36 year old woman with a light complexion. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: An octopus haircut with short round choppy platinum layers at the crown and wispy darker wavy long ends over the shoulders, inward sweeping bangs split slightly above one eye. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "baroque",
+        "origin": "text",
+        "seed": 2911,
+        "sha256": "21aa0d4596bc5f91b03d1a3dd74185c7864e1772379c4688bf4e7b5d828d6449",
+        "family": "baroque",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 32 year old woman with olive skin, deep brown eyes and freckles. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Vintage copper baroque bob, a sharply combed side part with three pronounced wide curls under each ear creating a rounded chin length silhouette. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "swing",
+        "origin": "text",
+        "seed": 2942,
+        "sha256": "c9e63fbcc342881a61709124b5c6b37dcabdabb8572c12c0449dfd3e1605acb6",
+        "family": "swing",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 31 year old Indian woman with medium brown skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Black long A-line bob, strong side part with a long front piece ending exactly at one collarbone, slightly shorter hair behind the other ear. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "ear-tuck",
+        "origin": "text",
+        "seed": 2973,
+        "sha256": "4a032b3af33eda2b92e59325f4c98b235d94e64d682daddd983845203143961a",
+        "family": "ear-tuck",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 30 year old Mexican woman with a warm complexion. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A soft espresso boyish cut with a precise middle part and short smooth side curtains tucked behind both ears, clean neck. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "wavy-hawk",
+        "origin": "text",
+        "seed": 3004,
+        "sha256": "0d3a0ef6a6d2104a3ec23383c552f2b552a321e6054e7c41104cd25aafb07723",
+        "family": "wavy-hawk",
+        "prompt": "A square salon catalog portrait, one fictional adult, an Indian man in his early thirties with short beard stubble and dark brown eyes. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A high curly mohawk with individual glossy corkscrew curls above the forehead, clean skin faded sides, sharply angular corners. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      }
+    ]
+  },
+  {
+    "file": "training-09.npz",
+    "sha256": "9c125c77c365069cba08c5f32b9a0c49530759adcfd8e4f9da4fbadb6f777866",
+    "split": "training",
+    "cases": [
+      {
+        "id": "high-flat",
+        "origin": "text",
+        "seed": 3035,
+        "sha256": "465487c15dd2b15163f52e6cff377bb85db1739bc601170c9429c1df6e14cd62",
+        "family": "high-flat",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 46 year old African American man with dark skin and smooth shaven jaw. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A tall boxy dark high top with a very flat horizontal top, sharply vertical sides squared off at the corners, tight coils, high fade. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "curl-cap",
+        "origin": "text",
+        "seed": 3066,
+        "sha256": "31bfff1c14ec0f9d4e8934c7d988c57c0dbf289376f6e83acef2da795aa8cf91",
+        "family": "curl-cap",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 64 year old Indian woman with a warm brown complexion. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A short cap of small soft pepper and salt curls above the ears with a few tiny bangs and neat back. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "fountain",
+        "origin": "text",
+        "seed": 3097,
+        "sha256": "4fce45ddf98e04433c12486317bf87e9a02ac5af12a32619fbfa359e64aeade0",
+        "family": "fountain",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 38 year old East Asian woman with light warm skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Very high fountain ponytail tied on the top center of the head and arcing over the left shoulder, dark brown straight shiny upswept hair, full forehead shown. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "dutch-row",
+        "origin": "text",
+        "seed": 3128,
+        "sha256": "3323ca558000f27779eac6a64913113daa028a7f001b04ddaaef81bbcda491fa",
+        "family": "dutch-row",
+        "prompt": "A square salon catalog portrait, one fictional adult, a white 36 year old woman with a light complexion. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Two raised thick strawberry blonde Dutch braids proceeding from the front hairline in parallel with a crisp middle part and two long tails over the shoulders. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "straight-hime",
+        "origin": "text",
+        "seed": 3159,
+        "sha256": "b526382bda68abb0955ce65de24230fa6c23e1693c1d0be97a9bf93f49c52f99",
+        "family": "straight-hime",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 26 year old Japanese woman with a pale complexion and mid brown eyes. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A traditional jet black hime haircut with thick horizontal forehead bangs, blunt princess side locks ending at the cheeks, and two long straight sections falling down over both shoulders. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "lived-in",
+        "origin": "text",
+        "seed": 3190,
+        "sha256": "e32ebe24b2f0bbae38fc32bf5549763751e6d6947bd59f303540bf2c1bf06e19",
+        "family": "lived-in",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 56 year old white woman with a freckled face. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Shoulder-length champagne and ash lowlight layers with a long curtain fringe loosely curving over both cheekbones, bouncy brushed volume and relaxed tips. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "messy-man",
+        "origin": "text",
+        "seed": 3221,
+        "sha256": "f686bd73fcf59f33208da2cefdf14e9d0185e4bfe51fdc13be899212c2de4106",
+        "family": "messy-man",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 34 year old middle eastern man with a neatly trimmed short beard. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A small relaxed dark top bun visible on the crown with dark wavy hair tied back and a loose curled strand down the right temple. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "rope-bun",
+        "origin": "text",
+        "seed": 3252,
+        "sha256": "2b80e5c20e34267f8aa6c7ceff803bfeedb295cfd1029d508cd7f01833a73d29",
+        "family": "rope-bun",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 33 year old Black man with medium brown skin, clean shaven. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Short dreadlocks gathered into a large high knot on the top of the head, tight tapered sides, few woody locs left out on the side. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "halo-bob",
+        "origin": "text",
+        "seed": 3283,
+        "sha256": "f15d40335c5bb20a60c91bf24f7d7a52037ba181f2e6b961e15b6ad013cdab56",
+        "family": "halo-bob",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 29 year old Ghanaian woman with medium-dark warm brown skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A caramel brown shoulder length rounded natural curly bob of tiny tight coily ringlets with a middle part and exposed forehead. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      }
+    ]
+  },
+  {
+    "file": "training-10.npz",
+    "sha256": "4b686f569ad607b7f72c3e9a474b408ddc98a1172def8bdc743701b2d986663c",
+    "split": "training",
+    "cases": [
+      {
+        "id": "beehive",
+        "origin": "text",
+        "seed": 3314,
+        "sha256": "fd95a218271d54f74aafcc5e8acc21351febb6792bfd44edb8192157238a8a01",
+        "family": "beehive",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 32 year old woman with olive skin, deep brown eyes and freckles. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A 1960s classic high beehive updo with a smooth voluminous rounded crown, diagonal espresso side-swept bangs and ears exposed. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "rolled-quiff",
+        "origin": "text",
+        "seed": 3345,
+        "sha256": "4581c1abd883703bbf5febf86970a640c1e057defec35313894f3ebde8e52c57",
+        "family": "rolled-quiff",
+        "prompt": "A square salon catalog portrait, one fictional adult, a Brazilian 39 year old woman with tan warm skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A feminine vintage pompadour with rolled golden bronze waves swept up and away from the forehead, dark slicked sides cropped at the ears. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "micro-pixie",
+        "origin": "text",
+        "seed": 3376,
+        "sha256": "fe9dbdd09303cd10d4c68cdbc1604c976d4ddf794a9ef7b2c630b11905e43496",
+        "family": "micro-pixie",
+        "prompt": "A square salon catalog portrait, one fictional adult, a Black 35 year old woman with rich deep brown skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A precise extremely short golden blonde pixie with dark roots, tiny curved baby fringe across the forehead and neatly tapered sideburns. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "top-curls",
+        "origin": "text",
+        "seed": 3407,
+        "sha256": "82d98e3347d6922d34367846ad4efb42dedce9e38441cab0a01c2ed0b5791fb1",
+        "family": "top-curls",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 39 year old man of Spanish descent, olive skin, clean shaven face. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Dark brown fluffy curls falling loosely over the upper forehead in a broad mushroom shape with the sides tightly clipped above exposed ears. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "cascade-ringlets",
+        "origin": "text",
+        "seed": 3438,
+        "sha256": "5c6a6db6bd1d3e92230c1e9b9ae6d7e07a332eb6baaa75c0ec7d4c0d33723571",
+        "family": "cascade-ringlets",
+        "prompt": "A square salon catalog portrait, one fictional adult, a white 36 year old woman with a light complexion. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Long strawberry blonde tightly wound shiny corkscrew ringlets with soft curly bangs at eyebrow height cascading down on both shoulders. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "chevron",
+        "origin": "text",
+        "seed": 3469,
+        "sha256": "8d63861da53e818d648cd55158c6a3768212c799e8e87f96b1326b418090e7b7",
+        "family": "chevron",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 30 year old Mexican woman with a warm complexion. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A precise short jet black pixie with a graphic V shaped wedge fringe descending to one point at mid forehead, curved sides ending in sharp points in front of the ears. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "swoop",
+        "origin": "text",
+        "seed": 3500,
+        "sha256": "28c64818f17f71cef7460ad9ec53ae248448d7f138997274ca628c992fd8b271",
+        "family": "swoop",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 29 year old Ghanaian woman with medium-dark warm brown skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Sleek black hair with a sculpted broad diagonal swoop bang curving halfway across the forehead and tucked over one temple, gathered into one high tight smooth ballerina bun. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "pineapple",
+        "origin": "text",
+        "seed": 3531,
+        "sha256": "7784bb6abee0290ef4bead852a3f5b01d3f656936f91d35994393289741a686b",
+        "family": "pineapple",
+        "prompt": "A square salon catalog portrait, one fictional adult, a Black 42 year old woman with medium deep skin and a soft wide smile. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A pineapple updo with all of the natural tightly curled hair gathered high and falling towards the front, honey colored springy curls tumbling over her forehead and giving a dramatic asymmetric shape. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "disco",
+        "origin": "text",
+        "seed": 3562,
+        "sha256": "42ab4f590e79f4c282a17b7817e82001f1fc39eedec1667b5a1d5079ec10eaa9",
+        "family": "disco",
+        "prompt": "A square salon catalog portrait, one fictional adult, a Brazilian 39 year old woman with tan warm skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Big copper auburn shoulder length hair with perfectly defined corkscrew curls all over and very full curly bangs, wide trapezoid silhouette. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      }
+    ]
+  },
+  {
+    "file": "training-11.npz",
+    "sha256": "d8d9d0a876a6cbb5b931cb50941e21b5c51f6ef9d7f6b17979ff04ab2da9c045",
+    "split": "training",
+    "cases": [
+      {
+        "id": "pinup",
+        "origin": "text",
+        "seed": 3593,
+        "sha256": "c3917c3c0891d25be14e2ea1586100e1079b3fc2bd94676b6257a3a2d9894784",
+        "family": "pinup",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 56 year old white woman with a freckled face. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Individual sculpted platinum pin curls framing the entire face, beautiful classic old fashioned tightly rolled pin curl set with large smooth curves visible at the temples, hair stops above the ears. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "pigtail-bun",
+        "origin": "text",
+        "seed": 3624,
+        "sha256": "aeb9fad36be40c3a603e26eee2f9489aae509614667a4eaee9a8e0f9d2b21ee5",
+        "family": "pigtail-bun",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 38 year old East Asian woman with light warm skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Two smooth jet black gigantic round space buns very wide apart at ear level, full short blunt fringe ending just above eyebrows, no hair down the neck. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "crown-chain",
+        "origin": "text",
+        "seed": 3655,
+        "sha256": "34ca7016d85e6165e04655017199b57d29ec7ebefa56348cb4dd8253c5c79713",
+        "family": "crown-chain",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 32 year old woman with olive skin, deep brown eyes and freckles. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: One ornate honey blonde thick three strand plait wrapped around the entire head like a raised braided crown from ear to ear, open forehead and rest tucked at the nape. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "rain",
+        "origin": "text",
+        "seed": 3686,
+        "sha256": "d162afe87ff0c60137180a8162c2e254801c83b5a70a32f44abe1e472db6a28d",
+        "family": "rain",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 39 year old man of Spanish descent, olive skin, clean shaven face. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Dark brown wet-look shoulder length wavy hair smoothly slicked back from the forehead with defined glossy clumps and damp curled tendrils fall behind the ears, both ears exposed. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "sculpt",
+        "origin": "text",
+        "seed": 3717,
+        "sha256": "d62ef201131bed8d49df1ffce375d3fdfe401a24899185beafa054061c169c0f",
+        "family": "sculpt",
+        "prompt": "A square salon catalog portrait, one fictional adult, a Black 35 year old woman with rich deep brown skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A very short neat jet black pixie molded into meticulously defined glossy sculpted finger waves all over the head, deep side part and short scalloped sideburns, smooth open forehead. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "pixie-bowl",
+        "origin": "text",
+        "seed": 3748,
+        "sha256": "0e5c694565076db56db2598688ddaf43df7432e8c8d8c5cfdb345122e4df10fa",
+        "family": "pixie-bowl",
+        "prompt": "A square salon catalog portrait, one fictional adult, a white 36 year old woman with a light complexion. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A strikingly symmetrical platinum blonde bowl pixie with a smooth cap of white blonde hair ending precisely above the ears in an absolutely horizontal full fringe halfway down the forehead. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "da-cut",
+        "origin": "text",
+        "seed": 3779,
+        "sha256": "e20f2ffdafcc972a9dc03de174b894f3038a3222dd8d49cdf08edab417c00e7b",
+        "family": "da-cut",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 29 year old Northern European man with a clean shaven face and blue eyes. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A rock and roll vintage smooth wet glossy chestnut ducktail pompadour, slicked sides and one big dark curl bending forward over the center of the forehead. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "double-fade",
+        "origin": "text",
+        "seed": 3810,
+        "sha256": "833355b51e1a143e645ae16ff56959c589923b0c1d502fd158f81621c7fa8118",
+        "family": "double-fade",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 33 year old Black man with medium brown skin, clean shaven. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A burst fade with a wide short cloud of distinctly separated tightly curled black hair with golden blonde top half and long tight coils cascading down behind each bare ear. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "spider",
+        "origin": "text",
+        "seed": 3841,
+        "sha256": "98975fd92a97e2c3c11921d9d8860cec9bb14b269759a4f30372edc5917a8e64",
+        "family": "spider",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 46 year old African American man with dark skin and smooth shaven jaw. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Very intricate geometrically patterned short black cornrows curving towards the sides of the head around a center part near the front, bare temples, crisp hairline and high fade, two short individual braids frame each temple. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      }
+    ]
+  },
+  {
+    "file": "training-12.npz",
+    "sha256": "a00b6059bc301c35a0ace227653a964b1637ad9faee4b141a8c636d4450f2c21",
+    "split": "training",
+    "cases": [
+      {
+        "id": "air-crop",
+        "origin": "text",
+        "seed": 3872,
+        "sha256": "f4a42c9772f772f2ed6efef52e7892ff5cbc1c95995b8d0ba1e8f531ab7ade1d",
+        "family": "air-crop",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 31 year old Indian woman with medium brown skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Ultra short fluffy tousled and wispy black pixie with delicate feathered short curls over her upper forehead like soft baby bangs and natural sideburns, visible ears. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "scallop",
+        "origin": "text",
+        "seed": 3903,
+        "sha256": "636b128278ee8e6fa85d7c8405af5481f2a9a553f218d91fe8e2c286995c696d",
+        "family": "scallop",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 26 year old Japanese woman with a pale complexion and mid brown eyes. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Black chin length art deco bob with a short curved fringe cut in three bold successive arcs forming sharp points, curved smooth side locks closest to the face. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "fluffy-bun",
+        "origin": "text",
+        "seed": 3934,
+        "sha256": "56d5b762b2fcf689156532f00f970f2f5fa207a365179a77554fd96b01b7026a",
+        "family": "fluffy-bun",
+        "prompt": "A square salon catalog portrait, one fictional adult, a Brazilian 39 year old woman with tan warm skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A romantic loose formal updo with a dramatic side part, soft wavy pieces framing each cheek at jaw length, dark auburn twisted chignon peeking out visibly behind the right ear. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "rope-rows",
+        "origin": "text",
+        "seed": 3965,
+        "sha256": "fd50a549cf0ad03242c2a9c977341df154f917efce5cbe49e89ffb8e7c4f8d12",
+        "family": "rope-rows",
+        "prompt": "A square salon catalog portrait, one fictional adult, a Black 42 year old woman with medium deep skin and a soft wide smile. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Wide chunky smooth two strand flat twists in parallel diagonal bands sweeping back from the forehead towards a single large low braided bun visible on the left side at ear level. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "samurai",
+        "origin": "text",
+        "seed": 3996,
+        "sha256": "7b74be440aaf83424398bb19e27b400eaec5009e693075c90e31aa269971ef27",
+        "family": "samurai",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 25 year old South Korean man with dark brown eyes and a clean shaven jaw. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A very clean high skin fade on both sides with dark straight longer top hair pulled back into a small high topknot on the crown, high forehead. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "pour",
+        "origin": "text",
+        "seed": 4027,
+        "sha256": "bca44466396ed621931d695cf8defa75a43b32f79c33fa5384ef7c8896f29361",
+        "family": "pour",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 64 year old Indian woman with a warm brown complexion. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Very long silver grey hair with a center part cascading to the chest in gentle graduated S waves, silver streaks illuminate both sides of the face, forehead visible. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "half-twins",
+        "origin": "text",
+        "seed": 4058,
+        "sha256": "7ed8cada14358158927744578b0bdde466c2541280847a014c1c4175922c3345",
+        "family": "half-twins",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 26 year old Japanese woman with a pale complexion and mid brown eyes. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Half up half down hairstyle with two small high buns high on both sides and very long straight black hair falling in two thick panels to the chest, wispy brow bangs. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "low-plaits",
+        "origin": "text",
+        "seed": 4089,
+        "sha256": "8bc8862f4092b9e0f6d2b9ff353c03e03df80c762c13f546ac66bb25b2c7b7eb",
+        "family": "low-plaits",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 31 year old Indian woman with medium brown skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Two thick loose milkmaid style dark brown three strand braids hanging down in front from just below the ears, a perfectly straight center part and two curved face framing tendrils. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "vertical",
+        "origin": "text",
+        "seed": 4120,
+        "sha256": "6d765d6889b586e1eb57ff6788fd7b2a61815cd57d45df4f7a2be5a5c019ffc6",
+        "family": "vertical",
+        "prompt": "A square salon catalog portrait, one fictional adult, an Indian man in his early thirties with short beard stubble and dark brown eyes. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Spiky short brush cut with distinctly upright dry black hair, flat square silhouette on top, very short tapered sides and a razor thin visible diagonal part. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      }
+    ]
+  },
+  {
+    "file": "training-13.npz",
+    "sha256": "08d476fc42cd64ee931867f01c76e56b19ccdb384ac87fe71a49f87b4f160d0c",
+    "split": "training",
+    "cases": [
+      {
+        "id": "villain",
+        "origin": "text",
+        "seed": 4151,
+        "sha256": "f7b761b9c9c4dc6a38dd585817327d2fc112654cb769a3fdf0b5178994f5c8f6",
+        "family": "villain",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 57 year old man with a sun kissed face and natural smile lines. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Dark salt and pepper hair slicked straight back in defined ridges with a prominent natural pointed widow's peak, long silver temples combed neatly back, ears visible. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "candles",
+        "origin": "text",
+        "seed": 4182,
+        "sha256": "483e7866106b0858eeadbd6cd118a259ad9e416e6a630938c809a54aa90e38d2",
+        "family": "candles",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 33 year old Black man with medium brown skin, clean shaven. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: High top of tight golden copper coils standing vertically like dozens of tiny corkscrews with the curls defined all the way to their ends, short black hair covering temples. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "c-shape",
+        "origin": "text",
+        "seed": 4244,
+        "sha256": "cae28ad8120dc4b71e4edda4b387bf6e1b2b704cbcd5e769b9daa83bac53531e",
+        "family": "c-shape",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 38 year old East Asian woman with light warm skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Long glossy straight dark chestnut hair with very pronounced C shaped layers curling inward step by step from the cheekbones, chin, collarbones to the chest, center part. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "brushed-coils",
+        "origin": "text",
+        "seed": 4275,
+        "sha256": "fdf7f43dd518828b936ab7bc2425feb0ebaf41363d0855b7fa5b8db39ebe5de6",
+        "family": "brushed-coils",
+        "prompt": "A square salon catalog portrait, one fictional adult, a Black 35 year old woman with rich deep brown skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: An asymmetrical cloud of brushed out natural black coily hair with most of the volume sweeping to her left almost covering one eye and the other side brushed flat back to reveal the ear. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "halo-fringe",
+        "origin": "text",
+        "seed": 4306,
+        "sha256": "25a3509770834cdae735407f369af39c429c91fdad76abf89f2024c44210be5f",
+        "family": "halo-fringe",
+        "prompt": "A square salon catalog portrait, one fictional adult, a white 36 year old woman with a light complexion. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A wide airy platinum blonde all over very short curly cut with a delicate full halo of tiny separated curly wisps over her forehead, micro corkscrew bangs, ears visible. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "slick-bixie",
+        "origin": "text",
+        "seed": 4337,
+        "sha256": "3f4398a94775c1e95bfe81548147bfa21b88d3c3c68b9ff6088bfcb81e072dc9",
+        "family": "slick-bixie",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 64 year old Indian woman with a warm brown complexion. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Silver wet look short smooth bixie with a very low deep side part, an immaculate diagonal sweeping bang across her forehead, long panels tucked around both ears. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "orbit",
+        "origin": "text",
+        "seed": 4368,
+        "sha256": "491e05fd20315fff2e770e01a229c3c01b46aa9a555fc29c4ae8f8a55515c770",
+        "family": "orbit",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 29 year old Ghanaian woman with medium-dark warm brown skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Hundreds of tightly woven microbraids in black and copper form two oversized high braided buns high above the head, two thin braids hang down just in front of each ear, clean center part. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "veil-hime",
+        "origin": "text",
+        "seed": 4399,
+        "sha256": "7bf8bc02662f98d260cb8d2e522359bbc64df19207f15d21eacc84335da0f82f",
+        "family": "veil-hime",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 31 year old Indian woman with medium brown skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Glossy deep wine red Hime haircut with no bangs, middle part, two perfectly straight blunt panels framing the face cut at cheek length and additional long perfectly straight sections extending to the chest. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "side-mane",
+        "origin": "text",
+        "seed": 4430,
+        "sha256": "d122d88e4f9fef8858b1d6d79b1add9fa4ed7a453d255cbb13b470ac2e9739d7",
+        "family": "side-mane",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 32 year old woman with olive skin, deep brown eyes and freckles. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Very dramatic side parted Hollywood waves with a thick mane of smooth gold blonde waves thrown entirely over the right shoulder, sleek on the other side tucked behind the left ear. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      }
+    ]
+  },
+  {
+    "file": "training-14.npz",
+    "sha256": "13ff80b3236f1506c0e2c05ec527b02dcc9f0169ef1d5301339e4fd4909277c4",
+    "split": "training",
+    "cases": [
+      {
+        "id": "marcel",
+        "origin": "text",
+        "seed": 4461,
+        "sha256": "2d8f67d7a88537b69ac0700f637346992b478b6871f39f9a7ac737a6750668fe",
+        "family": "marcel",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 56 year old white woman with a freckled face. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Short chin length platinum blonde bob with pronounced gleaming parallel S-shaped Marcel waves set close to the head with a deep side part and curled under ends. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "sliced",
+        "origin": "text",
+        "seed": 4523,
+        "sha256": "ac510c9c975f2680f186840d2c976b0ca465a2f57bae9e268504a229493aa088",
+        "family": "sliced",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 32 year old woman with olive skin, deep brown eyes and freckles. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A short asymmetric sharp straight copper wedge bob falling over the cheekbone on one side, short enough to show the full ear on the other, sharp blunt diagonal fringe on the forehead. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "box-fro",
+        "origin": "text",
+        "seed": 4554,
+        "sha256": "24f99a7821a29d0536a2951415496c0396e404fd4fced8af10ddb14c21491dd8",
+        "family": "box-fro",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 46 year old African American man with dark skin and smooth shaven jaw. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A wide geometrical square afro with the crown neatly shaped into a broad level top and vertical sides, dense salt and pepper tight coils. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "fringe-pony",
+        "origin": "text",
+        "seed": 4585,
+        "sha256": "f09e7a4893e6011ebcd3c03c921b39c165d9c194c46416a1c639a7e2da5ebf1f",
+        "family": "fringe-pony",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 30 year old Mexican woman with a warm complexion. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A very high sleek jet black ponytail with thick straight blunt black bangs, most of the long sleek tail visible falling over her left shoulder almost down to the chest. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "wavy-tails",
+        "origin": "text",
+        "seed": 4616,
+        "sha256": "ebfcfa805f50b5c92df71306412b3d00e72958b1edc0a054d635fe7f5052cf9b",
+        "family": "wavy-tails",
+        "prompt": "A square salon catalog portrait, one fictional adult, a Brazilian 39 year old woman with tan warm skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Two low loose bunches with wavy honey brown hair draped in front of the shoulders, elastic bands below the ears, a loose side part and a side swept long bang. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "halo-band",
+        "origin": "text",
+        "seed": 4647,
+        "sha256": "cfcb1b9780ada7c546098dad50ab89a9a7ed78e6a17a63e993f1d625406412bf",
+        "family": "halo-band",
+        "prompt": "A square salon catalog portrait, one fictional adult, a white 36 year old woman with a light complexion. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Long casual dark blonde wavy hair in a half up half down style with an accent of one clearly visible wide braided headband going all the way across the crown from ear to ear, middle part framing the open forehead. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "stepped-bob",
+        "origin": "text",
+        "seed": 4678,
+        "sha256": "b3bf6e0b222c3971de4b02334585abc0ef81a815abea1a847a3966653ceea978",
+        "family": "stepped-bob",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 26 year old Japanese woman with a pale complexion and mid brown eyes. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Straight dark indigo chin length geometric step bob with crisp stepped sections at the cheekbones and a strip of bright azure hair at both temples, full fine fringe. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      }
+    ]
+  },
+  {
+    "file": "dev-00.npz",
+    "sha256": "054e98d173d0122afa3f1c6b2955870546bb71c9d25a7c6640609a6aa0805cf1",
+    "split": "dev",
+    "cases": [
+      {
+        "id": "feather-crop",
+        "origin": "text",
+        "seed": 1733,
+        "sha256": "5a82fc0fa4ed5cdcdaa46528d6346642637b3ccdca0fdf66a368368f9f11ab1d",
+        "family": "feather-crop",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 56 year old white woman with a freckled face. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: An elegant feathered silver pixie with tapered nape and airy broken baby bangs swept to one side, ears visible. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "braid-knot",
+        "origin": "text",
+        "seed": 1795,
+        "sha256": "1b008cbc3bf18fd983669997a3c9282e6393f4dac653b2c7a127ba1bbb149147",
+        "family": "braid-knot",
+        "prompt": "A square salon catalog portrait, one fictional adult, a Black 35 year old woman with rich deep brown skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Intricate copper and black feed-in microbraids woven tightly into a single neat high knot centered on the top of her head, neck exposed. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "plume",
+        "origin": "text",
+        "seed": 1826,
+        "sha256": "6d0b7b6a34e256a4768d1910b099941b752fd8b147a3c00396de0bf51471456d",
+        "family": "plume",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 29 year old Northern European man with a clean shaven face and blue eyes. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A dramatic platinum blonde faux hawk rising to one textured crest at the front, darker roots, very short faded sides. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "bottleneck",
+        "origin": "text",
+        "seed": 1857,
+        "sha256": "5a2853d3a837ad2ffaf3cff151bdaad53b3acd1a59df1a713e9b73b6a085c816",
+        "family": "bottleneck",
+        "prompt": "A square salon catalog portrait, one fictional adult, a Brazilian 39 year old woman with tan warm skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: A voluminous dark chestnut blowout extending past the shoulders, face-framing layers, short narrow bottleneck bangs at the center separating into longer feathered curtain bangs at the temples. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "midi-coils",
+        "origin": "text",
+        "seed": 1888,
+        "sha256": "aa46a2d86005c2b24c29c2e96ec6de63d59b8ef56ed934773185074c3006dcb7",
+        "family": "midi-coils",
+        "prompt": "A square salon catalog portrait, one fictional adult, a Black 42 year old woman with medium deep skin and a soft wide smile. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Medium length shoulder grazing dense small natural black corkscrew coils with a deep side part, dark amber tips at the ends, forehead visible. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "twist-rope",
+        "origin": "text",
+        "seed": 1950,
+        "sha256": "a2fc88e562497f99e04c4e71780c5cf7a8f6aa5e89361aee99cc1f40dc695ac2",
+        "family": "twist-rope",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 29 year old Ghanaian woman with medium-dark warm brown skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Long chunky two strand Senegalese rope twists reaching to the chest, deep blue black, neatly parted down the middle, falling in two even groups over the front of the shoulders. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "clavicle-cut",
+        "origin": "text",
+        "seed": 2074,
+        "sha256": "caa2a048a1a8622b7860e3d8fd7fc6f1b0f64feac57a28229d48861ffb5d2231",
+        "family": "clavicle-cut",
+        "prompt": "A square salon catalog portrait, one fictional adult, a white 36 year old woman with a light complexion. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: Smooth icy blonde collarbone length hair, delicate wisps near the chin and a deep sharply drawn side part, ends flick up at the collarbone. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a flat matte dark teal crew neck shirt. Plain seamless slate blue studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      },
+      {
+        "id": "mixie",
+        "origin": "text",
+        "seed": 2167,
+        "sha256": "869c980c05896f3bef23883e1f4936dec3c3979638882ee47dc33e26ab509bf3",
+        "family": "mixie",
+        "prompt": "A square salon catalog portrait, one fictional adult, a 38 year old East Asian woman with light warm skin. Straight-on eye level head and shoulders shot. Looking directly into camera, upright, eyes open, a relaxed natural expression. Professional hairstyle: An edgy shaggy dark chocolate pixie mullet, short straight bangs and thin choppy long tails flicking out just below the ears with visible light tips. The full hairstyle is visible including the entire top and all ends, clear space above the head and on both sides. Wearing a plain ivory crew neck t-shirt. Plain seamless light dove grey studio backdrop. Realistic skin with pores. Detailed individual strands and natural flyaways, soft daylight through a large diffuser, soft rim light, realistic color photography, crisp focus. No writing, jewelry, eyewear, hats or props."
+      }
+    ]
+  }
+]

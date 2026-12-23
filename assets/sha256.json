@@ -1,0 +1,17 @@
+{
+  "LICENSE.LITERT.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+  "LICENSE.MEDIAPIPE.txt": "8707eef0533987efc5b155d64761eeb6e20793f50b9bd1a68dad1cf4719d0ed8",
+  "LICENSE.XNNPACK.txt": "63f519e15726f4c4f830bd958f694c84fecb4e0a4cacc527d2696bb71ef95ada",
+  "LICENSE.YUNET.txt": "c83b8120c50ccbd4c4f96edf53141bdd566ebb8f8e9227e415326aa1b1aba958",
+  "blaze_face_short_range.tflite": "b4578f35940bf5a1a655214a1cce5cab13eba73c1297cd78e1a04c2380b0152f",
+  "correction.tflite": "ed53abe9c74a5dd2efe07faf075d4e40001184a69531ba91ccd0db6dbe27af22",
+  "face_landmarks_single_frame.tflite": "1daa04f631a8592b92cca082240645b8c1cb0b0c1ff7ee9b031fa4fb8842dbc2",
+  "hair_segmenter.tflite": "2628cf3ce5f695f604cbea2841e00befcaa3624bf80caf3664bef2656d59bf84",
+  "selfie_multiclass.tflite": "c6748b1253a99067ef71f7e26ca71096cd449baefa8f101900ea23016507e0e0",
+  "skin.wasm": "6bc1fbd27405d23a040f395a7f09c0cc9f29215882491b12a5423aaf3591ea91",
+  "wasm/litert.js": "d450d79ccb98fd6c174ec1b96cff5d817c8ace70e88906b7c21bdec2de7a8c8b",
+  "wasm/litert_wasm_compat_internal.js": "0f876cfccbd59f938eb2308dd2b85ef5a1c74af20dfbf1bd9e5ac2cb083dd3c8",
+  "wasm/litert_wasm_compat_internal.wasm": "4190033238e53ec86b832bad4649851ad111025c226c1688cfae20e1f8fe8926",
+  "yunet.onnx": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+  "yunet.tflite": "97a768ad68f8af24287e93bb9234f70ef3fa14ac0c6c824d5f09a6da59e18b93"
+}

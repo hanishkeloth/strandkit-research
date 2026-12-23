@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Hair mask refinement under occlusion · Hanish Keloth</title>
+<meta name="description" content="Nine CPU training runs test how a small hair refiner responds to solid and textured obstacles on synthetic portraits. Technical preprint with data and code.">
+<meta name="author" content="Hanish Keloth">
+<meta name="citation_title" content="Hair mask refinement under occlusion">
+<meta name="citation_author" content="Hanish Keloth">
+<meta name="citation_publication_date" content="2026/12/23">
+<meta name="citation_pdf_url" content="https://hanishkeloth.github.io/strandkit-research/paper/strandkit.pdf">
+<meta name="citation_technical_report_number" content="01">
+<meta name="citation_language" content="en">
+<link rel="canonical" href="https://hanishkeloth.github.io/strandkit-research/paper/">
+<link rel="icon" href="../demo/mark.svg">
+<link rel="stylesheet" href="screen.css"></head>
+<body><header><a href="../">StrandKit Research</a>
+<a href="https://github.com/hanishkeloth/strandkit-research">Code and data</a><a href="strandkit.pdf">Download PDF</a></header>
+<main><article><section><div class="kicker">Technical preprint · 23 December 2026</div>
+<h1>Hair mask refinement under occlusion</h1><p class="lead">A controlled study with 123 synthetic portraits</p>
+<p class="profile"><a href="https://github.com/hanishkeloth">Hanish Keloth</a></p>
+<h3>Abstract</h3>
+<p>A hair mask can agree more closely with a reference cutout and still select an object that hides the hair. This study tests that failure using a compact convolutional network that refines a MediaPipe mask on the CPU. It uses synthetic adult portraits and keeps two evaluation sets separate because the first had already informed development.</p>
+<p>Across the 103 additional portraits, the historical model raised mean intersection over union (IoU) from 0.8555 to 0.9005 against estimated masks. The median gain was 0.0026. With an opaque dark rectangle in the image, it labeled 86.7% of the rectangle interior as hair, compared with 51.9% for the base model.</p>
+<p>Three matched training seeds per recipe show that adding flat rectangles reduced this error from 86.4% to 12.2%. A matched striped rectangle exposed a remaining weakness. A third recipe varied the texture during training and changed the striped rectangle error from 60.3% to 45.8%. The same change raised dark-rectangle error to 63.2%. A better score on a single test pattern is therefore insufficient evidence of robustness. The study does not establish real-camera accuracy.</p>
+<div class="stats">
+<span><b>20,237</b> trainable parameters</span>
+<span><b>83,760 B</b> refiner file</span>
+<span><b>9.2 ms</b> median correction</span>
+</div>
+<h3>Why test an object with a known boundary?</h3>
+<p>In a hair-color preview, a false positive can recolor a headband or part of an ear. When reference masks also come from segmentation, agreement can reward shared mistakes. Inserting an opaque object makes every pixel inside its boundary a known negative. This gives a second test whose labels do not come from the segmenter.</p>
+<p class="note">Measurements cover the hair mask only. The timing is a warm, single-threaded WebAssembly measurement on one Apple M5 Max. Detection and rendering are excluded. This technical report has not been peer reviewed.</p>
+<p class="source"><a href="https://hanishkeloth.github.io/strandkit-research/">Try the interactive occlusion test</a></p>
+</section><section><h2>Refining an existing hair mask</h2>
+<p>Prior work has shown how to segment and recolor hair on mobile hardware [1] and how to train matting models with imperfect labels [2]. CascadePSP separates refinement from initial segmentation [3]. Here the second model is specific to hair and receives both image cues and face-relative coordinates. The study concerns mask errors, with no generative change to a portrait.</p>
+<h3>Inference pipeline</h3>
+<div class="stats">
+<span><b>1. Base</b> 512 x 512</span>
+<span><b>2. Refine</b> 96 x 96 x 8</span>
+<span><b>3. Blend</b> 512 x 512</span>
+</div>
+<p class="note">Figure 1. The second stage also takes RGB and two eye points from the unmodified portrait. For each occlusion probe the RGB and base prediction change, while the eye points stay fixed.</p>
+<p>The MediaPipe Hair Segmenter [4] receives RGB in [0, 1] with a fourth input channel set to zero. Two output logits give the hair probability. BlazeFace [5] supplies eye locations. The horizontal axis follows the eyes. One unit equals their separation. The origin is the eye midpoint, with positive vertical coordinates pointing down.</p>
+<p>The refiner receives three scaled color channels, luminance relative to a central face region, the local 3 x 3 luminance range, absolute horizontal and signed vertical coordinates, and the base probability. Four samples per coarse cell reduce aliasing. The coordinate features are clipped at three eye separations.</p>
+<h3>Network and reconstruction</h3>
+<p>A two-level encoder-decoder uses skip connections in the style of U-Net [6]. Six 3 x 3 convolution blocks have 12, 16, 24, 24, 16 and 12 output channels. Each uses batch normalization and ReLU. Average pooling halves resolution twice. Nearest-neighbor upsampling and concatenation restore detail. A 1 x 1 convolution and sigmoid yield one probability per cell.</p>
+<p>For each low-resolution neighborhood, fit a slope from luminance to probability using centered cross-products divided by the centered sum of squares plus 0.023. Bilinearly lift the slope, probability and luminance. Apply the slope to the full-resolution luminance residual, then clip to [0, 1]. The local linear model follows guided filtering [7] with a simplified reconstruction.</p>
+<p class="note">The fixed blend moves 78% toward a larger estimate and 75% toward a smaller one. The guarded blend also tests crown evidence, agreement and connectivity. Very low crown mass (below 0.19 in eye-relative area units) suppresses the mask. Source code in src/correction.js specifies the complete rule.</p>
+<h3>When the guard changes the result</h3>
+<p>The guard measures the amount of confident hair in an eye-relative crown region and the disagreement between masks. Where support is sparse it favors additions with similar luminance and a weak signal in the prior. A distance pass discounts isolated regions. With little disagreement the output can equal the original mask. This happened in 39 of the 103 extension portraits.</p>
+</section><section><h2>What the evaluation can measure</h2>
+<p>The 264 examples depict synthetic adults from a hairstyle project. Most originated in a local FLUX.2 [klein] 4B pipeline [8]. Some are edits or crops from generated sheets. Four later synthetic replacements affect three training cases and one case in the original evaluation. The package freezes the tensors used here and records generation metadata where available.</p>
+<div class="scroll" role="region" aria-label="Partition table" tabindex="0"><table><thead><tr>
+<th scope="col">Partition</th>
+<th scope="col">Images</th>
+<th scope="col">Source groups</th>
+<th scope="col">Use</th>
+</tr></thead><tbody>
+<tr>
+<td>Training</td>
+<td>133</td>
+<td>99</td>
+<td>Updates to network weights</td>
+</tr>
+<tr>
+<td>Development</td>
+<td>8</td>
+<td>8</td>
+<td>Checkpoint selection</td>
+</tr>
+<tr>
+<td>Original evaluation</td>
+<td>20</td>
+<td>20</td>
+<td>Recheck after prior use</td>
+</tr>
+<tr>
+<td>Extension</td>
+<td>103</td>
+<td>103</td>
+<td>All remaining eligible cases</td>
+</tr>
+</tbody></table></div>
+<p class="note">Table 1. Recorded edit lineages stay within partitions. The grouping conservatively retains earlier parent links for two replacements. Distinct source records cannot rule out repeated identities or visual similarity.</p>
+<h3>Targets and fitting</h3>
+<p>The clean references are soft alpha masks from estimated and curated cutouts. Their construction combined the same hair segmenter, semantic person masks, local edge and color rules, and some style-specific corrections. This can correlate their errors with those of the system being evaluated. Each training pack contains 192 x 192 RGB, reference alpha, a weakened prior made with a 320-pixel version of the base graph, and two eye points.</p>
+<p>Training draws eight examples per step with replacement. It perturbs scale, pose, lighting, color, the background, eye locations and the prior. All recipes already include occasional ellipses that remove both the label and prior beneath them. Each of 2,700 CPU updates uses AdamW [9], weight decay 0.003, a one-cycle schedule peaking at 0.004 and a gradient norm limit of 2.</p>
+<p>The loss adds pixelwise binary cross-entropy to 0.42 times a soft Dice loss [10]. For prediction p and alpha a, this Dice loss is 1 - (2 sum(p a) + 1) / (sum(p + a) + 1) per image. The first checkpoint with the highest mean clean development IoU wins. Selection uses the direct 96 x 96 output.</p>
+<h3>Paired comparisons</h3>
+<p>The benchmark evaluates 384 x 384 portraits on a 512 x 512 mask grid. Threshold probabilities and alpha at 0.5. IoU divides the intersection by the union. Each portrait has equal weight. A failed face check would keep the prior for the guarded comparison. All 123 cases passed the benchmark check.</p>
+<p>For each contrast, resample whole portraits within a partition 20,000 times with replacement [11]. The 500th and 19,500th ordered means give the 95% interval. Average matched seeds within a portrait first. These descriptive intervals condition on the trained weights and observed cases. They omit label, model-selection and population uncertainty.</p>
+</section><section><h2>The mean hides a few large changes</h2>
+<p>The historical refiner predates the current training packs. The following comparison runs that exact weight file against the current inputs. Direct uses only bilinear enlargement of the network output. Fixed adds luminance guidance and a constant blend. Guarded applies the complete decision rules.</p>
+<div class="scroll" role="region" aria-label="Method table" tabindex="0"><table><thead><tr>
+<th scope="col">Method</th>
+<th scope="col">A IoU</th>
+<th scope="col">B IoU</th>
+<th scope="col">B precision</th>
+<th scope="col">B recall</th>
+<th scope="col">B MAE</th>
+</tr></thead><tbody>
+<tr>
+<td>MediaPipe base</td>
+<td>0.8491</td>
+<td>0.8555</td>
+<td>0.9421</td>
+<td>0.9032</td>
+<td>0.0239</td>
+</tr>
+<tr>
+<td>Direct output</td>
+<td>0.9121</td>
+<td>0.9059</td>
+<td>0.9343</td>
+<td>0.9675</td>
+<td>0.0183</td>
+</tr>
+<tr>
+<td>Fixed blend</td>
+<td>0.9311</td>
+<td>0.9259</td>
+<td>0.9467</td>
+<td>0.9768</td>
+<td>0.0164</td>
+</tr>
+<tr class="emphasis">
+<td>Guarded blend</td>
+<td>0.9272</td>
+<td>0.9005</td>
+<td>0.9457</td>
+<td>0.9497</td>
+<td>0.0189</td>
+</tr>
+</tbody></table></div>
+<p class="note">Table 2. A is the original set (20), B the extension (103). MAE is mean absolute probability error against soft alpha over all pixels. Every other column uses binary masks. Higher is better except for MAE.</p>
+<p>Guarded minus base IoU averaged +0.0781 in A, 95% interval [0.0153, 0.1595], and +0.0450 in B, [0.0258, 0.0683]. In B, 59 improved, 39 tied and 5 declined. Dropping the three largest improvements lowered the B mean gain to 0.0297. The median was 0.0026.</p>
+<p>The fixed blend produced the highest mean clean IoU. Guarding changed B IoU by -0.0255, [-0.0465, -0.0089], relative to that blend. This comparison changes several rules together. It cannot assign the cost to any one rule.</p>
+<figure class="plates">
+<div><img src="figures/B055-rgb.png" alt="B055 synthetic example. B055 input" width="384" height="384"><span>B055 input</span></div>
+<div><img src="figures/B055-base.png" alt="B055 synthetic example. Base 0.1081" width="384" height="384"><span>Base 0.1081</span></div>
+<div><img src="figures/B055-guarded.png" alt="B055 synthetic example. Guarded 0.8326" width="384" height="384"><span>Guarded 0.8326</span></div>
+<div><img src="figures/B055-target.png" alt="B055 synthetic example. Reference" width="384" height="384"><span>Reference</span></div>
+</figure>
+<figure class="plates">
+<div><img src="figures/B070-rgb.png" alt="B070 synthetic example. B070 input" width="384" height="384"><span>B070 input</span></div>
+<div><img src="figures/B070-base.png" alt="B070 synthetic example. Base 0.9477" width="384" height="384"><span>Base 0.9477</span></div>
+<div><img src="figures/B070-guarded.png" alt="B070 synthetic example. Guarded 0.9225" width="384" height="384"><span>Guarded 0.9225</span></div>
+<div><img src="figures/B070-target.png" alt="B070 synthetic example. Reference" width="384" height="384"><span>Reference</span></div>
+</figure>
+<p class="note">Figure 2. The largest gain and loss in B, selected by signed IoU change. B055 recovers much of the missed silhouette. In B070 the extra area reduces precision. These are deliberately extreme cases.</p>
+</section><section><h2>A dark object can look like hair</h2>
+<p>On each portrait replace x in [144, 240) and y in [60, 96) with an opaque neutral rectangle. Set all channels to either 36 or 220 on the 8-bit scale. Run the base network again. Holding clean eye locations fixed isolates mask behavior from detector movement. Count hair in the interior [194, 318) by [82, 126) on the output grid, leaving 5,456 known negatives.</p>
+<div class="bar"><span>Base</span><progress max="1" value="0.51856689" aria-label="Base error"></progress><span>51.86%</span></div>
+<div class="bar"><span>Direct</span><progress max="1" value="0.93541981" aria-label="Direct error"></progress><span>93.54%</span></div>
+<div class="bar"><span>Fixed blend</span><progress max="1" value="0.91941534" aria-label="Fixed blend error"></progress><span>91.94%</span></div>
+<div class="bar"><span>Guarded blend</span><progress max="1" value="0.86734476" aria-label="Guarded blend error"></progress><span>86.73%</span></div>
+<p class="note">Figure 3. Share of the opaque interior labeled hair, on a 0 to 100% scale. Lower is better. The base model makes fewer errors than any refinement here.</p>
+<p>The guarded correction increased dark-object error by 34.88 percentage points over the base model, 95% interval [27.71, 42.30]. It reduced error by 5.21 points relative to fixed blending. For the light object, base and guarded errors were 0.30% and 1.55%. These probes deliberately place an object near the crown. They give no frequency estimate for everyday scenes.</p>
+<h3>A matched training intervention</h3>
+<p>After seeing this failure, the experiment paired a fresh standard fit with a second fit that adds rectangles. As with random erasing [12], the intervention removes visual evidence during training. It also zeros the covered target, softens the border, and either keeps the prior or substitutes a random flat probability with equal chances. This permits disagreement between the prior and the visible surface.</p>
+<p>A separate random stream adds a rotated rectangle to 42% of draws. Four in five colors come from the darker range. Seeds 6217, 6218 and 6219 use the same underlying batch and augmentation stream in each arm. These refits use the frozen packs, so their results differ slightly from the historical file.</p>
+<div class="scroll" role="region" aria-label="Seed table" tabindex="0"><table><thead><tr>
+<th scope="col">Seed</th>
+<th scope="col">Standard IoU</th>
+<th scope="col">Flat IoU</th>
+<th scope="col">Standard error</th>
+<th scope="col">Flat error</th>
+</tr></thead><tbody>
+<tr>
+<td>6217</td>
+<td>0.9005</td>
+<td>0.8988</td>
+<td>84.53%</td>
+<td>11.55%</td>
+</tr>
+<tr>
+<td>6218</td>
+<td>0.9005</td>
+<td>0.8994</td>
+<td>88.43%</td>
+<td>12.81%</td>
+</tr>
+<tr>
+<td>6219</td>
+<td>0.8999</td>
+<td>0.8994</td>
+<td>86.31%</td>
+<td>12.10%</td>
+</tr>
+</tbody></table></div>
+<p class="note">Table 3. Each row covers the same 103 portraits. IoU uses clean frames, error the dark rectangle. Flat indicates training with the extra solid rectangles. No seed was selected for reporting.</p>
+</section><section><h2>Changing only the surface pattern</h2>
+<p>Across three seeds, flat-cover training changed clean IoU by -0.0011, 95% interval [-0.0025, 0.0003]. For the dark rectangle its mean error fell by 74.27 percentage points, with a signed interval of [-80.24, -68.02]. Error on a striped, tilted ellipse remained 41.3%, above the unrefined segmenter&#x27;s 16.6%.</p>
+<h3>Matching color, area and pose</h3>
+<p>The first rectangle and ellipse differ in more than texture. A follow-up crossed solid and striped fills with two shapes. Both shapes have center (144, 72) and the same rotation, with major axis direction (0.8, 0.6). The ellipse has radii 46 and 21. Multiplying these radii by half the square root of pi gives the half-widths of an equal-area rectangle.</p>
+<p>A pixel has RGB (g, g + 6, g + 11). The stripes alternate g = 40 and 66 in a 5 to 6 ratio, with phase (x + 2y) modulo 11. The solid fill uses the rounded average g = 54. Score the inner 80% of both linear dimensions. Each core contains 3,438 output pixels. The six trained files are unchanged.</p>
+<div class="bar"><span>Solid rectangle</span><progress max="1" value="0.01775793" aria-label="Solid rectangle error"></progress><span>1.78%</span></div>
+<div class="bar"><span>Striped rectangle</span><progress max="1" value="0.60262514" aria-label="Striped rectangle error"></progress><span>60.26%</span></div>
+<div class="bar"><span>Solid ellipse</span><progress max="1" value="0.00611667" aria-label="Solid ellipse error"></progress><span>0.61%</span></div>
+<div class="bar"><span>Striped ellipse</span><progress max="1" value="0.41324075" aria-label="Striped ellipse error"></progress><span>41.32%</span></div>
+<p class="note">Figure 4. The same three models see the same portraits in all four conditions. Bars use a 0 to 100% scale. The solid ellipse bar is small because fewer than 1% of its interior pixels were labeled hair.</p>
+<p>Stripes increased the flat-trained model&#x27;s error by 58.49 points on rectangles, [52.00, 64.85], and by 40.71 on ellipses, [34.40, 47.21]. The ellipse increase minus the rectangle increase was -17.77 points, [-21.00, -14.60]. This establishes sensitivity to the tested pattern under these rendering choices.</p>
+<h3>Does the method also remove visible hair?</h3>
+<p>Outside each object, exclude every pixel within a three-source-pixel square margin. On the original dark rectangle, exterior IoU moved from 0.8680 to 0.8526, with a change interval of [-0.0342, 0.0007]. On the matched solid rectangle, recall moved from 0.9011 to 0.8861, [-0.0320, -0.0023]. The intervention can remove some hair as well as the cover.</p>
+<p class="note">The cases and probes were examined in sequence. These intervals are descriptive and carry no multiple-comparison correction. The study did not preregister a confirmatory hypothesis.</p>
+<figure class="plates five">
+<div><img src="figures/occlusion-input.png" alt="B070 dark cover, seed 6217. Input" width="384" height="384"><span>Input</span></div>
+<div><img src="figures/occlusion-prior.png" alt="B070 dark cover, seed 6217. Base 100.0%" width="384" height="384"><span>Base 100.0%</span></div>
+<div><img src="figures/occlusion-refit.png" alt="B070 dark cover, seed 6217. Standard 100.0%" width="384" height="384"><span>Standard 100.0%</span></div>
+<div><img src="figures/occlusion-covers.png" alt="B070 dark cover, seed 6217. Flat 17.4%" width="384" height="384"><span>Flat 17.4%</span></div>
+<div><img src="figures/occlusion-mixed.png" alt="B070 dark cover, seed 6217. Mixed 100.0%" width="384" height="384"><span>Mixed 100.0%</span></div>
+</figure>
+<p class="note">Figure 5. B070 with the dark rectangle and seed 6217. Rust marks errors inside the scored core. The next section describes mixed training. This is a single demonstration, not a cohort estimate.</p>
+</section><section><h2>Texture training changes the tradeoff</h2>
+<p>One additional recipe tests whether a more varied fill helps. It reuses the three seeds, optimization schedule, image draws and rectangle geometry. A third random stream varies 75% of the added covers using a coarse random field, a sinusoid or two-level bands, with a weak smooth lighting gradient. The remaining covers stay flat.</p>
+<p>Two further objects use a fourth-power superellipse centered at (218, 88) with radii 41 and 19. The major axis points along (0.8, -0.6). One object has a 7 x 9 pixel checker pattern, the other a smooth two-axis color gradient. Both use the inner 80% of the radius for scoring. They test transfer on the same 103 backgrounds. All checkpoints were frozen before scoring.</p>
+<div class="scroll" role="region" aria-label="Test object table" tabindex="0"><table><thead><tr>
+<th scope="col">Test object</th>
+<th scope="col">Base</th>
+<th scope="col">Standard</th>
+<th scope="col">Flat</th>
+<th scope="col">Mixed</th>
+<th scope="col">Change</th>
+<th scope="col">95% interval</th>
+</tr></thead><tbody>
+<tr>
+<td>Dark</td>
+<td>51.86%</td>
+<td>86.42%</td>
+<td>12.15%</td>
+<td>63.19%</td>
+<td>+51.04</td>
+<td>[43.9, 58.2]</td>
+</tr>
+<tr>
+<td>Light</td>
+<td>0.30%</td>
+<td>2.52%</td>
+<td>0.54%</td>
+<td>1.77%</td>
+<td>+1.23</td>
+<td>[0.2, 2.8]</td>
+</tr>
+<tr>
+<td>Solid box</td>
+<td>11.38%</td>
+<td>72.35%</td>
+<td>1.78%</td>
+<td>20.80%</td>
+<td>+19.02</td>
+<td>[14.3, 24.1]</td>
+</tr>
+<tr>
+<td>Striped box</td>
+<td>27.79%</td>
+<td>80.97%</td>
+<td>60.26%</td>
+<td>45.77%</td>
+<td>-14.49</td>
+<td>[-17.6, -11.6]</td>
+</tr>
+<tr>
+<td>Solid ellipse</td>
+<td>9.53%</td>
+<td>69.60%</td>
+<td>0.61%</td>
+<td>13.44%</td>
+<td>+12.83</td>
+<td>[8.8, 17.3]</td>
+</tr>
+<tr>
+<td>Striped ellipse</td>
+<td>16.62%</td>
+<td>76.09%</td>
+<td>41.32%</td>
+<td>26.61%</td>
+<td>-14.71</td>
+<td>[-18.0, -11.6]</td>
+</tr>
+<tr>
+<td>Checkerboard</td>
+<td>0.13%</td>
+<td>46.20%</td>
+<td>50.29%</td>
+<td>24.26%</td>
+<td>-26.03</td>
+<td>[-29.7, -22.5]</td>
+</tr>
+<tr>
+<td>Gradient</td>
+<td>2.66%</td>
+<td>28.46%</td>
+<td>1.96%</td>
+<td>10.28%</td>
+<td>+8.33</td>
+<td>[5.3, 11.8]</td>
+</tr>
+</tbody></table></div>
+<p class="note">Table 4. Mean object-interior error. Lower is better. The change is mixed minus flat in percentage points. Base is the unrefined segmenter. Standard, flat and mixed average the same three training seeds.</p>
+<h3>Where the improvement reverses</h3>
+<p>On the striped box the mixed recipe reduced mean error by 14.49 points compared with flat training. On the checkerboard the reduction was 26.03 points, yet the base model alone had only 0.13% error. On the dark rectangle the mixed recipe increased error by 51.04 points. The direction of that regression was the same in all three seed pairs.</p>
+<p>Clean IoU was 0.9003 for standard, 0.8992 for flat and 0.8970 for mixed training. The mixed-minus-flat change was -0.0022, [-0.0040, -0.0003]. On the striped box the exterior IoU also changed by -0.0105, [-0.0218, -0.0034]. Reducing error inside an object can coincide with reduced agreement elsewhere.</p>
+<aside class="notice">
+<h3>Interpretation</h3>
+<p>None of the tested refiners consistently rejects unfamiliar objects. A deployment decision needs both visible-hair measurements and known negatives, with patterns representative of the intended camera setting.</p>
+</aside>
+</section><section><h2>What the CPU measurements include</h2>
+<p>The timing run used Apple M5 Max hardware, Node.js v22.22.3 on macOS arm64 and single-threaded LiteRT WebAssembly. After 8 warm-ups, the benchmark made four calls for each of 123 images. It measured elapsed time for the historical network, with frames and eye points already in memory.</p>
+<div class="scroll" role="region" aria-label="Stage table" tabindex="0"><table><thead><tr>
+<th scope="col">Stage</th>
+<th scope="col">Median</th>
+<th scope="col">95th percentile</th>
+</tr></thead><tbody>
+<tr>
+<td>Base segmentation</td>
+<td>37.76 ms</td>
+<td>51.03 ms</td>
+</tr>
+<tr>
+<td>Additional correction</td>
+<td>9.23 ms</td>
+<td>15.41 ms</td>
+</tr>
+<tr class="emphasis">
+<td>Two stages together</td>
+<td>47.19 ms</td>
+<td>65.29 ms</td>
+</tr>
+</tbody></table></div>
+<p class="note">Table 5. The combined percentiles use paired elapsed times. They exclude camera, image decoding, face detection, multi-person checks, cold start, rendering and network transfer. They do not measure phone frame rate.</p>
+<h3>Limits and next evaluation</h3>
+<p>The test set is dominated by generated, front-facing studio portraits. Reused backgrounds, similar framing and label dependence constrain generalization. Real hands, jewelry, glasses, motion blur and changing light may produce different outcomes. No demographic comparisons, clinical assessments, hairstyle-generation ratings or commercial product rankings follow from these measurements.</p>
+<p>An independent follow-up should freeze the decision rule before collection, use consented video with subjects separated across splits, and obtain visible-hair masks from multiple annotators. Report boundary errors around ears and glasses, object leakage, frame-to-frame instability, abstentions and full device latency. Measure the effect on the final rendered preview separately.</p>
+<h3>Reproducing the study</h3>
+<p>The historical file has SHA-256 prefix ed53abe9c74a. The frozen inputs produce a distinct standard refit for seed 6217, cca44dc1ede7, with extension IoU 0.9005. Two same-machine refits produced identical exported bytes. Other platforms may differ. Each training run includes its history, checkpoint step, exported model and per-portrait results.</p>
+<p>Run npm run verify to recheck the recorded analyses. The research guide gives the commands for inference, CPU training and export. The deployment gate, hair and skin demo, and paper source are in the same versioned repository.</p>
+<p class="source"><a href="https://github.com/hanishkeloth/strandkit-research/tree/v0.1.0">Source for version 0.1.0</a></p>
+<h3>Scope of the public software</h3>
+<p class="note">The skin appearance demo is a separate engineering example. It samples image color and contrast with geometric and segmentation checks. The hair study offers no validation of its readings. The browser demo loads local model files and computes the metrics on the device. A separate camera validation would be necessary to assess repeatability across lighting and hardware.</p>
+</section><section><h2>References</h2>
+<ol>
+<li>A. Tkachenka et al. (2019). <a href="https://arxiv.org/abs/1907.06740">Real-time Hair Segmentation and Recoloring on Mobile GPUs</a>.</li>
+<li>A. Levinshtein et al. (2017). <a href="https://arxiv.org/abs/1712.07168">Real-time deep hair matting on mobile devices</a>.</li>
+<li>H. K. Cheng, J. Chung, Y.-W. Tai and C.-K. Tang (2020). <a href="https://arxiv.org/abs/2005.02551">CascadePSP: Toward Class-Agnostic and Very High-Resolution Segmentation via Global and Local Refinement</a>.</li>
+<li>LiteRT Community / Google MediaPipe. <a href="https://huggingface.co/litert-community/MediaPipe-ImageSegmenter-Hair">MediaPipe Image Segmenter: Hair. Model card and license</a>.</li>
+<li>V. Bazarevsky et al. (2019). <a href="https://arxiv.org/abs/1907.05047">BlazeFace: Sub-millisecond Neural Face Detection on Mobile GPUs</a>.</li>
+<li>O. Ronneberger, P. Fischer and T. Brox (2015). <a href="https://arxiv.org/abs/1505.04597">U-Net: Convolutional Networks for Biomedical Image Segmentation</a>.</li>
+<li>K. He, J. Sun and X. Tang (2010). <a href="https://people.csail.mit.edu/kaiming/eccv10/index.html">Guided Image Filtering. European Conference on Computer Vision</a>.</li>
+<li>Black Forest Labs. <a href="https://huggingface.co/black-forest-labs/FLUX.2-klein-4B">FLUX.2 [klein] 4B. Model card for the distilled image generator</a>.</li>
+<li>I. Loshchilov and F. Hutter (2017). <a href="https://arxiv.org/abs/1711.05101">Decoupled Weight Decay Regularization</a>.</li>
+<li>F. Milletari, N. Navab and S.-A. Ahmadi (2016). <a href="https://arxiv.org/abs/1606.04797">V-Net: Fully Convolutional Neural Networks for Volumetric Medical Image Segmentation</a>.</li>
+<li>B. Efron (1979). <a href="https://doi.org/10.1214/aos/1176344552">Bootstrap Methods: Another Look at the Jackknife. Annals of Statistics 7(1), 1-26</a>.</li>
+<li>Z. Zhong, L. Zheng, G. Kang, S. Li and Y. Yang (2017). <a href="https://arxiv.org/abs/1708.04896">Random Erasing Data Augmentation</a>.</li>
+</ol>
+<h3>Authorship, data and interests</h3>
+<p>Hanish Keloth initiated the project and requested the CPU-first investigation. OpenAI Codex assisted with software development, experiment design and execution, analysis, figure production and writing. The study evaluates components of the author&#x27;s own hairstyle project, which has a commercial application. No independent replication or peer review is claimed.</p>
+<p>The study uses synthetic portraits only. No customer camera frames or commercial comparison outputs entered the reported training or evaluation. The project distributes its original code and refiner weights under Apache 2.0. Upstream components retain their own licenses.</p>
+<p class="source"><a href="https://creativecommons.org/licenses/by/4.0/">Paper and project data © 2026 Hanish Keloth · CC BY 4.0</a></p>
+</section></article></main>
+<footer><a href="../">Try the demo</a><a href="https://github.com/hanishkeloth/strandkit-research/blob/v0.1.0/CITATION.cff">Cite the project</a><a href="strandkit.pdf">Download the paper</a></footer>
+</body></html>

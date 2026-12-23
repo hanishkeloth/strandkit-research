@@ -1,0 +1,157 @@
+{
+  "step": 1800,
+  "mean": {
+    "prior": {
+      "iou": 0.7408,
+      "precision": 0.92693,
+      "recall": 0.7811,
+      "mae": 0.03876,
+      "area": 0.1258
+    },
+    "net": {
+      "iou": 0.91673,
+      "precision": 0.94386,
+      "recall": 0.96959,
+      "mae": 0.01522,
+      "area": 0.14884
+    }
+  },
+  "rows": [
+    {
+      "style": "feather-crop",
+      "prior": {
+        "iou": 0.8853,
+        "precision": 0.96697,
+        "recall": 0.9129,
+        "mae": 0.01793,
+        "area": 0.09527
+      },
+      "net": {
+        "iou": 0.88413,
+        "precision": 0.90348,
+        "recall": 0.97634,
+        "mae": 0.0168,
+        "area": 0.10905
+      }
+    },
+    {
+      "style": "braid-knot",
+      "prior": {
+        "iou": 0.31237,
+        "precision": 0.84181,
+        "recall": 0.33185,
+        "mae": 0.03616,
+        "area": 0.01921
+      },
+      "net": {
+        "iou": 0.91023,
+        "precision": 0.93562,
+        "recall": 0.97105,
+        "mae": 0.00652,
+        "area": 0.05056
+      }
+    },
+    {
+      "style": "plume",
+      "prior": {
+        "iou": 0.82721,
+        "precision": 0.98223,
+        "recall": 0.83978,
+        "mae": 0.01858,
+        "area": 0.06717
+      },
+      "net": {
+        "iou": 0.93108,
+        "precision": 0.9773,
+        "recall": 0.95166,
+        "mae": 0.00859,
+        "area": 0.0765
+      }
+    },
+    {
+      "style": "bottleneck",
+      "prior": {
+        "iou": 0.92898,
+        "precision": 0.94489,
+        "recall": 0.9822,
+        "mae": 0.02593,
+        "area": 0.25987
+      },
+      "net": {
+        "iou": 0.93917,
+        "precision": 0.95915,
+        "recall": 0.9783,
+        "mae": 0.01822,
+        "area": 0.25499
+      }
+    },
+    {
+      "style": "midi-coils",
+      "prior": {
+        "iou": 0.93898,
+        "precision": 0.95067,
+        "recall": 0.98707,
+        "mae": 0.02441,
+        "area": 0.21777
+      },
+      "net": {
+        "iou": 0.95188,
+        "precision": 0.96838,
+        "recall": 0.98241,
+        "mae": 0.01533,
+        "area": 0.21278
+      }
+    },
+    {
+      "style": "twist-rope",
+      "prior": {
+        "iou": 0.26497,
+        "precision": 0.89606,
+        "recall": 0.27337,
+        "mae": 0.14064,
+        "area": 0.06055
+      },
+      "net": {
+        "iou": 0.93062,
+        "precision": 0.95299,
+        "recall": 0.9754,
+        "mae": 0.0189,
+        "area": 0.20312
+      }
+    },
+    {
+      "style": "clavicle-cut",
+      "prior": {
+        "iou": 0.83585,
+        "precision": 0.87733,
+        "recall": 0.94647,
+        "mae": 0.03374,
+        "area": 0.15744
+      },
+      "net": {
+        "iou": 0.85242,
+        "precision": 0.88583,
+        "recall": 0.95762,
+        "mae": 0.02638,
+        "area": 0.15777
+      }
+    },
+    {
+      "style": "mixie",
+      "prior": {
+        "iou": 0.93273,
+        "precision": 0.95546,
+        "recall": 0.97513,
+        "mae": 0.01269,
+        "area": 0.12912
+      },
+      "net": {
+        "iou": 0.93433,
+        "precision": 0.96813,
+        "recall": 0.96398,
+        "mae": 0.01104,
+        "area": 0.12598
+      }
+    }
+  ]
+}

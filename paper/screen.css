@@ -1,0 +1,278 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: #17332e;
+  background: #fcfbf8;
+  font:
+    1.15rem/1.64 Georgia,
+    serif;
+}
+header,
+main,
+footer {
+  max-width: 830px;
+  width: 91%;
+  margin: auto;
+}
+header,
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+}
+header {
+  border-bottom: 1px solid #c5d8cf;
+  padding: 22px 0;
+}
+header a:first-child {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #093d34;
+  text-decoration: none;
+}
+header,
+footer,
+h3,
+.meta,
+.kicker,
+th,
+td,
+figcaption,
+.source,
+.note,
+.lead,
+.stats,
+.profile {
+  font:
+    500 1rem/1.55 system-ui,
+    sans-serif;
+}
+h1,
+h2 {
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  margin: 0;
+  line-height: 1.08;
+}
+h1 {
+  font-size: clamp(2.7rem, 6.9vw, 4.3rem);
+  margin: 8px 0 18px;
+}
+h2 {
+  font-size: clamp(2.2rem, 5vw, 2.85rem);
+  margin: 15px 0 24px;
+}
+h3 {
+  font-size: 1.28rem;
+  font-weight: 680;
+  margin: 30px 0 10px;
+  line-height: 1.3;
+}
+p {
+  margin: 12px 0;
+}
+a {
+  color: #05695a;
+  text-underline-offset: 0.18em;
+  overflow-wrap: anywhere;
+}
+a:focus-visible {
+  outline: 3px solid #c36315;
+}
+section {
+  border-bottom: 1px solid #c5d8cf;
+  padding: 37px 0 35px;
+}
+.meta,
+.note,
+figcaption {
+  font-size: 0.93rem;
+  color: #45615a;
+}
+.kicker {
+  color: #006857;
+  font-weight: 700;
+  font-size: 0.84rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.lead {
+  font-family: Georgia, serif;
+  font-size: 1.45rem;
+  margin: 0 0 14px;
+}
+.profile {
+  font-weight: 700;
+}
+.scroll {
+  overflow-x: auto;
+  margin: 24px 0 10px;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-variant-numeric: tabular-nums;
+}
+td,
+th {
+  font-size: 0.91rem;
+  padding: 10px 11px;
+  white-space: nowrap;
+  text-align: right;
+  border-bottom: 1px solid #d2ded8;
+}
+td:first-child,
+th:first-child {
+  text-align: left;
+}
+th {
+  background: #102f2c;
+  color: white;
+  font-weight: 650;
+}
+.emphasis {
+  background: #e0f1eb;
+}
+figure {
+  margin: 25px 0 12px;
+}
+figcaption {
+  margin-top: 12px;
+}
+.plates {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(4, 1fr);
+}
+.plates.five {
+  grid-template-columns: repeat(5, 1fr);
+}
+.plates img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.plates span {
+  font:
+    600 0.85rem/1.3 system-ui,
+    sans-serif;
+}
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 17px;
+  justify-content: space-between;
+  background: #e5f1eb;
+  padding: 22px;
+  margin: 24px 0;
+}
+.stats b {
+  display: block;
+  font-size: 1.3rem;
+  color: #005b4f;
+}
+.bar {
+  display: grid;
+  grid-template-columns: 123px 1fr 70px;
+  align-items: center;
+  font:
+    600 0.9rem/2 system-ui,
+    sans-serif;
+  gap: 9px;
+}
+.bar span:last-child {
+  text-align: right;
+}
+.bar progress {
+  width: 100%;
+  accent-color: #96501e;
+}
+ol {
+  padding-left: 1.3em;
+}
+li {
+  margin: 10px 0;
+  font-size: 1rem;
+}
+.source {
+  font-size: 0.95rem;
+}
+.source a {
+  font-weight: 650;
+}
+.notice {
+  background: #e5f1eb;
+  border-left: 4px solid #006859;
+  padding: 16px 20px;
+}
+.notice h3 {
+  margin-top: 0;
+}
+footer {
+  font-size: 0.9rem;
+  padding: 28px 0 40px;
+}
+@media (max-width: 520px) {
+  .plates {
+    grid-template-columns: 1fr 1fr;
+  }
+  .plates.five {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .bar {
+    grid-template-columns: 96px 1fr 56px;
+    gap: 5px;
+    font-size: 0.78rem;
+  }
+  body {
+    font-size: 1.06rem;
+  }
+  .lead {
+    font-size: 1.15rem;
+  }
+  header {
+    font-size: 0.87rem;
+  }
+  header a:first-child {
+    font-size: 1.05rem;
+  }
+  .stats {
+    display: grid;
+    gap: 9px;
+  }
+  .stats b {
+    display: inline;
+    margin-right: 8px;
+  }
+  section {
+    padding: 25px 0;
+  }
+  h2 {
+    font-size: 2rem;
+  }
+}
+@media print {
+  header,
+  footer {
+    display: none;
+  }
+  section {
+    break-inside: avoid;
+  }
+  body {
+    background: white;
+    font-size: 11pt;
+  }
+  table {
+    width: 100%;
+  }
+  td,
+  th {
+    font-size: 8pt;
+    padding: 4px;
+  }
+}

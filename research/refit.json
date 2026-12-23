@@ -1,0 +1,5296 @@
+{
+  "schema": 1,
+  "model": "cca44dc1ede776d1e12647df207829183b6f49e816ae1c5cd1ecc0ec235095da",
+  "data": "3f4e5c848f8be356a917f62c1d020125664c5930a09534ed74d84796f11be8ee",
+  "rows": [
+    {
+      "key": "A001",
+      "cohort": "original",
+      "base": {
+        "iou": 0.94952167,
+        "precision": 0.96276664,
+        "recall": 0.98571837,
+        "mae": 0.01350091
+      },
+      "direct": {
+        "iou": 0.93575448,
+        "precision": 0.95833783,
+        "recall": 0.97543559,
+        "mae": 0.0146693
+      },
+      "fixed": {
+        "iou": 0.95601621,
+        "precision": 0.9653355,
+        "recall": 0.99000286,
+        "mae": 0.01099394
+      },
+      "guarded": {
+        "iou": 0.94952167,
+        "precision": 0.96276664,
+        "recall": 0.98571837,
+        "mae": 0.01350091
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.68658358,
+          "fixed": 0.56671554,
+          "guarded": 0.56671554
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "A002",
+      "cohort": "original",
+      "base": {
+        "iou": 0.9414374,
+        "precision": 0.94787263,
+        "recall": 0.99284018,
+        "mae": 0.02013483
+      },
+      "direct": {
+        "iou": 0.93118749,
+        "precision": 0.95473237,
+        "recall": 0.97419965,
+        "mae": 0.02065382
+      },
+      "fixed": {
+        "iou": 0.94895774,
+        "precision": 0.95887779,
+        "recall": 0.98921563,
+        "mae": 0.01562964
+      },
+      "guarded": {
+        "iou": 0.95063246,
+        "precision": 0.95582102,
+        "recall": 0.99432214,
+        "mae": 0.01676291
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.90285924,
+          "direct": 0.99945015,
+          "fixed": 0.99853372,
+          "guarded": 0.92228739
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "A003",
+      "cohort": "original",
+      "base": {
+        "iou": 0.26238283,
+        "precision": 0.94918553,
+        "recall": 0.26612092,
+        "mae": 0.09882849
+      },
+      "direct": {
+        "iou": 0.88117635,
+        "precision": 0.91668499,
+        "recall": 0.95789171,
+        "mae": 0.0244135
+      },
+      "fixed": {
+        "iou": 0.90970361,
+        "precision": 0.94040124,
+        "recall": 0.96535976,
+        "mae": 0.03530241
+      },
+      "guarded": {
+        "iou": 0.90200799,
+        "precision": 0.91952318,
+        "recall": 0.97931926,
+        "mae": 0.02350293
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.00641496,
+          "fixed": 0.00274927,
+          "guarded": 0.0058651
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "A004",
+      "cohort": "original",
+      "base": {
+        "iou": 0.76347245,
+        "precision": 0.95192186,
+        "recall": 0.79409286,
+        "mae": 0.03154102
+      },
+      "direct": {
+        "iou": 0.86505123,
+        "precision": 0.92132885,
+        "recall": 0.93404509,
+        "mae": 0.02206581
+      },
+      "fixed": {
+        "iou": 0.89849874,
+        "precision": 0.94303842,
+        "recall": 0.9500597,
+        "mae": 0.01881276
+      },
+      "guarded": {
+        "iou": 0.90163442,
+        "precision": 0.94722641,
+        "recall": 0.94932219,
+        "mae": 0.02040531
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.88746334,
+          "direct": 0.99560117,
+          "fixed": 0.99431818,
+          "guarded": 0.99431818
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "A005",
+      "cohort": "original",
+      "base": {
+        "iou": 0.96577789,
+        "precision": 0.98514996,
+        "recall": 0.98004541,
+        "mae": 0.01285791
+      },
+      "direct": {
+        "iou": 0.96070603,
+        "precision": 0.98638964,
+        "recall": 0.9736122,
+        "mae": 0.01475571
+      },
+      "fixed": {
+        "iou": 0.97560694,
+        "precision": 0.98978234,
+        "recall": 0.98553256,
+        "mae": 0.0107988
+      },
+      "guarded": {
+        "iou": 0.96577789,
+        "precision": 0.98514996,
+        "recall": 0.98004541,
+        "mae": 0.01285791
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.5590176,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 0.97195748
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "A006",
+      "cohort": "original",
+      "base": {
+        "iou": 0.95732755,
+        "precision": 0.96652697,
+        "recall": 0.9901556,
+        "mae": 0.00941983
+      },
+      "direct": {
+        "iou": 0.94330427,
+        "precision": 0.96268115,
+        "recall": 0.97910799,
+        "mae": 0.01249335
+      },
+      "fixed": {
+        "iou": 0.96391493,
+        "precision": 0.97079745,
+        "recall": 0.99269873,
+        "mae": 0.00786418
+      },
+      "guarded": {
+        "iou": 0.95732755,
+        "precision": 0.96652697,
+        "recall": 0.9901556,
+        "mae": 0.00941983
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.14846041,
+          "direct": 0.93365103,
+          "fixed": 0.9103739,
+          "guarded": 0.9103739
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "A007",
+      "cohort": "original",
+      "base": {
+        "iou": 0.94549537,
+        "precision": 0.97845047,
+        "recall": 0.96560281,
+        "mae": 0.0113908
+      },
+      "direct": {
+        "iou": 0.93900628,
+        "precision": 0.9641123,
+        "recall": 0.97301627,
+        "mae": 0.01094341
+      },
+      "fixed": {
+        "iou": 0.96630595,
+        "precision": 0.97839756,
+        "recall": 0.98737199,
+        "mae": 0.00752621
+      },
+      "guarded": {
+        "iou": 0.94549537,
+        "precision": 0.97845047,
+        "recall": 0.96560281,
+        "mae": 0.0113908
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.86418622,
+          "direct": 1,
+          "fixed": 0.99981672,
+          "guarded": 0.99981672
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "A008",
+      "cohort": "original",
+      "base": {
+        "iou": 0.93460475,
+        "precision": 0.94154547,
+        "recall": 0.9921743,
+        "mae": 0.0110838
+      },
+      "direct": {
+        "iou": 0.9295048,
+        "precision": 0.94506058,
+        "recall": 0.98259967,
+        "mae": 0.01268057
+      },
+      "fixed": {
+        "iou": 0.94261603,
+        "precision": 0.94861996,
+        "recall": 0.99333037,
+        "mae": 0.00914417
+      },
+      "guarded": {
+        "iou": 0.93460475,
+        "precision": 0.94154547,
+        "recall": 0.9921743,
+        "mae": 0.0110838
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.80571848,
+          "fixed": 0.71664223,
+          "guarded": 0.71664223
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "A009",
+      "cohort": "original",
+      "base": {
+        "iou": 0.95496814,
+        "precision": 0.97914045,
+        "recall": 0.97480004,
+        "mae": 0.0067402
+      },
+      "direct": {
+        "iou": 0.93067422,
+        "precision": 0.96244898,
+        "recall": 0.96574154,
+        "mae": 0.00858552
+      },
+      "fixed": {
+        "iou": 0.96250591,
+        "precision": 0.98091842,
+        "recall": 0.98087116,
+        "mae": 0.0055511
+      },
+      "guarded": {
+        "iou": 0.95496814,
+        "precision": 0.97914045,
+        "recall": 0.97480004,
+        "mae": 0.0067402
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.97104106,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 0.99926686
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "A010",
+      "cohort": "original",
+      "base": {
+        "iou": 0.97367699,
+        "precision": 0.99008205,
+        "recall": 0.98326741,
+        "mae": 0.00558448
+      },
+      "direct": {
+        "iou": 0.96021468,
+        "precision": 0.9827648,
+        "recall": 0.97666139,
+        "mae": 0.00758166
+      },
+      "fixed": {
+        "iou": 0.97601317,
+        "precision": 0.99069064,
+        "recall": 0.98504747,
+        "mae": 0.00537165
+      },
+      "guarded": {
+        "iou": 0.97367699,
+        "precision": 0.99008205,
+        "recall": 0.98326741,
+        "mae": 0.00558448
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 1,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "A011",
+      "cohort": "original",
+      "base": {
+        "iou": 0.94627915,
+        "precision": 0.96809725,
+        "recall": 0.97673749,
+        "mae": 0.00607778
+      },
+      "direct": {
+        "iou": 0.91783896,
+        "precision": 0.94895303,
+        "recall": 0.9655093,
+        "mae": 0.00823901
+      },
+      "fixed": {
+        "iou": 0.95166416,
+        "precision": 0.96768707,
+        "recall": 0.9828986,
+        "mae": 0.00552404
+      },
+      "guarded": {
+        "iou": 0.94627915,
+        "precision": 0.96809725,
+        "recall": 0.97673749,
+        "mae": 0.00607778
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.916239,
+          "direct": 0.99340176,
+          "fixed": 0.99340176,
+          "guarded": 0.99340176
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "A012",
+      "cohort": "original",
+      "base": {
+        "iou": 0.92032413,
+        "precision": 0.92734937,
+        "recall": 0.99183574,
+        "mae": 0.02686577
+      },
+      "direct": {
+        "iou": 0.91062639,
+        "precision": 0.92399344,
+        "recall": 0.98436199,
+        "mae": 0.02211846
+      },
+      "fixed": {
+        "iou": 0.91880687,
+        "precision": 0.92334521,
+        "recall": 0.99467901,
+        "mae": 0.02011522
+      },
+      "guarded": {
+        "iou": 0.9229928,
+        "precision": 0.92805005,
+        "recall": 0.99413067,
+        "mae": 0.02571594
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.98790323,
+          "fixed": 0.978739,
+          "guarded": 0.978739
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "A013",
+      "cohort": "original",
+      "base": {
+        "iou": 0.76921766,
+        "precision": 0.80253826,
+        "recall": 0.94878853,
+        "mae": 0.0551122
+      },
+      "direct": {
+        "iou": 0.74854646,
+        "precision": 0.81348846,
+        "recall": 0.90362914,
+        "mae": 0.06038159
+      },
+      "fixed": {
+        "iou": 0.75741011,
+        "precision": 0.81302858,
+        "recall": 0.91716225,
+        "mae": 0.05819705
+      },
+      "guarded": {
+        "iou": 0.75741011,
+        "precision": 0.81302858,
+        "recall": 0.91716225,
+        "mae": 0.05771373
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.00953079,
+          "fixed": 0.00568182,
+          "guarded": 0.00568182
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "A014",
+      "cohort": "original",
+      "base": {
+        "iou": 0.92634941,
+        "precision": 0.95863198,
+        "recall": 0.9649221,
+        "mae": 0.02913267
+      },
+      "direct": {
+        "iou": 0.9464612,
+        "precision": 0.9625337,
+        "recall": 0.98266318,
+        "mae": 0.01964895
+      },
+      "fixed": {
+        "iou": 0.95983942,
+        "precision": 0.96677318,
+        "recall": 0.99258326,
+        "mae": 0.01764128
+      },
+      "guarded": {
+        "iou": 0.9358913,
+        "precision": 0.96030736,
+        "recall": 0.97355164,
+        "mae": 0.02740305
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.10190616,
+          "direct": 0.99798387,
+          "fixed": 0.98918622,
+          "guarded": 0.98918622
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "A015",
+      "cohort": "original",
+      "base": {
+        "iou": 0.94276025,
+        "precision": 0.95245031,
+        "recall": 0.98932369,
+        "mae": 0.0248076
+      },
+      "direct": {
+        "iou": 0.92647544,
+        "precision": 0.95306599,
+        "recall": 0.97076622,
+        "mae": 0.02633771
+      },
+      "fixed": {
+        "iou": 0.944416,
+        "precision": 0.95974126,
+        "recall": 0.9833732,
+        "mae": 0.02135136
+      },
+      "guarded": {
+        "iou": 0.94276025,
+        "precision": 0.95245031,
+        "recall": 0.98932369,
+        "mae": 0.0248076
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.85502199,
+          "direct": 0.99560117,
+          "fixed": 0.9917522,
+          "guarded": 0.86711877
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "A016",
+      "cohort": "original",
+      "base": {
+        "iou": 0.90685227,
+        "precision": 0.9143112,
+        "recall": 0.99108427,
+        "mae": 0.02139478
+      },
+      "direct": {
+        "iou": 0.91559037,
+        "precision": 0.94724654,
+        "recall": 0.96478524,
+        "mae": 0.01834472
+      },
+      "fixed": {
+        "iou": 0.93334981,
+        "precision": 0.95147476,
+        "recall": 0.97999858,
+        "mae": 0.01514076
+      },
+      "guarded": {
+        "iou": 0.93334981,
+        "precision": 0.95147476,
+        "recall": 0.97999858,
+        "mae": 0.01506942
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.99945015,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0.00018328,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "A017",
+      "cohort": "original",
+      "base": {
+        "iou": 0.93854435,
+        "precision": 0.94799546,
+        "recall": 0.98948927,
+        "mae": 0.01376721
+      },
+      "direct": {
+        "iou": 0.94018696,
+        "precision": 0.97306439,
+        "recall": 0.96530965,
+        "mae": 0.0165848
+      },
+      "fixed": {
+        "iou": 0.94856184,
+        "precision": 0.97080758,
+        "recall": 0.97641253,
+        "mae": 0.01466806
+      },
+      "guarded": {
+        "iou": 0.94856184,
+        "precision": 0.97080758,
+        "recall": 0.97641253,
+        "mae": 0.01458888
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 1,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0.01154692,
+          "fixed": 0.00843109,
+          "guarded": 0.00843109
+        }
+      }
+    },
+    {
+      "key": "A018",
+      "cohort": "original",
+      "base": {
+        "iou": 0.454606,
+        "precision": 0.97644987,
+        "recall": 0.45964567,
+        "mae": 0.04228076
+      },
+      "direct": {
+        "iou": 0.8280735,
+        "precision": 0.95827795,
+        "recall": 0.85904476,
+        "mae": 0.01539948
+      },
+      "fixed": {
+        "iou": 0.83342621,
+        "precision": 0.97423901,
+        "recall": 0.8522068,
+        "mae": 0.0196892
+      },
+      "guarded": {
+        "iou": 0.84648903,
+        "precision": 0.96230712,
+        "recall": 0.87551803,
+        "mae": 0.01430375
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 1,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0.03922287,
+          "fixed": 0.02327713,
+          "guarded": 0.03848974
+        }
+      }
+    },
+    {
+      "key": "A019",
+      "cohort": "original",
+      "base": {
+        "iou": 0.86141259,
+        "precision": 0.86842031,
+        "recall": 0.99071918,
+        "mae": 0.02369738
+      },
+      "direct": {
+        "iou": 0.89204086,
+        "precision": 0.92372356,
+        "recall": 0.96297374,
+        "mae": 0.01987609
+      },
+      "fixed": {
+        "iou": 0.90838667,
+        "precision": 0.92366412,
+        "recall": 0.98211745,
+        "mae": 0.01937525
+      },
+      "guarded": {
+        "iou": 0.90838667,
+        "precision": 0.92366412,
+        "recall": 0.98211745,
+        "mae": 0.01928173
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 1,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0.00091642,
+          "direct": 0.00274927,
+          "fixed": 0.00183284,
+          "guarded": 0.00183284
+        }
+      }
+    },
+    {
+      "key": "A020",
+      "cohort": "original",
+      "base": {
+        "iou": 0.66667094,
+        "precision": 0.95376232,
+        "recall": 0.68893719,
+        "mae": 0.10445432
+      },
+      "direct": {
+        "iou": 0.92242444,
+        "precision": 0.93095327,
+        "recall": 0.9901658,
+        "mae": 0.02944668
+      },
+      "fixed": {
+        "iou": 0.94047425,
+        "precision": 0.94393509,
+        "recall": 0.99611669,
+        "mae": 0.04063046
+      },
+      "guarded": {
+        "iou": 0.94047425,
+        "precision": 0.94393509,
+        "recall": 0.99611669,
+        "mae": 0.04059319
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 1,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B001",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.88348024,
+        "precision": 0.92608357,
+        "recall": 0.95050613,
+        "mae": 0.02323153
+      },
+      "direct": {
+        "iou": 0.92942369,
+        "precision": 0.94990162,
+        "recall": 0.97733085,
+        "mae": 0.01663905
+      },
+      "fixed": {
+        "iou": 0.94249315,
+        "precision": 0.95220758,
+        "recall": 0.98929142,
+        "mae": 0.01451162
+      },
+      "guarded": {
+        "iou": 0.9383996,
+        "precision": 0.94429251,
+        "recall": 0.99339371,
+        "mae": 0.01667434
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.00696481,
+          "fixed": 0.00366569,
+          "guarded": 0.00366569
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B002",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.96431078,
+        "precision": 0.98115695,
+        "recall": 0.98250633,
+        "mae": 0.00388293
+      },
+      "direct": {
+        "iou": 0.94572351,
+        "precision": 0.97710221,
+        "recall": 0.9671581,
+        "mae": 0.00646913
+      },
+      "fixed": {
+        "iou": 0.97382342,
+        "precision": 0.99117451,
+        "recall": 0.98234129,
+        "mae": 0.0036327
+      },
+      "guarded": {
+        "iou": 0.96431078,
+        "precision": 0.98115695,
+        "recall": 0.98250633,
+        "mae": 0.00388293
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.01337977,
+          "direct": 0.99395161,
+          "fixed": 0.98863636,
+          "guarded": 0.98790323
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B003",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.32620378,
+        "precision": 0.80809279,
+        "recall": 0.35359594,
+        "mae": 0.04942046
+      },
+      "direct": {
+        "iou": 0.89567002,
+        "precision": 0.91076396,
+        "recall": 0.98183286,
+        "mae": 0.00987708
+      },
+      "fixed": {
+        "iou": 0.90936572,
+        "precision": 0.91872053,
+        "recall": 0.9889267,
+        "mae": 0.01655273
+      },
+      "guarded": {
+        "iou": 0.36780941,
+        "precision": 0.81390999,
+        "recall": 0.40158025,
+        "mae": 0.03430543
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.99083578,
+          "fixed": 0.92155425,
+          "guarded": 0
+        },
+        "220": {
+          "base": 0,
+          "direct": 0.01173021,
+          "fixed": 0.00384897,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B004",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.89788467,
+        "precision": 0.9286091,
+        "recall": 0.96446022,
+        "mae": 0.03026332
+      },
+      "direct": {
+        "iou": 0.91566487,
+        "precision": 0.93189763,
+        "recall": 0.98133176,
+        "mae": 0.02202864
+      },
+      "fixed": {
+        "iou": 0.92710131,
+        "precision": 0.9367995,
+        "recall": 0.98895681,
+        "mae": 0.0204188
+      },
+      "guarded": {
+        "iou": 0.92056914,
+        "precision": 0.93090706,
+        "recall": 0.98808037,
+        "mae": 0.02346102
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 1,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B005",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.81789494,
+        "precision": 0.9815205,
+        "recall": 0.83068656,
+        "mae": 0.02890724
+      },
+      "direct": {
+        "iou": 0.90526834,
+        "precision": 0.97007807,
+        "recall": 0.93127214,
+        "mae": 0.01861756
+      },
+      "fixed": {
+        "iou": 0.92208437,
+        "precision": 0.97946581,
+        "recall": 0.94026074,
+        "mae": 0.01624747
+      },
+      "guarded": {
+        "iou": 0.92208437,
+        "precision": 0.97946581,
+        "recall": 0.94026074,
+        "mae": 0.01615453
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 1,
+          "fixed": 0.98478739,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B006",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.85090464,
+        "precision": 0.8623477,
+        "recall": 0.9846447,
+        "mae": 0.0280676
+      },
+      "direct": {
+        "iou": 0.9261179,
+        "precision": 0.94604989,
+        "recall": 0.9777566,
+        "mae": 0.01604763
+      },
+      "fixed": {
+        "iou": 0.94280074,
+        "precision": 0.95357574,
+        "recall": 0.98815682,
+        "mae": 0.01630623
+      },
+      "guarded": {
+        "iou": 0.94280074,
+        "precision": 0.95357574,
+        "recall": 0.98815682,
+        "mae": 0.01621644
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.94758065,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0.00274927,
+          "direct": 0.01264663,
+          "fixed": 0.00971408,
+          "guarded": 0.00971408
+        }
+      }
+    },
+    {
+      "key": "B007",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.96799117,
+        "precision": 0.9880053,
+        "recall": 0.979502,
+        "mae": 0.00308532
+      },
+      "direct": {
+        "iou": 0.94238394,
+        "precision": 0.97248251,
+        "recall": 0.96820183,
+        "mae": 0.00603822
+      },
+      "fixed": {
+        "iou": 0.97189954,
+        "precision": 0.98760222,
+        "recall": 0.98390382,
+        "mae": 0.00338691
+      },
+      "guarded": {
+        "iou": 0.96799117,
+        "precision": 0.9880053,
+        "recall": 0.979502,
+        "mae": 0.00308532
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.04068915,
+          "direct": 0.92723607,
+          "fixed": 0.91330645,
+          "guarded": 0.90505865
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B008",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.92124008,
+        "precision": 0.94263699,
+        "recall": 0.97595291,
+        "mae": 0.02046285
+      },
+      "direct": {
+        "iou": 0.92955714,
+        "precision": 0.96093326,
+        "recall": 0.96606587,
+        "mae": 0.01952966
+      },
+      "fixed": {
+        "iou": 0.95311296,
+        "precision": 0.96844791,
+        "recall": 0.98365798,
+        "mae": 0.01555868
+      },
+      "guarded": {
+        "iou": 0.95440162,
+        "precision": 0.9664219,
+        "recall": 0.98713549,
+        "mae": 0.01598233
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.72324047,
+          "direct": 0.98203812,
+          "fixed": 0.9763563,
+          "guarded": 0.97360704
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B009",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.36973165,
+        "precision": 0.93702771,
+        "recall": 0.37915266,
+        "mae": 0.0917295
+      },
+      "direct": {
+        "iou": 0.85731216,
+        "precision": 0.9512302,
+        "recall": 0.89672745,
+        "mae": 0.02775566
+      },
+      "fixed": {
+        "iou": 0.84122786,
+        "precision": 0.96538615,
+        "recall": 0.86739023,
+        "mae": 0.03956693
+      },
+      "guarded": {
+        "iou": 0.37324417,
+        "precision": 0.93721338,
+        "recall": 0.38281637,
+        "mae": 0.08810678
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.93145161,
+          "fixed": 0.86510264,
+          "guarded": 0.91605572
+        },
+        "220": {
+          "base": 0,
+          "direct": 0.3702346,
+          "fixed": 0.30516862,
+          "guarded": 0.00256598
+        }
+      }
+    },
+    {
+      "key": "B010",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.95533085,
+        "precision": 0.97334334,
+        "recall": 0.98099703,
+        "mae": 0.01440208
+      },
+      "direct": {
+        "iou": 0.92615906,
+        "precision": 0.95920465,
+        "recall": 0.9641363,
+        "mae": 0.01576371
+      },
+      "fixed": {
+        "iou": 0.95988489,
+        "precision": 0.97550429,
+        "recall": 0.98359292,
+        "mae": 0.01080101
+      },
+      "guarded": {
+        "iou": 0.95750172,
+        "precision": 0.97482545,
+        "recall": 0.98177832,
+        "mae": 0.01413327
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.80278592,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B011",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.59782106,
+        "precision": 0.93802389,
+        "recall": 0.62240519,
+        "mae": 0.03601318
+      },
+      "direct": {
+        "iou": 0.91629901,
+        "precision": 0.9399797,
+        "recall": 0.97324166,
+        "mae": 0.01102798
+      },
+      "fixed": {
+        "iou": 0.93467839,
+        "precision": 0.95101158,
+        "recall": 0.98195673,
+        "mae": 0.01367184
+      },
+      "guarded": {
+        "iou": 0.93467839,
+        "precision": 0.95101158,
+        "recall": 0.98195673,
+        "mae": 0.01346416
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.9976173,
+          "fixed": 0.98973607,
+          "guarded": 0.00018328
+        },
+        "220": {
+          "base": 0,
+          "direct": 0.00128299,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B012",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.78276504,
+        "precision": 0.86603087,
+        "recall": 0.89060732,
+        "mae": 0.03520324
+      },
+      "direct": {
+        "iou": 0.87748579,
+        "precision": 0.90041672,
+        "recall": 0.97179584,
+        "mae": 0.02083356
+      },
+      "fixed": {
+        "iou": 0.91338985,
+        "precision": 0.92650632,
+        "recall": 0.98473725,
+        "mae": 0.01901967
+      },
+      "guarded": {
+        "iou": 0.91338985,
+        "precision": 0.92650632,
+        "recall": 0.98473725,
+        "mae": 0.01895582
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.00146628,
+          "direct": 0.99358504,
+          "fixed": 0.98497067,
+          "guarded": 0.98497067
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B013",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.29957831,
+        "precision": 0.82348071,
+        "recall": 0.32013647,
+        "mae": 0.0440068
+      },
+      "direct": {
+        "iou": 0.90106464,
+        "precision": 0.91260574,
+        "recall": 0.98615939,
+        "mae": 0.00877059
+      },
+      "fixed": {
+        "iou": 0.91249482,
+        "precision": 0.91968711,
+        "recall": 0.99150251,
+        "mae": 0.01459092
+      },
+      "guarded": {
+        "iou": 0.89559581,
+        "precision": 0.89866434,
+        "recall": 0.99620188,
+        "mae": 0.00805806
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.98130499,
+          "fixed": 0.9670088,
+          "guarded": 0.98130499
+        },
+        "220": {
+          "base": 0,
+          "direct": 0.00659824,
+          "fixed": 0.00054985,
+          "guarded": 0.00659824
+        }
+      }
+    },
+    {
+      "key": "B014",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.92668392,
+        "precision": 0.94502155,
+        "recall": 0.9794898,
+        "mae": 0.0196394
+      },
+      "direct": {
+        "iou": 0.93041791,
+        "precision": 0.95605119,
+        "recall": 0.97199039,
+        "mae": 0.02148677
+      },
+      "fixed": {
+        "iou": 0.94090026,
+        "precision": 0.95731005,
+        "recall": 0.98210771,
+        "mae": 0.0187383
+      },
+      "guarded": {
+        "iou": 0.92948348,
+        "precision": 0.9460603,
+        "recall": 0.98149752,
+        "mae": 0.01926397
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.04802053,
+          "direct": 0.98973607,
+          "fixed": 0.98167155,
+          "guarded": 0.98167155
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B015",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.92235974,
+        "precision": 0.94796167,
+        "recall": 0.97155226,
+        "mae": 0.02431991
+      },
+      "direct": {
+        "iou": 0.87209223,
+        "precision": 0.91871483,
+        "recall": 0.94500928,
+        "mae": 0.0288233
+      },
+      "fixed": {
+        "iou": 0.89179096,
+        "precision": 0.92355146,
+        "recall": 0.96286951,
+        "mae": 0.02650758
+      },
+      "guarded": {
+        "iou": 0.89179096,
+        "precision": 0.92355146,
+        "recall": 0.96286951,
+        "mae": 0.02641913
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.75513196,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0.00861437,
+          "direct": 0.05846774,
+          "fixed": 0.04820381,
+          "guarded": 0.04820381
+        }
+      }
+    },
+    {
+      "key": "B016",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.9491005,
+        "precision": 0.95840517,
+        "recall": 0.98987443,
+        "mae": 0.02712262
+      },
+      "direct": {
+        "iou": 0.94957553,
+        "precision": 0.96309139,
+        "recall": 0.98543618,
+        "mae": 0.02171797
+      },
+      "fixed": {
+        "iou": 0.95984209,
+        "precision": 0.9644283,
+        "recall": 0.9950701,
+        "mae": 0.01886673
+      },
+      "guarded": {
+        "iou": 0.9491005,
+        "precision": 0.95840517,
+        "recall": 0.98987443,
+        "mae": 0.02712262
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.02767595,
+          "direct": 0.95839443,
+          "fixed": 0.9268695,
+          "guarded": 0.9268695
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B017",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.92649005,
+        "precision": 0.95707279,
+        "recall": 0.96666009,
+        "mae": 0.02107595
+      },
+      "direct": {
+        "iou": 0.90131444,
+        "precision": 0.93182059,
+        "recall": 0.96495035,
+        "mae": 0.02213812
+      },
+      "fixed": {
+        "iou": 0.92402805,
+        "precision": 0.94522612,
+        "recall": 0.97630477,
+        "mae": 0.01821713
+      },
+      "guarded": {
+        "iou": 0.93638229,
+        "precision": 0.95447075,
+        "recall": 0.98016264,
+        "mae": 0.01900083
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.45857771,
+          "direct": 1,
+          "fixed": 0.99963343,
+          "guarded": 0.99963343
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B018",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.69780858,
+        "precision": 0.98097905,
+        "recall": 0.70737967,
+        "mae": 0.03144249
+      },
+      "direct": {
+        "iou": 0.84468685,
+        "precision": 0.8773025,
+        "recall": 0.95784248,
+        "mae": 0.01981426
+      },
+      "fixed": {
+        "iou": 0.91522857,
+        "precision": 0.94552641,
+        "recall": 0.96617301,
+        "mae": 0.01678455
+      },
+      "guarded": {
+        "iou": 0.91877103,
+        "precision": 0.96168859,
+        "recall": 0.95367721,
+        "mae": 0.0184855
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 1,
+          "direct": 0.99890029,
+          "fixed": 0.99963343,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B019",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.95049481,
+        "precision": 0.95788067,
+        "recall": 0.99195305,
+        "mae": 0.01161383
+      },
+      "direct": {
+        "iou": 0.92798145,
+        "precision": 0.94155701,
+        "recall": 0.98470055,
+        "mae": 0.01551697
+      },
+      "fixed": {
+        "iou": 0.94486234,
+        "precision": 0.94964768,
+        "recall": 0.99469516,
+        "mae": 0.01089644
+      },
+      "guarded": {
+        "iou": 0.95049481,
+        "precision": 0.95788067,
+        "recall": 0.99195305,
+        "mae": 0.01161383
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.00018328,
+          "direct": 0.99560117,
+          "fixed": 0.99046921,
+          "guarded": 0.99046921
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B020",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.960489,
+        "precision": 0.97965087,
+        "recall": 0.98004191,
+        "mae": 0.00599023
+      },
+      "direct": {
+        "iou": 0.91252372,
+        "precision": 0.94880142,
+        "recall": 0.95978445,
+        "mae": 0.01081335
+      },
+      "fixed": {
+        "iou": 0.92659062,
+        "precision": 0.95527015,
+        "recall": 0.96861591,
+        "mae": 0.00906376
+      },
+      "guarded": {
+        "iou": 0.960489,
+        "precision": 0.97965087,
+        "recall": 0.98004191,
+        "mae": 0.00599023
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.99633431,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0.01044721,
+          "fixed": 0.00696481,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B021",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.9629394,
+        "precision": 0.98674345,
+        "recall": 0.97555997,
+        "mae": 0.00455907
+      },
+      "direct": {
+        "iou": 0.93763252,
+        "precision": 0.96180574,
+        "recall": 0.97389483,
+        "mae": 0.00841739
+      },
+      "fixed": {
+        "iou": 0.96233958,
+        "precision": 0.97886683,
+        "recall": 0.98275769,
+        "mae": 0.00618491
+      },
+      "guarded": {
+        "iou": 0.96980612,
+        "precision": 0.98594432,
+        "recall": 0.98340227,
+        "mae": 0.00497239
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 1,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0.13508065,
+          "direct": 0.63728006,
+          "fixed": 0.61473607,
+          "guarded": 0.15909091
+        }
+      }
+    },
+    {
+      "key": "B022",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.3641667,
+        "precision": 0.97804672,
+        "recall": 0.36716796,
+        "mae": 0.07191926
+      },
+      "direct": {
+        "iou": 0.8774439,
+        "precision": 0.92749402,
+        "recall": 0.94206318,
+        "mae": 0.0190135
+      },
+      "fixed": {
+        "iou": 0.90065893,
+        "precision": 0.9471,
+        "recall": 0.94836756,
+        "mae": 0.0258175
+      },
+      "guarded": {
+        "iou": 0.36643836,
+        "precision": 0.97917639,
+        "recall": 0.36931638,
+        "mae": 0.06830041
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.01631232,
+          "fixed": 0.00311584,
+          "guarded": 0
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B023",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.92107348,
+        "precision": 0.94297049,
+        "recall": 0.97540884,
+        "mae": 0.02331948
+      },
+      "direct": {
+        "iou": 0.93341314,
+        "precision": 0.95596657,
+        "recall": 0.97534782,
+        "mae": 0.0220883
+      },
+      "fixed": {
+        "iou": 0.93966347,
+        "precision": 0.95509381,
+        "recall": 0.98309739,
+        "mae": 0.01776
+      },
+      "guarded": {
+        "iou": 0.92107348,
+        "precision": 0.94297049,
+        "recall": 0.97540884,
+        "mae": 0.02331948
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.00164956,
+          "direct": 0.96279326,
+          "fixed": 0.92320381,
+          "guarded": 0.92320381
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B024",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.9136366,
+        "precision": 0.92286573,
+        "recall": 0.98917268,
+        "mae": 0.02531124
+      },
+      "direct": {
+        "iou": 0.90281068,
+        "precision": 0.91947019,
+        "recall": 0.98032574,
+        "mae": 0.02567363
+      },
+      "fixed": {
+        "iou": 0.91833691,
+        "precision": 0.92576525,
+        "recall": 0.99133815,
+        "mae": 0.02184245
+      },
+      "guarded": {
+        "iou": 0.9136366,
+        "precision": 0.92286573,
+        "recall": 0.98917268,
+        "mae": 0.02531124
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.87683284,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 0.92576979
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B025",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.95198761,
+        "precision": 0.96077112,
+        "recall": 0.99048813,
+        "mae": 0.01319434
+      },
+      "direct": {
+        "iou": 0.92570579,
+        "precision": 0.94724038,
+        "recall": 0.97603008,
+        "mae": 0.01789459
+      },
+      "fixed": {
+        "iou": 0.94501153,
+        "precision": 0.95372845,
+        "recall": 0.99042098,
+        "mae": 0.01241226
+      },
+      "guarded": {
+        "iou": 0.95198761,
+        "precision": 0.96077112,
+        "recall": 0.99048813,
+        "mae": 0.01319434
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.50146628,
+          "direct": 0.99890029,
+          "fixed": 0.99725073,
+          "guarded": 0.99725073
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B026",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.79037835,
+        "precision": 0.89111227,
+        "recall": 0.87487243,
+        "mae": 0.03383303
+      },
+      "direct": {
+        "iou": 0.7984028,
+        "precision": 0.87955082,
+        "recall": 0.89641347,
+        "mae": 0.03022073
+      },
+      "fixed": {
+        "iou": 0.8233762,
+        "precision": 0.89614957,
+        "recall": 0.91022744,
+        "mae": 0.02954096
+      },
+      "guarded": {
+        "iou": 0.8233762,
+        "precision": 0.89614957,
+        "recall": 0.91022744,
+        "mae": 0.02940362
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.99431818,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B027",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.93858777,
+        "precision": 0.95284971,
+        "recall": 0.9843033,
+        "mae": 0.00612951
+      },
+      "direct": {
+        "iou": 0.92823014,
+        "precision": 0.94366268,
+        "recall": 0.98268669,
+        "mae": 0.00738923
+      },
+      "fixed": {
+        "iou": 0.94529268,
+        "precision": 0.95330525,
+        "recall": 0.9911869,
+        "mae": 0.00529202
+      },
+      "guarded": {
+        "iou": 0.93858777,
+        "precision": 0.95284971,
+        "recall": 0.9843033,
+        "mae": 0.00612951
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.42815249,
+          "direct": 0.99468475,
+          "fixed": 0.99046921,
+          "guarded": 0.99010264
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B028",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.90891912,
+        "precision": 0.94222771,
+        "recall": 0.96256273,
+        "mae": 0.03269663
+      },
+      "direct": {
+        "iou": 0.90118857,
+        "precision": 0.93579977,
+        "recall": 0.96057695,
+        "mae": 0.03103298
+      },
+      "fixed": {
+        "iou": 0.91767924,
+        "precision": 0.94377348,
+        "recall": 0.97075213,
+        "mae": 0.0279604
+      },
+      "guarded": {
+        "iou": 0.91950158,
+        "precision": 0.94417207,
+        "recall": 0.97236846,
+        "mae": 0.03031509
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.9858871,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 0.99706745
+        },
+        "220": {
+          "base": 0.00018328,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0.00018328
+        }
+      }
+    },
+    {
+      "key": "B029",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.87235266,
+        "precision": 0.95304402,
+        "recall": 0.91153057,
+        "mae": 0.03172805
+      },
+      "direct": {
+        "iou": 0.82117262,
+        "precision": 0.84511173,
+        "recall": 0.96665498,
+        "mae": 0.03543706
+      },
+      "fixed": {
+        "iou": 0.86131339,
+        "precision": 0.87902263,
+        "recall": 0.97714414,
+        "mae": 0.02981997
+      },
+      "guarded": {
+        "iou": 0.86131339,
+        "precision": 0.87902263,
+        "recall": 0.97714414,
+        "mae": 0.02975163
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 1,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B030",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.87462537,
+        "precision": 0.88640275,
+        "recall": 0.985036,
+        "mae": 0.02911324
+      },
+      "direct": {
+        "iou": 0.90628574,
+        "precision": 0.92281426,
+        "recall": 0.98061994,
+        "mae": 0.02018024
+      },
+      "fixed": {
+        "iou": 0.91710657,
+        "precision": 0.92821625,
+        "recall": 0.98711746,
+        "mae": 0.020678
+      },
+      "guarded": {
+        "iou": 0.91710657,
+        "precision": 0.92821625,
+        "recall": 0.98711746,
+        "mae": 0.02058705
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.46370968,
+          "fixed": 0.375,
+          "guarded": 0.375
+        },
+        "220": {
+          "base": 0.00018328,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B031",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.93374798,
+        "precision": 0.95069894,
+        "recall": 0.98126271,
+        "mae": 0.00923668
+      },
+      "direct": {
+        "iou": 0.89710355,
+        "precision": 0.96394992,
+        "recall": 0.92824634,
+        "mae": 0.01042954
+      },
+      "fixed": {
+        "iou": 0.9230081,
+        "precision": 0.97116385,
+        "recall": 0.94901714,
+        "mae": 0.00845793
+      },
+      "guarded": {
+        "iou": 0.9230081,
+        "precision": 0.97116385,
+        "recall": 0.94901714,
+        "mae": 0.00835227
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 1,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B032",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.92282799,
+        "precision": 0.95553408,
+        "recall": 0.96423608,
+        "mae": 0.01978477
+      },
+      "direct": {
+        "iou": 0.92403002,
+        "precision": 0.95570205,
+        "recall": 0.96537704,
+        "mae": 0.02109947
+      },
+      "fixed": {
+        "iou": 0.93674879,
+        "precision": 0.96145413,
+        "recall": 0.97330152,
+        "mae": 0.01742432
+      },
+      "guarded": {
+        "iou": 0.92282799,
+        "precision": 0.95553408,
+        "recall": 0.96423608,
+        "mae": 0.01978477
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.99706745,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 0.99816716
+        },
+        "220": {
+          "base": 0,
+          "direct": 0.00054985,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B033",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.93238925,
+        "precision": 0.97633053,
+        "recall": 0.95395258,
+        "mae": 0.01036306
+      },
+      "direct": {
+        "iou": 0.89628361,
+        "precision": 0.95455981,
+        "recall": 0.93622879,
+        "mae": 0.01417948
+      },
+      "fixed": {
+        "iou": 0.93605255,
+        "precision": 0.97283082,
+        "recall": 0.96117975,
+        "mae": 0.00950121
+      },
+      "guarded": {
+        "iou": 0.93238925,
+        "precision": 0.97633053,
+        "recall": 0.95395258,
+        "mae": 0.01036306
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.06304985,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B034",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.9141244,
+        "precision": 0.92588365,
+        "recall": 0.98629669,
+        "mae": 0.03814998
+      },
+      "direct": {
+        "iou": 0.8970427,
+        "precision": 0.9188366,
+        "recall": 0.9742398,
+        "mae": 0.04073702
+      },
+      "fixed": {
+        "iou": 0.91575074,
+        "precision": 0.92727229,
+        "recall": 0.98661331,
+        "mae": 0.03610183
+      },
+      "guarded": {
+        "iou": 0.9141244,
+        "precision": 0.92588365,
+        "recall": 0.98629669,
+        "mae": 0.03814998
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.77052786,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 0.80333578
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B035",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.92201503,
+        "precision": 0.92741692,
+        "recall": 0.99372234,
+        "mae": 0.02762381
+      },
+      "direct": {
+        "iou": 0.92448519,
+        "precision": 0.93552117,
+        "recall": 0.98740058,
+        "mae": 0.02685163
+      },
+      "fixed": {
+        "iou": 0.93070342,
+        "precision": 0.93527029,
+        "recall": 0.99478087,
+        "mae": 0.02285595
+      },
+      "guarded": {
+        "iou": 0.92201503,
+        "precision": 0.92741692,
+        "recall": 0.99372234,
+        "mae": 0.02762381
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.32368035,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 0.64956012
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B036",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.91140228,
+        "precision": 0.91868505,
+        "recall": 0.991377,
+        "mae": 0.01166366
+      },
+      "direct": {
+        "iou": 0.8966601,
+        "precision": 0.93526532,
+        "recall": 0.95599142,
+        "mae": 0.01151707
+      },
+      "fixed": {
+        "iou": 0.91601456,
+        "precision": 0.93527024,
+        "recall": 0.97801805,
+        "mae": 0.00946133
+      },
+      "guarded": {
+        "iou": 0.91601456,
+        "precision": 0.93527024,
+        "recall": 0.97801805,
+        "mae": 0.00936368
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.4611437,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0.00659824,
+          "fixed": 0.00219941,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B037",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.5575536,
+        "precision": 0.95216401,
+        "recall": 0.57362135,
+        "mae": 0.03417967
+      },
+      "direct": {
+        "iou": 0.86746104,
+        "precision": 0.89821098,
+        "recall": 0.96203304,
+        "mae": 0.01339883
+      },
+      "fixed": {
+        "iou": 0.91102037,
+        "precision": 0.93263015,
+        "recall": 0.97519695,
+        "mae": 0.01332335
+      },
+      "guarded": {
+        "iou": 0.91010704,
+        "precision": 0.93033164,
+        "recall": 0.9766709,
+        "mae": 0.01295853
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0.00054985,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B038",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.93601223,
+        "precision": 0.95353248,
+        "recall": 0.98074779,
+        "mae": 0.01527453
+      },
+      "direct": {
+        "iou": 0.93140381,
+        "precision": 0.96564006,
+        "recall": 0.96333024,
+        "mae": 0.0154856
+      },
+      "fixed": {
+        "iou": 0.95095201,
+        "precision": 0.97311119,
+        "recall": 0.97661403,
+        "mae": 0.01235613
+      },
+      "guarded": {
+        "iou": 0.95125534,
+        "precision": 0.97248469,
+        "recall": 0.97756619,
+        "mae": 0.01239595
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 1,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B039",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.95986845,
+        "precision": 0.97607577,
+        "recall": 0.98299536,
+        "mae": 0.01193367
+      },
+      "direct": {
+        "iou": 0.94123266,
+        "precision": 0.96477609,
+        "recall": 0.97472856,
+        "mae": 0.01598066
+      },
+      "fixed": {
+        "iou": 0.96706711,
+        "precision": 0.97691449,
+        "recall": 0.98968417,
+        "mae": 0.01034956
+      },
+      "guarded": {
+        "iou": 0.95986845,
+        "precision": 0.97607577,
+        "recall": 0.98299536,
+        "mae": 0.01193367
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.94153226,
+          "fixed": 0.92027126,
+          "guarded": 0.92027126
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B040",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.87837314,
+        "precision": 0.9503787,
+        "recall": 0.92059313,
+        "mae": 0.03185706
+      },
+      "direct": {
+        "iou": 0.88641868,
+        "precision": 0.93041169,
+        "recall": 0.94935925,
+        "mae": 0.03163957
+      },
+      "fixed": {
+        "iou": 0.90062304,
+        "precision": 0.93591559,
+        "recall": 0.95981261,
+        "mae": 0.02850013
+      },
+      "guarded": {
+        "iou": 0.90095556,
+        "precision": 0.93605375,
+        "recall": 0.96004491,
+        "mae": 0.02845936
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.3715176,
+          "direct": 0.9693915,
+          "fixed": 0.95436217,
+          "guarded": 0.95436217
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B041",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.63673266,
+        "precision": 0.7999013,
+        "recall": 0.75736714,
+        "mae": 0.05900701
+      },
+      "direct": {
+        "iou": 0.79509618,
+        "precision": 0.83565806,
+        "recall": 0.94246464,
+        "mae": 0.03676889
+      },
+      "fixed": {
+        "iou": 0.80757648,
+        "precision": 0.84163868,
+        "recall": 0.95227712,
+        "mae": 0.0401923
+      },
+      "guarded": {
+        "iou": 0.80757648,
+        "precision": 0.84163868,
+        "recall": 0.95227712,
+        "mae": 0.04003205
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.0518695,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0.08082845,
+          "direct": 0.99743402,
+          "fixed": 0.99376833,
+          "guarded": 0.978739
+        }
+      }
+    },
+    {
+      "key": "B042",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.70277529,
+        "precision": 0.98141729,
+        "recall": 0.71225306,
+        "mae": 0.0331459
+      },
+      "direct": {
+        "iou": 0.77806102,
+        "precision": 0.94068279,
+        "recall": 0.81820431,
+        "mae": 0.02640482
+      },
+      "fixed": {
+        "iou": 0.78778212,
+        "precision": 0.95963472,
+        "recall": 0.81478121,
+        "mae": 0.02618589
+      },
+      "guarded": {
+        "iou": 0.77021724,
+        "precision": 0.97580852,
+        "recall": 0.78521054,
+        "mae": 0.02849704
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.99945015,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B043",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.84677879,
+        "precision": 0.94186377,
+        "recall": 0.89347835,
+        "mae": 0.03724236
+      },
+      "direct": {
+        "iou": 0.91268885,
+        "precision": 0.94951819,
+        "recall": 0.95923451,
+        "mae": 0.02427932
+      },
+      "fixed": {
+        "iou": 0.93888003,
+        "precision": 0.95923852,
+        "recall": 0.97789447,
+        "mae": 0.0208636
+      },
+      "guarded": {
+        "iou": 0.93888003,
+        "precision": 0.95923852,
+        "recall": 0.97789447,
+        "mae": 0.02080943
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 1,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0.00421554,
+          "fixed": 0.00128299,
+          "guarded": 0.00128299
+        }
+      }
+    },
+    {
+      "key": "B044",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.95378368,
+        "precision": 0.96123834,
+        "recall": 0.99193453,
+        "mae": 0.02071686
+      },
+      "direct": {
+        "iou": 0.94001181,
+        "precision": 0.95717137,
+        "recall": 0.98128549,
+        "mae": 0.02376685
+      },
+      "fixed": {
+        "iou": 0.95653329,
+        "precision": 0.96431623,
+        "recall": 0.9916329,
+        "mae": 0.01882889
+      },
+      "guarded": {
+        "iou": 0.95378368,
+        "precision": 0.96123834,
+        "recall": 0.99193453,
+        "mae": 0.02071686
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.00018328,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B045",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.91678661,
+        "precision": 0.95355499,
+        "recall": 0.95963842,
+        "mae": 0.02662793
+      },
+      "direct": {
+        "iou": 0.91609094,
+        "precision": 0.9458466,
+        "recall": 0.96679935,
+        "mae": 0.02569712
+      },
+      "fixed": {
+        "iou": 0.93699136,
+        "precision": 0.95449444,
+        "recall": 0.980805,
+        "mae": 0.02176988
+      },
+      "guarded": {
+        "iou": 0.92311113,
+        "precision": 0.9549654,
+        "recall": 0.96512536,
+        "mae": 0.02557801
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.81909824,
+          "direct": 0.97928886,
+          "fixed": 0.97489003,
+          "guarded": 0.86950147
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B046",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.68263901,
+        "precision": 0.91148754,
+        "recall": 0.73110349,
+        "mae": 0.04124587
+      },
+      "direct": {
+        "iou": 0.92724133,
+        "precision": 0.93970949,
+        "recall": 0.98589265,
+        "mae": 0.01330492
+      },
+      "fixed": {
+        "iou": 0.93754881,
+        "precision": 0.94481854,
+        "recall": 0.99185997,
+        "mae": 0.01634491
+      },
+      "guarded": {
+        "iou": 0.93754881,
+        "precision": 0.94481854,
+        "recall": 0.99185997,
+        "mae": 0.016265
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.01557918,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 0.16239003
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B047",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.91362619,
+        "precision": 0.95904482,
+        "recall": 0.95071909,
+        "mae": 0.0199326
+      },
+      "direct": {
+        "iou": 0.94472064,
+        "precision": 0.97154295,
+        "recall": 0.97160636,
+        "mae": 0.01627412
+      },
+      "fixed": {
+        "iou": 0.96255708,
+        "precision": 0.97579985,
+        "recall": 0.98609691,
+        "mae": 0.01260127
+      },
+      "guarded": {
+        "iou": 0.92964919,
+        "precision": 0.96190208,
+        "recall": 0.96518788,
+        "mae": 0.01805101
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.99853372,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B048",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.89372219,
+        "precision": 0.90561312,
+        "recall": 0.98552107,
+        "mae": 0.01948156
+      },
+      "direct": {
+        "iou": 0.87765566,
+        "precision": 0.89879268,
+        "recall": 0.97390386,
+        "mae": 0.01910459
+      },
+      "fixed": {
+        "iou": 0.88957851,
+        "precision": 0.90477686,
+        "recall": 0.98146697,
+        "mae": 0.01843949
+      },
+      "guarded": {
+        "iou": 0.89575337,
+        "precision": 0.90735225,
+        "recall": 0.98592989,
+        "mae": 0.019228
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.99926686,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 0.99981672
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B049",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.94394703,
+        "precision": 0.95152816,
+        "recall": 0.99163022,
+        "mae": 0.01771097
+      },
+      "direct": {
+        "iou": 0.93501333,
+        "precision": 0.95800682,
+        "recall": 0.97497287,
+        "mae": 0.0208371
+      },
+      "fixed": {
+        "iou": 0.95133681,
+        "precision": 0.96168239,
+        "recall": 0.98881836,
+        "mae": 0.01553637
+      },
+      "guarded": {
+        "iou": 0.95052358,
+        "precision": 0.9573223,
+        "recall": 0.99258394,
+        "mae": 0.01634759
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.95766129,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 0.95766129
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B050",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.94848258,
+        "precision": 0.95945727,
+        "recall": 0.98808399,
+        "mae": 0.02130238
+      },
+      "direct": {
+        "iou": 0.95474618,
+        "precision": 0.9681982,
+        "recall": 0.98565631,
+        "mae": 0.01683287
+      },
+      "fixed": {
+        "iou": 0.96485928,
+        "precision": 0.97026856,
+        "recall": 0.99425511,
+        "mae": 0.01374914
+      },
+      "guarded": {
+        "iou": 0.94848258,
+        "precision": 0.95945727,
+        "recall": 0.98808399,
+        "mae": 0.02130238
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.11308651,
+          "direct": 0.99926686,
+          "fixed": 0.99450147,
+          "guarded": 0.99450147
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B051",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.92206798,
+        "precision": 0.98340736,
+        "recall": 0.93663992,
+        "mae": 0.01150244
+      },
+      "direct": {
+        "iou": 0.89762559,
+        "precision": 0.90979705,
+        "recall": 0.98531486,
+        "mae": 0.01236284
+      },
+      "fixed": {
+        "iou": 0.9208114,
+        "precision": 0.93240511,
+        "recall": 0.98667639,
+        "mae": 0.01111987
+      },
+      "guarded": {
+        "iou": 0.9208114,
+        "precision": 0.93240511,
+        "recall": 0.98667639,
+        "mae": 0.01088764
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.99450147,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0.03152493,
+          "direct": 0.77382698,
+          "fixed": 0.72397361,
+          "guarded": 0.61510264
+        }
+      }
+    },
+    {
+      "key": "B052",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.95657423,
+        "precision": 0.98450666,
+        "recall": 0.97119436,
+        "mae": 0.00612033
+      },
+      "direct": {
+        "iou": 0.94089782,
+        "precision": 0.96526064,
+        "recall": 0.97387574,
+        "mae": 0.00884241
+      },
+      "fixed": {
+        "iou": 0.95976149,
+        "precision": 0.97858754,
+        "recall": 0.98034934,
+        "mae": 0.00633975
+      },
+      "guarded": {
+        "iou": 0.95657423,
+        "precision": 0.98450666,
+        "recall": 0.97119436,
+        "mae": 0.00612033
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.88599707,
+          "fixed": 0.82459677,
+          "guarded": 0.82459677
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B053",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.88088018,
+        "precision": 0.89092482,
+        "recall": 0.98736273,
+        "mae": 0.02250966
+      },
+      "direct": {
+        "iou": 0.93186667,
+        "precision": 0.95272089,
+        "recall": 0.97704956,
+        "mae": 0.01472026
+      },
+      "fixed": {
+        "iou": 0.94498543,
+        "precision": 0.95451871,
+        "recall": 0.98954157,
+        "mae": 0.01360642
+      },
+      "guarded": {
+        "iou": 0.94498543,
+        "precision": 0.95451871,
+        "recall": 0.98954157,
+        "mae": 0.01355603
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.78665689,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B054",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.6928131,
+        "precision": 0.95212958,
+        "recall": 0.7178166,
+        "mae": 0.06459534
+      },
+      "direct": {
+        "iou": 0.93665612,
+        "precision": 0.95553012,
+        "recall": 0.97934733,
+        "mae": 0.0190303
+      },
+      "fixed": {
+        "iou": 0.95432852,
+        "precision": 0.96112193,
+        "recall": 0.99264798,
+        "mae": 0.02366797
+      },
+      "guarded": {
+        "iou": 0.95432852,
+        "precision": 0.96112193,
+        "recall": 0.99264798,
+        "mae": 0.02358503
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.17815249,
+          "fixed": 0.11638563,
+          "guarded": 0.11638563
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B055",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.10811274,
+        "precision": 0.95425331,
+        "recall": 0.108676,
+        "mae": 0.06833885
+      },
+      "direct": {
+        "iou": 0.80618594,
+        "precision": 0.84322358,
+        "recall": 0.94833154,
+        "mae": 0.02294482
+      },
+      "fixed": {
+        "iou": 0.84231093,
+        "precision": 0.88428589,
+        "recall": 0.94665231,
+        "mae": 0.02898926
+      },
+      "guarded": {
+        "iou": 0.82477241,
+        "precision": 0.85443184,
+        "recall": 0.95961249,
+        "mae": 0.02116614
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.70014663,
+          "fixed": 0.62335044,
+          "guarded": 0
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B056",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.47885981,
+        "precision": 0.97250726,
+        "recall": 0.48543126,
+        "mae": 0.04053329
+      },
+      "direct": {
+        "iou": 0.79384449,
+        "precision": 0.85181213,
+        "recall": 0.92104373,
+        "mae": 0.02314515
+      },
+      "fixed": {
+        "iou": 0.8458924,
+        "precision": 0.91905155,
+        "recall": 0.91398889,
+        "mae": 0.02155714
+      },
+      "guarded": {
+        "iou": 0.71710156,
+        "precision": 0.96142956,
+        "recall": 0.73834259,
+        "mae": 0.0277121
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.44703079,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B057",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.96362716,
+        "precision": 0.98230871,
+        "recall": 0.98064611,
+        "mae": 0.00532915
+      },
+      "direct": {
+        "iou": 0.91339611,
+        "precision": 0.93262685,
+        "recall": 0.97792332,
+        "mae": 0.00918828
+      },
+      "fixed": {
+        "iou": 0.94031421,
+        "precision": 0.95247229,
+        "recall": 0.98660681,
+        "mae": 0.00732139
+      },
+      "guarded": {
+        "iou": 0.96956113,
+        "precision": 0.98227366,
+        "recall": 0.98682758,
+        "mae": 0.0058222
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 1,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0.00073314,
+          "direct": 0.04490469,
+          "fixed": 0.03555718,
+          "guarded": 0.00073314
+        }
+      }
+    },
+    {
+      "key": "B058",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.8419745,
+        "precision": 0.84565506,
+        "recall": 0.9948574,
+        "mae": 0.04116317
+      },
+      "direct": {
+        "iou": 0.84494659,
+        "precision": 0.89398421,
+        "recall": 0.93903876,
+        "mae": 0.03854452
+      },
+      "fixed": {
+        "iou": 0.8625417,
+        "precision": 0.8959702,
+        "recall": 0.95853779,
+        "mae": 0.03700673
+      },
+      "guarded": {
+        "iou": 0.8625417,
+        "precision": 0.8959702,
+        "recall": 0.95853779,
+        "mae": 0.03681703
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.97983871,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0.01686217,
+          "direct": 0.05810117,
+          "fixed": 0.05003666,
+          "guarded": 0.05003666
+        }
+      }
+    },
+    {
+      "key": "B059",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.9396377,
+        "precision": 0.95259564,
+        "recall": 0.98572997,
+        "mae": 0.01840654
+      },
+      "direct": {
+        "iou": 0.92496616,
+        "precision": 0.95324769,
+        "recall": 0.96892151,
+        "mae": 0.01933008
+      },
+      "fixed": {
+        "iou": 0.94707185,
+        "precision": 0.95827048,
+        "recall": 0.98781101,
+        "mae": 0.01545296
+      },
+      "guarded": {
+        "iou": 0.94024904,
+        "precision": 0.95294612,
+        "recall": 0.98602726,
+        "mae": 0.01824358
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.06085044,
+          "direct": 0.99505132,
+          "fixed": 0.98826979,
+          "guarded": 0.98826979
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B060",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.77366885,
+        "precision": 0.92504144,
+        "recall": 0.82541621,
+        "mae": 0.07112201
+      },
+      "direct": {
+        "iou": 0.90838477,
+        "precision": 0.91715948,
+        "recall": 0.9895776,
+        "mae": 0.02893142
+      },
+      "fixed": {
+        "iou": 0.92189189,
+        "precision": 0.92419872,
+        "recall": 0.99729981,
+        "mae": 0.03359663
+      },
+      "guarded": {
+        "iou": 0.92189189,
+        "precision": 0.92419872,
+        "recall": 0.99729981,
+        "mae": 0.03353582
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.71169355,
+          "fixed": 0.55846774,
+          "guarded": 0.55846774
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B061",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.92654966,
+        "precision": 0.93233576,
+        "recall": 0.99334657,
+        "mae": 0.0240863
+      },
+      "direct": {
+        "iou": 0.92687245,
+        "precision": 0.9516094,
+        "recall": 0.97271933,
+        "mae": 0.02384604
+      },
+      "fixed": {
+        "iou": 0.93820369,
+        "precision": 0.95106781,
+        "recall": 0.98578801,
+        "mae": 0.01973
+      },
+      "guarded": {
+        "iou": 0.93820369,
+        "precision": 0.95106781,
+        "recall": 0.98578801,
+        "mae": 0.01968508
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.11455279,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B062",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.93557076,
+        "precision": 0.94562317,
+        "recall": 0.98876511,
+        "mae": 0.0201641
+      },
+      "direct": {
+        "iou": 0.92564777,
+        "precision": 0.94126739,
+        "recall": 0.98238855,
+        "mae": 0.02139593
+      },
+      "fixed": {
+        "iou": 0.93892814,
+        "precision": 0.94687795,
+        "recall": 0.99113734,
+        "mae": 0.01762801
+      },
+      "guarded": {
+        "iou": 0.93557076,
+        "precision": 0.94562317,
+        "recall": 0.98876511,
+        "mae": 0.0201641
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.64681085,
+          "fixed": 0.57166422,
+          "guarded": 0.57166422
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B063",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.95139505,
+        "precision": 0.9789422,
+        "recall": 0.97127237,
+        "mae": 0.0086431
+      },
+      "direct": {
+        "iou": 0.93838398,
+        "precision": 0.97073751,
+        "recall": 0.96570095,
+        "mae": 0.00890995
+      },
+      "fixed": {
+        "iou": 0.96370112,
+        "precision": 0.98309229,
+        "recall": 0.97994289,
+        "mae": 0.00658559
+      },
+      "guarded": {
+        "iou": 0.95139505,
+        "precision": 0.9789422,
+        "recall": 0.97127237,
+        "mae": 0.0086431
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.70106305,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B064",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.97396857,
+        "precision": 0.98411911,
+        "recall": 0.98952096,
+        "mae": 0.0063683
+      },
+      "direct": {
+        "iou": 0.94724154,
+        "precision": 0.9795852,
+        "recall": 0.96631737,
+        "mae": 0.00855913
+      },
+      "fixed": {
+        "iou": 0.96982196,
+        "precision": 0.98889208,
+        "recall": 0.98050328,
+        "mae": 0.00511339
+      },
+      "guarded": {
+        "iou": 0.97396857,
+        "precision": 0.98411911,
+        "recall": 0.98952096,
+        "mae": 0.0063683
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.3183651,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B065",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.90390196,
+        "precision": 0.91925964,
+        "recall": 0.98185268,
+        "mae": 0.01584737
+      },
+      "direct": {
+        "iou": 0.91657317,
+        "precision": 0.93860657,
+        "recall": 0.97502831,
+        "mae": 0.01492006
+      },
+      "fixed": {
+        "iou": 0.93230911,
+        "precision": 0.94301154,
+        "recall": 0.98797319,
+        "mae": 0.01182179
+      },
+      "guarded": {
+        "iou": 0.91360648,
+        "precision": 0.92498135,
+        "recall": 0.98671849,
+        "mae": 0.01413413
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.01191349,
+          "direct": 0.65817449,
+          "fixed": 0.59585777,
+          "guarded": 0.59585777
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B066",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.94494351,
+        "precision": 0.97857495,
+        "recall": 0.96490618,
+        "mae": 0.00709916
+      },
+      "direct": {
+        "iou": 0.91208648,
+        "precision": 0.93547956,
+        "recall": 0.9733148,
+        "mae": 0.00774806
+      },
+      "fixed": {
+        "iou": 0.94572346,
+        "precision": 0.9624055,
+        "recall": 0.98200139,
+        "mae": 0.00571529
+      },
+      "guarded": {
+        "iou": 0.95576544,
+        "precision": 0.97728062,
+        "recall": 0.97748436,
+        "mae": 0.00610932
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.94648094,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B067",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.95091266,
+        "precision": 0.96882655,
+        "recall": 0.9809261,
+        "mae": 0.01896618
+      },
+      "direct": {
+        "iou": 0.94444823,
+        "precision": 0.97329569,
+        "recall": 0.96957258,
+        "mae": 0.01877053
+      },
+      "fixed": {
+        "iou": 0.96320893,
+        "precision": 0.97708774,
+        "recall": 0.9854675,
+        "mae": 0.01403068
+      },
+      "guarded": {
+        "iou": 0.95091266,
+        "precision": 0.96882655,
+        "recall": 0.9809261,
+        "mae": 0.01896618
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.00128299,
+          "direct": 0.64882698,
+          "fixed": 0.55828446,
+          "guarded": 0.55828446
+        },
+        "220": {
+          "base": 0,
+          "direct": 0.00018328,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B068",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.89934375,
+        "precision": 0.98556597,
+        "recall": 0.91134735,
+        "mae": 0.01054272
+      },
+      "direct": {
+        "iou": 0.87916762,
+        "precision": 0.97405625,
+        "recall": 0.90024821,
+        "mae": 0.01259322
+      },
+      "fixed": {
+        "iou": 0.89863836,
+        "precision": 0.98422729,
+        "recall": 0.91176884,
+        "mae": 0.00991815
+      },
+      "guarded": {
+        "iou": 0.89934375,
+        "precision": 0.98556597,
+        "recall": 0.91134735,
+        "mae": 0.01054272
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.84054252,
+          "fixed": 0.7994868,
+          "guarded": 0.7994868
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B069",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.95516224,
+        "precision": 0.98208203,
+        "recall": 0.97210291,
+        "mae": 0.0078323
+      },
+      "direct": {
+        "iou": 0.93750839,
+        "precision": 0.9681938,
+        "recall": 0.96729943,
+        "mae": 0.00774621
+      },
+      "fixed": {
+        "iou": 0.96887619,
+        "precision": 0.98206484,
+        "recall": 0.98632858,
+        "mae": 0.00502264
+      },
+      "guarded": {
+        "iou": 0.95516224,
+        "precision": 0.98208203,
+        "recall": 0.97210291,
+        "mae": 0.0078323
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.00164956,
+          "direct": 0.89167889,
+          "fixed": 0.8502566,
+          "guarded": 0.82349707
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B070",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.94770529,
+        "precision": 0.96243822,
+        "recall": 0.98410413,
+        "mae": 0.01067623
+      },
+      "direct": {
+        "iou": 0.90992942,
+        "precision": 0.91746293,
+        "recall": 0.99105666,
+        "mae": 0.01475877
+      },
+      "fixed": {
+        "iou": 0.91656321,
+        "precision": 0.92090267,
+        "recall": 0.99488515,
+        "mae": 0.01209623
+      },
+      "guarded": {
+        "iou": 0.92132852,
+        "precision": 0.92717655,
+        "recall": 0.99320061,
+        "mae": 0.01093555
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 1,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B071",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.92621735,
+        "precision": 0.95337267,
+        "recall": 0.97016507,
+        "mae": 0.01673016
+      },
+      "direct": {
+        "iou": 0.94899484,
+        "precision": 0.96091601,
+        "recall": 0.98709586,
+        "mae": 0.01307399
+      },
+      "fixed": {
+        "iou": 0.95927777,
+        "precision": 0.96431507,
+        "recall": 0.99458403,
+        "mae": 0.01068201
+      },
+      "guarded": {
+        "iou": 0.92621735,
+        "precision": 0.95337267,
+        "recall": 0.97016507,
+        "mae": 0.01673016
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 1,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0.00073314,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B072",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.43312971,
+        "precision": 0.93760431,
+        "recall": 0.44598473,
+        "mae": 0.04035346
+      },
+      "direct": {
+        "iou": 0.88838496,
+        "precision": 0.90403557,
+        "recall": 0.9808855,
+        "mae": 0.01265988
+      },
+      "fixed": {
+        "iou": 0.9085805,
+        "precision": 0.92719486,
+        "recall": 0.97838168,
+        "mae": 0.01730175
+      },
+      "guarded": {
+        "iou": 0.43312971,
+        "precision": 0.93760431,
+        "recall": 0.44598473,
+        "mae": 0.04035346
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.98973607,
+          "direct": 1,
+          "fixed": 0.99981672,
+          "guarded": 0.98973607
+        },
+        "220": {
+          "base": 0,
+          "direct": 0.03574047,
+          "fixed": 0.0271261,
+          "guarded": 0.00568182
+        }
+      }
+    },
+    {
+      "key": "B073",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.96040371,
+        "precision": 0.97728631,
+        "recall": 0.98233061,
+        "mae": 0.01016738
+      },
+      "direct": {
+        "iou": 0.94102176,
+        "precision": 0.97190287,
+        "recall": 0.96733758,
+        "mae": 0.01205011
+      },
+      "fixed": {
+        "iou": 0.96660139,
+        "precision": 0.98201243,
+        "recall": 0.98402381,
+        "mae": 0.00857134
+      },
+      "guarded": {
+        "iou": 0.96040371,
+        "precision": 0.97728631,
+        "recall": 0.98233061,
+        "mae": 0.01016738
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.66202346,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0.00018328,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B074",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.94084566,
+        "precision": 0.95470878,
+        "recall": 0.98480082,
+        "mae": 0.01125748
+      },
+      "direct": {
+        "iou": 0.91682763,
+        "precision": 0.93821688,
+        "recall": 0.97573738,
+        "mae": 0.01425315
+      },
+      "fixed": {
+        "iou": 0.94226951,
+        "precision": 0.95106338,
+        "recall": 0.99028249,
+        "mae": 0.0097893
+      },
+      "guarded": {
+        "iou": 0.94084566,
+        "precision": 0.95470878,
+        "recall": 0.98480082,
+        "mae": 0.01125748
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.60832111,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B075",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.92848007,
+        "precision": 0.95202875,
+        "recall": 0.97405072,
+        "mae": 0.01289043
+      },
+      "direct": {
+        "iou": 0.89683387,
+        "precision": 0.94411898,
+        "recall": 0.94710855,
+        "mae": 0.01654153
+      },
+      "fixed": {
+        "iou": 0.93350627,
+        "precision": 0.95604714,
+        "recall": 0.97536562,
+        "mae": 0.01131062
+      },
+      "guarded": {
+        "iou": 0.93357451,
+        "precision": 0.95508951,
+        "recall": 0.97643902,
+        "mae": 0.01232636
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.98570381,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 0.99028592
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B076",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.94174088,
+        "precision": 0.95540351,
+        "recall": 0.98504208,
+        "mae": 0.02194518
+      },
+      "direct": {
+        "iou": 0.94044737,
+        "precision": 0.95496126,
+        "recall": 0.98409619,
+        "mae": 0.02277106
+      },
+      "fixed": {
+        "iou": 0.95413013,
+        "precision": 0.95925027,
+        "recall": 0.99443687,
+        "mae": 0.01753066
+      },
+      "guarded": {
+        "iou": 0.94174088,
+        "precision": 0.95540351,
+        "recall": 0.98504208,
+        "mae": 0.02194518
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.98167155,
+          "direct": 0.99780059,
+          "fixed": 0.99541789,
+          "guarded": 0.98167155
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B077",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.92920968,
+        "precision": 0.95042076,
+        "recall": 0.97654552,
+        "mae": 0.02934054
+      },
+      "direct": {
+        "iou": 0.92648442,
+        "precision": 0.94245601,
+        "recall": 0.98203709,
+        "mae": 0.02542477
+      },
+      "fixed": {
+        "iou": 0.93862127,
+        "precision": 0.94865864,
+        "recall": 0.98885317,
+        "mae": 0.02314853
+      },
+      "guarded": {
+        "iou": 0.92920968,
+        "precision": 0.95042076,
+        "recall": 0.97654552,
+        "mae": 0.02934054
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.98497067,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 0.98497067
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B078",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.93847157,
+        "precision": 0.96310138,
+        "recall": 0.97347278,
+        "mae": 0.01286472
+      },
+      "direct": {
+        "iou": 0.90577956,
+        "precision": 0.93169821,
+        "recall": 0.97020269,
+        "mae": 0.01656129
+      },
+      "fixed": {
+        "iou": 0.94005259,
+        "precision": 0.95131025,
+        "recall": 0.98756801,
+        "mae": 0.01080808
+      },
+      "guarded": {
+        "iou": 0.93847157,
+        "precision": 0.96310138,
+        "recall": 0.97347278,
+        "mae": 0.01286472
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.95857771,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B079",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.95374535,
+        "precision": 0.97034066,
+        "recall": 0.98238389,
+        "mae": 0.01586104
+      },
+      "direct": {
+        "iou": 0.94707124,
+        "precision": 0.9703344,
+        "recall": 0.97531076,
+        "mae": 0.01670226
+      },
+      "fixed": {
+        "iou": 0.96272506,
+        "precision": 0.9762669,
+        "recall": 0.98579654,
+        "mae": 0.0120589
+      },
+      "guarded": {
+        "iou": 0.95374535,
+        "precision": 0.97034066,
+        "recall": 0.98238389,
+        "mae": 0.01586104
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 1,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B080",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.72178468,
+        "precision": 0.73197115,
+        "recall": 0.98108403,
+        "mae": 0.0334642
+      },
+      "direct": {
+        "iou": 0.81270934,
+        "precision": 0.87406859,
+        "recall": 0.92049057,
+        "mae": 0.01885819
+      },
+      "fixed": {
+        "iou": 0.81876138,
+        "precision": 0.86872494,
+        "recall": 0.93436574,
+        "mae": 0.02193618
+      },
+      "guarded": {
+        "iou": 0.81876138,
+        "precision": 0.86872494,
+        "recall": 0.93436574,
+        "mae": 0.02186279
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.97800587,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0.00971408,
+          "direct": 0.13636364,
+          "fixed": 0.10997067,
+          "guarded": 0.08504399
+        }
+      }
+    },
+    {
+      "key": "B081",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.80213355,
+        "precision": 0.81256499,
+        "recall": 0.9842477,
+        "mae": 0.06418773
+      },
+      "direct": {
+        "iou": 0.78673376,
+        "precision": 0.82467225,
+        "recall": 0.94475535,
+        "mae": 0.06633758
+      },
+      "fixed": {
+        "iou": 0.79906133,
+        "precision": 0.82589928,
+        "recall": 0.96092218,
+        "mae": 0.06407236
+      },
+      "guarded": {
+        "iou": 0.79906133,
+        "precision": 0.82589928,
+        "recall": 0.96092218,
+        "mae": 0.06398088
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.84274194,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0.00183284,
+          "direct": 0.02382698,
+          "fixed": 0.01832845,
+          "guarded": 0.01832845
+        }
+      }
+    },
+    {
+      "key": "B082",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.72730784,
+        "precision": 0.73254231,
+        "recall": 0.99027084,
+        "mae": 0.02919043
+      },
+      "direct": {
+        "iou": 0.69244564,
+        "precision": 0.70511699,
+        "recall": 0.97470418,
+        "mae": 0.03460569
+      },
+      "fixed": {
+        "iou": 0.69874054,
+        "precision": 0.70867549,
+        "recall": 0.98033132,
+        "mae": 0.03265164
+      },
+      "guarded": {
+        "iou": 0.72048285,
+        "precision": 0.72644025,
+        "recall": 0.98874573,
+        "mae": 0.0299309
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.19648094,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 0.97085777
+        },
+        "220": {
+          "base": 0.00421554,
+          "direct": 0.02437683,
+          "fixed": 0.01997801,
+          "guarded": 0.01044721
+        }
+      }
+    },
+    {
+      "key": "B083",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.97217384,
+        "precision": 0.9799403,
+        "recall": 0.99191363,
+        "mae": 0.00443518
+      },
+      "direct": {
+        "iou": 0.94289345,
+        "precision": 0.95298651,
+        "recall": 0.98889234,
+        "mae": 0.00990855
+      },
+      "fixed": {
+        "iou": 0.96455642,
+        "precision": 0.96914756,
+        "recall": 0.99511263,
+        "mae": 0.00691601
+      },
+      "guarded": {
+        "iou": 0.9721752,
+        "precision": 0.97688214,
+        "recall": 0.9950682,
+        "mae": 0.00516684
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.96884164,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0.00109971,
+          "fixed": 0.00036657,
+          "guarded": 0.00018328
+        }
+      }
+    },
+    {
+      "key": "B084",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.96205929,
+        "precision": 0.97996188,
+        "recall": 0.98136474,
+        "mae": 0.0107558
+      },
+      "direct": {
+        "iou": 0.92074546,
+        "precision": 0.98583066,
+        "recall": 0.9330939,
+        "mae": 0.01846711
+      },
+      "fixed": {
+        "iou": 0.941638,
+        "precision": 0.98483084,
+        "recall": 0.9554964,
+        "mae": 0.01546062
+      },
+      "guarded": {
+        "iou": 0.941638,
+        "precision": 0.98483084,
+        "recall": 0.9554964,
+        "mae": 0.0153482
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.9917522,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0.00293255,
+          "direct": 0.05040323,
+          "fixed": 0.0388563,
+          "guarded": 0.0388563
+        }
+      }
+    },
+    {
+      "key": "B085",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.9241035,
+        "precision": 0.94548676,
+        "recall": 0.97611105,
+        "mae": 0.00369785
+      },
+      "direct": {
+        "iou": 0.89995027,
+        "precision": 0.92233208,
+        "recall": 0.97374368,
+        "mae": 0.00541588
+      },
+      "fixed": {
+        "iou": 0.9337809,
+        "precision": 0.94463881,
+        "recall": 0.98784031,
+        "mae": 0.00345944
+      },
+      "guarded": {
+        "iou": 0.9241035,
+        "precision": 0.94548676,
+        "recall": 0.97611105,
+        "mae": 0.00369785
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.00494868,
+          "fixed": 0.00219941,
+          "guarded": 0
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B086",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.97072044,
+        "precision": 0.98268344,
+        "recall": 0.98761433,
+        "mae": 0.00320671
+      },
+      "direct": {
+        "iou": 0.94939685,
+        "precision": 0.97330036,
+        "recall": 0.97478404,
+        "mae": 0.00630428
+      },
+      "fixed": {
+        "iou": 0.97569358,
+        "precision": 0.98362205,
+        "recall": 0.9918064,
+        "mae": 0.00359718
+      },
+      "guarded": {
+        "iou": 0.97072044,
+        "precision": 0.98268344,
+        "recall": 0.98761433,
+        "mae": 0.00320671
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.47195748,
+          "fixed": 0.37335044,
+          "guarded": 0.00018328
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B087",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.93669367,
+        "precision": 0.94625177,
+        "recall": 0.98933136,
+        "mae": 0.00330628
+      },
+      "direct": {
+        "iou": 0.91174467,
+        "precision": 0.92043222,
+        "recall": 0.98975388,
+        "mae": 0.00519354
+      },
+      "fixed": {
+        "iou": 0.9466278,
+        "precision": 0.95131313,
+        "recall": 0.99482413,
+        "mae": 0.00330412
+      },
+      "guarded": {
+        "iou": 0.93669367,
+        "precision": 0.94625177,
+        "recall": 0.98933136,
+        "mae": 0.00330628
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.6556085,
+          "direct": 0.9835044,
+          "fixed": 0.97727273,
+          "guarded": 0.66422287
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B088",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.92814586,
+        "precision": 0.9531877,
+        "recall": 0.97247361,
+        "mae": 0.02299979
+      },
+      "direct": {
+        "iou": 0.92084977,
+        "precision": 0.95830591,
+        "recall": 0.9592829,
+        "mae": 0.02870364
+      },
+      "fixed": {
+        "iou": 0.93775468,
+        "precision": 0.96483791,
+        "recall": 0.97093652,
+        "mae": 0.02555125
+      },
+      "guarded": {
+        "iou": 0.93534859,
+        "precision": 0.95739607,
+        "recall": 0.97597127,
+        "mae": 0.02312593
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.98570381,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0.0047654,
+          "direct": 0.02401026,
+          "fixed": 0.01906158,
+          "guarded": 0.01906158
+        }
+      }
+    },
+    {
+      "key": "B089",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.94555311,
+        "precision": 0.96837053,
+        "recall": 0.9756864,
+        "mae": 0.01565993
+      },
+      "direct": {
+        "iou": 0.93470435,
+        "precision": 0.96619649,
+        "recall": 0.96630415,
+        "mae": 0.01659965
+      },
+      "fixed": {
+        "iou": 0.96506979,
+        "precision": 0.97992591,
+        "recall": 0.98453378,
+        "mae": 0.01126582
+      },
+      "guarded": {
+        "iou": 0.94555311,
+        "precision": 0.96837053,
+        "recall": 0.9756864,
+        "mae": 0.01565993
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.22617302,
+          "direct": 0.99706745,
+          "fixed": 0.99303519,
+          "guarded": 0.99303519
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B090",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.85117831,
+        "precision": 0.93285814,
+        "recall": 0.90672714,
+        "mae": 0.04943224
+      },
+      "direct": {
+        "iou": 0.91493112,
+        "precision": 0.93746803,
+        "recall": 0.97439732,
+        "mae": 0.0304044
+      },
+      "fixed": {
+        "iou": 0.93057797,
+        "precision": 0.94228512,
+        "recall": 0.98682484,
+        "mae": 0.03053383
+      },
+      "guarded": {
+        "iou": 0.93057797,
+        "precision": 0.94228512,
+        "recall": 0.98682484,
+        "mae": 0.03047875
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 1,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0.00091642,
+          "fixed": 0.00054985,
+          "guarded": 0.00018328
+        }
+      }
+    },
+    {
+      "key": "B091",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.80825497,
+        "precision": 0.95132229,
+        "recall": 0.84312421,
+        "mae": 0.03840484
+      },
+      "direct": {
+        "iou": 0.8317006,
+        "precision": 0.95956893,
+        "recall": 0.86190466,
+        "mae": 0.03610892
+      },
+      "fixed": {
+        "iou": 0.84278442,
+        "precision": 0.96355689,
+        "recall": 0.87053294,
+        "mae": 0.03396832
+      },
+      "guarded": {
+        "iou": 0.84173379,
+        "precision": 0.96247241,
+        "recall": 0.87029684,
+        "mae": 0.03455193
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.76722874,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0.00421554,
+          "direct": 0.05718475,
+          "fixed": 0.04472141,
+          "guarded": 0.04472141
+        }
+      }
+    },
+    {
+      "key": "B092",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.92770194,
+        "precision": 0.95181201,
+        "recall": 0.97342095,
+        "mae": 0.01267383
+      },
+      "direct": {
+        "iou": 0.91138626,
+        "precision": 0.93776319,
+        "recall": 0.97006165,
+        "mae": 0.01301628
+      },
+      "fixed": {
+        "iou": 0.93785904,
+        "precision": 0.94832288,
+        "recall": 0.98837166,
+        "mae": 0.00975165
+      },
+      "guarded": {
+        "iou": 0.93061856,
+        "precision": 0.95153171,
+        "recall": 0.9769279,
+        "mae": 0.01204066
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.47892229,
+          "fixed": 0.34879032,
+          "guarded": 0.34879032
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B093",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.97743411,
+        "precision": 0.9856782,
+        "recall": 0.99151564,
+        "mae": 0.00621344
+      },
+      "direct": {
+        "iou": 0.95443048,
+        "precision": 0.97866104,
+        "recall": 0.97471491,
+        "mae": 0.01148095
+      },
+      "fixed": {
+        "iou": 0.97836973,
+        "precision": 0.98928481,
+        "recall": 0.98884852,
+        "mae": 0.00688167
+      },
+      "guarded": {
+        "iou": 0.97743411,
+        "precision": 0.9856782,
+        "recall": 0.99151564,
+        "mae": 0.00621344
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.95307918,
+          "fixed": 0.92540323,
+          "guarded": 0.92540323
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B094",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.93802813,
+        "precision": 0.94883935,
+        "recall": 0.98799886,
+        "mae": 0.02911802
+      },
+      "direct": {
+        "iou": 0.93300605,
+        "precision": 0.95449472,
+        "recall": 0.97643884,
+        "mae": 0.02637267
+      },
+      "fixed": {
+        "iou": 0.95067756,
+        "precision": 0.9596178,
+        "recall": 0.99029529,
+        "mae": 0.02197873
+      },
+      "guarded": {
+        "iou": 0.93802813,
+        "precision": 0.94883935,
+        "recall": 0.98799886,
+        "mae": 0.02911802
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.99120235,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 0.99120235
+        },
+        "220": {
+          "base": 0,
+          "direct": 0.00054985,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B095",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.87253965,
+        "precision": 0.90219467,
+        "recall": 0.96369613,
+        "mae": 0.03185963
+      },
+      "direct": {
+        "iou": 0.89705405,
+        "precision": 0.96424475,
+        "recall": 0.92792015,
+        "mae": 0.0240335
+      },
+      "fixed": {
+        "iou": 0.9154201,
+        "precision": 0.96935603,
+        "recall": 0.94270084,
+        "mae": 0.02243432
+      },
+      "guarded": {
+        "iou": 0.9154201,
+        "precision": 0.96935603,
+        "recall": 0.94270084,
+        "mae": 0.02238309
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.8856305,
+          "direct": 0.99615103,
+          "fixed": 0.9941349,
+          "guarded": 0.9941349
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B096",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.98033309,
+        "precision": 0.99076733,
+        "recall": 0.98937143,
+        "mae": 0.00546279
+      },
+      "direct": {
+        "iou": 0.96180774,
+        "precision": 0.97635094,
+        "recall": 0.98474924,
+        "mae": 0.00921896
+      },
+      "fixed": {
+        "iou": 0.978513,
+        "precision": 0.98772583,
+        "recall": 0.99055788,
+        "mae": 0.00595531
+      },
+      "guarded": {
+        "iou": 0.98033309,
+        "precision": 0.99076733,
+        "recall": 0.98937143,
+        "mae": 0.00546279
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0,
+          "direct": 0.07239736,
+          "fixed": 0.04435484,
+          "guarded": 0.04398827
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B097",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.7241867,
+        "precision": 0.95802408,
+        "recall": 0.74791839,
+        "mae": 0.025232
+      },
+      "direct": {
+        "iou": 0.85430553,
+        "precision": 0.91921884,
+        "recall": 0.92365,
+        "mae": 0.01804089
+      },
+      "fixed": {
+        "iou": 0.8940739,
+        "precision": 0.95161769,
+        "recall": 0.93665092,
+        "mae": 0.01497931
+      },
+      "guarded": {
+        "iou": 0.78395903,
+        "precision": 0.95720268,
+        "recall": 0.81243609,
+        "mae": 0.02014176
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.93896628,
+          "direct": 0.99266862,
+          "fixed": 0.99193548,
+          "guarded": 0.98918622
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B098",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.82032559,
+        "precision": 0.95226846,
+        "recall": 0.85550215,
+        "mae": 0.01379993
+      },
+      "direct": {
+        "iou": 0.90902159,
+        "precision": 0.93784798,
+        "recall": 0.96729293,
+        "mae": 0.00791409
+      },
+      "fixed": {
+        "iou": 0.93648247,
+        "precision": 0.95117683,
+        "recall": 0.9837713,
+        "mae": 0.00717933
+      },
+      "guarded": {
+        "iou": 0.93648247,
+        "precision": 0.95117683,
+        "recall": 0.9837713,
+        "mae": 0.00706572
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 1,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0.00733138,
+          "fixed": 0.00384897,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B099",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.93043411,
+        "precision": 0.94299798,
+        "recall": 0.98588268,
+        "mae": 0.01318352
+      },
+      "direct": {
+        "iou": 0.93595274,
+        "precision": 0.95281563,
+        "recall": 0.98144189,
+        "mae": 0.01378859
+      },
+      "fixed": {
+        "iou": 0.94874554,
+        "precision": 0.9570086,
+        "recall": 0.99098136,
+        "mae": 0.01025615
+      },
+      "guarded": {
+        "iou": 0.93043411,
+        "precision": 0.94299798,
+        "recall": 0.98588268,
+        "mae": 0.01318352
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 0.09989003,
+          "direct": 0.99211877,
+          "fixed": 0.97379032,
+          "guarded": 0.97379032
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B100",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.94516537,
+        "precision": 0.96195475,
+        "recall": 0.98186884,
+        "mae": 0.01774773
+      },
+      "direct": {
+        "iou": 0.93706692,
+        "precision": 0.96645977,
+        "recall": 0.96856481,
+        "mae": 0.017006
+      },
+      "fixed": {
+        "iou": 0.9521627,
+        "precision": 0.97263133,
+        "recall": 0.97837604,
+        "mae": 0.01381067
+      },
+      "guarded": {
+        "iou": 0.94516537,
+        "precision": 0.96195475,
+        "recall": 0.98186884,
+        "mae": 0.01774773
+      },
+      "changed": false,
+      "control": {
+        "36": {
+          "base": 1,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B101",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.95054909,
+        "precision": 0.95621069,
+        "recall": 0.99380966,
+        "mae": 0.01618135
+      },
+      "direct": {
+        "iou": 0.94618983,
+        "precision": 0.96222614,
+        "recall": 0.98269124,
+        "mae": 0.01850142
+      },
+      "fixed": {
+        "iou": 0.95704252,
+        "precision": 0.96450848,
+        "recall": 0.99197676,
+        "mae": 0.01395822
+      },
+      "guarded": {
+        "iou": 0.95181261,
+        "precision": 0.9570884,
+        "recall": 0.99424194,
+        "mae": 0.01564502
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.01136364,
+          "direct": 0.54545455,
+          "fixed": 0.4244868,
+          "guarded": 0.4244868
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    },
+    {
+      "key": "B102",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.86940919,
+        "precision": 0.97874707,
+        "recall": 0.88613835,
+        "mae": 0.01056513
+      },
+      "direct": {
+        "iou": 0.85505026,
+        "precision": 0.89817469,
+        "recall": 0.94683276,
+        "mae": 0.0125095
+      },
+      "fixed": {
+        "iou": 0.91802541,
+        "precision": 0.94205502,
+        "recall": 0.97296581,
+        "mae": 0.00802761
+      },
+      "guarded": {
+        "iou": 0.91802541,
+        "precision": 0.94205502,
+        "recall": 0.97296581,
+        "mae": 0.00792914
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.99835044,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 1
+        },
+        "220": {
+          "base": 0,
+          "direct": 0.00934751,
+          "fixed": 0.00568182,
+          "guarded": 0.00934751
+        }
+      }
+    },
+    {
+      "key": "B103",
+      "cohort": "extension",
+      "base": {
+        "iou": 0.95088442,
+        "precision": 0.97763079,
+        "recall": 0.97203317,
+        "mae": 0.01883843
+      },
+      "direct": {
+        "iou": 0.94319878,
+        "precision": 0.98655865,
+        "recall": 0.95547723,
+        "mae": 0.02224402
+      },
+      "fixed": {
+        "iou": 0.95830323,
+        "precision": 0.99029569,
+        "recall": 0.96738778,
+        "mae": 0.0181747
+      },
+      "guarded": {
+        "iou": 0.9622974,
+        "precision": 0.98834467,
+        "recall": 0.97334306,
+        "mae": 0.01759791
+      },
+      "changed": true,
+      "control": {
+        "36": {
+          "base": 0.79417155,
+          "direct": 1,
+          "fixed": 1,
+          "guarded": 0.79417155
+        },
+        "220": {
+          "base": 0,
+          "direct": 0,
+          "fixed": 0,
+          "guarded": 0
+        }
+      }
+    }
+  ]
+}

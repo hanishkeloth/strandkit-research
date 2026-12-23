@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite the technical preprint when using the study, data or trained models."
+title: "StrandKit Research"
+type: software
+version: "0.1.0"
+date-released: 2026-12-23
+authors:
+  - family-names: Keloth
+    given-names: Hanish
+repository-code: "https://github.com/hanishkeloth/strandkit-research"
+url: "https://hanishkeloth.github.io/strandkit-research/"
+license: Apache-2.0
+keywords:
+  - hair segmentation
+  - occlusion
+  - CPU inference
+  - synthetic data
+  - WebAssembly
+preferred-citation:
+  type: report
+  title: "Hair mask refinement under occlusion"
+  authors:
+    - family-names: Keloth
+      given-names: Hanish
+  year: 2026
+  month: 12
+  version: "0.1.0"
+  license: CC-BY-4.0
+  url: "https://hanishkeloth.github.io/strandkit-research/paper/"
+  notes: "AI-assisted technical preprint. No peer review claimed."

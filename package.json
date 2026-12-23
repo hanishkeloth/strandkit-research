@@ -1,0 +1,28 @@
+{
+  "name": "strandkit-research",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "CPU hair-mask refinement and on-device skin appearance sampling",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "exports": "./src/index.js",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build:skin": "node tools/build-skin.mjs",
+    "verify": "node tools/verify.mjs",
+    "benchmark": "node research/benchmark.mjs",
+    "analyze": "node research/analyze.mjs",
+    "build:site": "node tools/site.mjs",
+    "reproduce": "node tools/reproduce.mjs"
+  },
+  "author": "Hanish Keloth",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanishkeloth/strandkit-research.git"
+  },
+  "homepage": "https://hanishkeloth.github.io/strandkit-research/"
+}
