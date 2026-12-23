@@ -8,6 +8,8 @@
 
 [Run the striped rectangle test](https://hanishkeloth.github.io/strandkit-research/#stripes) · [Explore 8,240 measurements](https://hanishkeloth.github.io/strandkit-research/data/) · [Author and publications](https://hanishkeloth.github.io/strandkit-research/publications/)
 
+[Watch the 27-second film or read the transcript](https://hanishkeloth.github.io/strandkit-research/film/) · [Model weights on Hugging Face](https://huggingface.co/Hanish/strandkit-hair-mask-refiner) · [Dataset on Hugging Face](https://huggingface.co/datasets/Hanish/strandkit-occlusion)
+
 | Synthetic portrait B055 | MediaPipe | StrandKit | Reference cutout |
 |:--:|:--:|:--:|:--:|
 | ![Synthetic adult with upright locks](paper/figures/B055-rgb.png) | ![Several small disconnected regions](paper/figures/B055-base.png) | ![Most of the silhouette recovered](paper/figures/B055-guarded.png) | ![Estimated target silhouette](paper/figures/B055-target.png) |

@@ -22,6 +22,15 @@ DATE = "2026-12-23"
 PROFILE = SITE + "publications/"
 PAPER = SITE + "paper/"
 DATA = SITE + "data/"
+FILM = SITE + "film/"
+FILM_TITLE = "When stripes look like hair"
+WIDE = FILM + "strandkit-wide.mp4"
+POSTER = FILM + "poster.png"
+POSTER_ALT = "A striped tile covers a curved lock of hair in Hanish Keloth’s 3D illustration."
+WEIGHTS = "https://huggingface.co/Hanish/strandkit-hair-mask-refiner"
+MEASUREMENTS = "https://huggingface.co/datasets/Hanish/strandkit-occlusion"
+LINKEDIN = "https://www.linkedin.com/posts/hanishkeloth_computervision-opensource-ugcPost-7541498376337432576-l5f-/"
+X_POST = "https://x.com/hanishkeloth/status/2135733309405872241"
 PNG = SITE + "demo/strandkit-preview.png"
 ALT = ("The Flat model marked 1.78% of a solid rectangle and 60.26% of its striped "
        "counterpart as hair. Means across 103 synthetic portraits and three seeds.")
@@ -45,6 +54,8 @@ COPY = {
               "Download 8,240 measurements of hair mask errors on 103 synthetic portraits with eight opaque objects. Includes CSV, definitions and code by Hanish Keloth."),
     "publications/": ("Hanish Keloth · Computer vision research and publications",
                       "Research by Hanish Keloth on CPU hair segmentation and occlusion. Read the StrandKit preprint, cite it and reproduce its results with public code and data."),
+    "film/": (FILM_TITLE + " · A StrandKit film by Hanish Keloth",
+              "Watch a hair mask mistake stripes for hair. This 27-second animation shows one synthetic portrait and the results across 103 portraits and three training seeds."),
 }
 # Only add persistent identifiers after the archive has issued them.
 DOI = ""
@@ -57,6 +68,7 @@ def article():
         "datePublished": DATE, "inLanguage": "en", "isAccessibleForFree": True,
         "genre": "Technical preprint", "creativeWorkStatus": "Preprint", "version": "0.1.0",
         "license": CC, "image": PNG, "description": COPY["paper/"][1],
+        "subjectOf": {"@type": "WebPage", "url": FILM, "name": FILM_TITLE},
         "keywords": ["hair segmentation", "occlusion", "MediaPipe", "CPU inference", "synthetic data"],
         "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": PAPER + "strandkit.pdf"},
         "isBasedOn": [{"@type": "Dataset", "url": DATA, "name": "StrandKit occlusion measurements"},
@@ -72,13 +84,22 @@ def meta(path):
     url = SITE + path
     if path == "paper/":
         item = article()
+    elif path == "film/":
+        item = {
+            "@type": "VideoObject", "@id": FILM + "#film", "name": FILM_TITLE,
+            "url": FILM, "mainEntityOfPage": FILM, "description": desc,
+            "thumbnailUrl": POSTER, "contentUrl": WIDE, "uploadDate": DATE,
+            "duration": "PT27S", "encodingFormat": "video/mp4", "inLanguage": "en",
+            "author": PERSON, "isAccessibleForFree": True,
+            "isBasedOn": {"@type": "ScholarlyArticle", "name": TITLE, "url": PAPER},
+        }
     elif path == "publications/":
         item = {"@type": "ProfilePage", "mainEntity": PERSON, "name": title, "url": url,
                 "description": desc, "hasPart": [{"@type": "ScholarlyArticle", "name": TITLE, "url": PAPER}]}
     elif path == "data/":
         item = {
             "@type": "Dataset", "@id": DATA + "#dataset", "name": "StrandKit occlusion measurements",
-            "url": DATA, "creator": PERSON, "license": CC, "datePublished": DATE,
+            "url": DATA, "sameAs": MEASUREMENTS, "creator": PERSON, "license": CC, "datePublished": DATE,
             "isAccessibleForFree": True, "version": "0.1.0", "description": desc,
             "keywords": ["computer vision", "hair segmentation", "occlusion", "synthetic portraits"],
             "measurementTechnique": "Share of the opaque object interior labeled hair at a 0.5 threshold",
@@ -108,6 +129,12 @@ def meta(path):
              "og:locale": "en_US", "og:title": title, "og:description": desc, "og:url": url,
              "og:image": PNG, "og:image:width": "1200", "og:image:height": "630",
              "og:image:type": "image/png", "og:image:alt": ALT}
+    if path == "film/":
+        fields.update({"twitter:image": POSTER, "twitter:image:alt": POSTER_ALT})
+        props.update({"og:type": "video.other", "og:image": POSTER, "og:image:alt": POSTER_ALT,
+                      "og:image:width": "1280", "og:image:height": "720", "og:video": WIDE,
+                      "og:video:secure_url": WIDE, "og:video:type": "video/mp4",
+                      "og:video:width": "1920", "og:video:height": "1080", "video:duration": "27"})
     if path == "paper/":
         props["article:published_time"] = DATE
         props["article:author"] = PROFILE
@@ -149,10 +176,10 @@ def page(path, main):
 <link rel="stylesheet" href="../paper/screen.css">
 <link rel="stylesheet" href="../demo/research.css">
 </head><body>
-<header><a href="../">StrandKit Research</a><a href="../paper/">Preprint</a><a href="../data/">Data</a><a href="{REPO}">GitHub ↗</a></header>
+<header><a href="../">StrandKit Research</a><a href="../paper/">Preprint</a><a href="../data/">Data</a><a href="../film/">Film</a><a href="{REPO}">GitHub ↗</a></header>
 <main>{main}</main>
 <footer><a href="../publications/">{NAME}</a><a href="../#stripes">Try the experiment</a>
-<a href="../paper/strandkit.pdf">Download PDF</a><a href="{CC}">CC BY 4.0</a></footer>
+<a href="../paper/strandkit.pdf">Download PDF</a><a href="{CC}">Paper and data · CC BY 4.0</a></footer>
 </body></html>""")
 
 
@@ -194,6 +221,7 @@ def build():
 <strong>60.26%</strong>. Both measurements use the same position, angle, size and training seeds.</p>
 <div class="download"><a class="primary" href="occlusion.csv" download>Download CSV · 8,240 rows</a>
 <a href="occlusion.csv.sha256">SHA-256</a><a href="../#stripes">Try one case ↗</a></div>
+<p class="source">On Hugging Face · <a href="{MEASUREMENTS}">Browse the dataset</a> · <a href="{WEIGHTS}">Get the model weights</a></p>
 </section>
 <section id="results"><h2>What changes with texture?</h2>
 <p>Each cell is the mean percentage of the object interior classified as hair. Lower is better.
@@ -242,7 +270,53 @@ Data licensed under <a href="{CC}">CC BY 4.0</a>.</p>
 </section>
 <section><h2>Try the experiment</h2>
 <p>Use <a href="../#solid">a solid rectangle</a> and then <a href="../#stripes">a striped one</a> on portrait B070. Both links use the Flat model and seed 6217. Compare that single case with the full dataset.</p>
-<div class="download"><a href="../data/">Explore the dataset</a><a href="{REPO}">Training code</a><a href="{RELEASE}">Model weights</a></div>
+<div class="download"><a href="../film/">Watch the film</a><a href="../data/">Explore the dataset</a><a href="{REPO}">Training code</a><a href="{WEIGHTS}">Model weights</a></div>
+<p class="source">Discuss this experiment on <a href="{LINKEDIN}">LinkedIn</a> or <a href="{X_POST}">X</a>.</p>
+</section>""")
+    example = next(row for row in payload["rows"] if row["key"] == "B070")
+    area = payload["areas"]["flatBox"][1]
+    assert area == payload["areas"]["stripeBox"][1] == 3438
+    # The video is a fixed export. Fail a rebuild if a reported number changes.
+    sample = [example[obj]["6217-covers"]["inside"] for obj in ("flatBox", "stripeBox")]
+    assert [round(x * area) for x in sample] == [12, 2947]
+    assert [f"{100*x:.2f}" for x in sample] == ["0.35", "85.72"]
+    cases = [("flatBox", "covers"), ("stripeBox", "covers"), ("stripeBox", "mixed"),
+             ("dark", "covers"), ("dark", "mixed")]
+    assert [f"{100*summary[k]['inside'][m]:.2f}" for k, m in cases] == [
+        "1.78", "60.26", "45.77", "12.15", "63.19"]
+    page("film/", f"""
+<section class="watch" aria-labelledby="film-title">
+<div class="kicker">Short film · 27 seconds</div>
+<h1 id="film-title">{FILM_TITLE}</h1>
+<p class="meta">By <a href="../publications/">{NAME}</a> · 23 December 2026 · Music and on-screen text</p>
+<video controls playsinline preload="metadata" width="1920" height="1080" poster="poster.png"
+       aria-labelledby="film-title" aria-describedby="film-caption" src="strandkit-wide.mp4">
+  <track kind="descriptions" src="descriptions.vtt" srclang="en" label="English visual descriptions">
+  <a href="strandkit-wide.mp4">Download the 27-second film</a>
+</video>
+<p class="note" id="film-caption">A hair mask labels each pixel as hair or background. What happens when a solid object covering the hair gets stripes?</p>
+<div class="download"><a class="primary" href="../#stripes">Try this example ↗</a>
+<a href="#transcript">Read the transcript</a><a href="../data/#results">See all results</a></div>
+</section>
+<section id="transcript"><h2>Visual transcript</h2>
+<p class="meta">Instrumental music plays throughout. There is no narration.</p>
+<dl class="fields timeline">
+<dt>00:00</dt><dd>A 3D lock of hair turns. The tile across it flips from solid to striped. This opening shot illustrates the question.</dd>
+<dt>00:05</dt><dd>Two copies of synthetic portrait B070 show the same patch over the hair. Only its pattern changes. The Flat refiner was trained with solid covers. This example uses seed 6217.</dd>
+<dt>00:08</dt><dd>Green shows the hair mask and orange marks the mistakes inside the patch. Of 3,438 interior pixels, the model labels 12 as hair on the solid patch (0.35%) and 2,947 on the striped one (85.72%).</dd>
+<dt>00:13</dt><dd>The chart switches to averages over 103 synthetic portraits and three training seeds. The Flat model mislabels 1.78% of the solid patch and 60.26% of the striped patch.</dd>
+<dt>00:18</dt><dd>The Mixed model also saw textures during training. Error on the striped patch falls to 45.77%. Error on a separate dark rectangle rises from 12.15% to 63.19%.</dd>
+<dt>00:23</dt><dd>The 3D illustration returns with an invitation to <a href="../#solid">test the solid patch</a> and <a href="../#stripes">compare the stripes</a>. No camera or account is needed.</dd>
+</dl>
+<p class="notice">These synthetic tests measure how much of an opaque object the model mistakes for hair. They do not establish real-camera accuracy. <a href="../paper/">Read the AI-assisted technical preprint</a>.</p>
+</section>
+<section><h2>Download and reproduce</h2>
+<p>The short vertical cut ends after the averages. The widescreen version also compares two training methods.</p>
+<div class="download"><a href="strandkit-wide.mp4" download>Widescreen · 27 s · 11.6 MB</a>
+<a href="strandkit-portrait.mp4" download>Vertical · 19 s · 10.2 MB</a></div>
+<p class="source"><a href="{WEIGHTS}">Model weights</a> · <a href="{MEASUREMENTS}">Dataset</a> ·
+<a href="{RELEASE}">Code and synthetic inputs</a></p>
+<p class="source">Join the discussion on <a href="{LINKEDIN}">LinkedIn</a> or <a href="{X_POST}">X</a>.</p>
 </section>""")
     src = ROOT / "demo/index.html"
     start, end = "<!-- discovery:start -->", "<!-- discovery:end -->"
@@ -250,8 +324,20 @@ Data licensed under <a href="{CC}">CC BY 4.0</a>.</p>
     assert text.count(start) == text.count(end) == 1
     write("demo/index.html", text.split(start)[0] + start + "\n    " + meta("").replace("\n", "\n    ") +
           "\n    " + end + text.split(end)[1])
-    lines = [f"<url><loc>{SITE}{path}</loc><lastmod>{DATE}</lastmod></url>" for path in COPY]
-    write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+    video = f"""
+<video:video>
+  <video:thumbnail_loc>{POSTER}</video:thumbnail_loc>
+  <video:title>{escape(FILM_TITLE)}</video:title>
+  <video:description>{escape(COPY["film/"][1])}</video:description>
+  <video:content_loc>{WIDE}</video:content_loc>
+  <video:duration>27</video:duration>
+  <video:publication_date>{DATE}</video:publication_date>
+  <video:family_friendly>yes</video:family_friendly>
+</video:video>
+"""
+    lines = [f"<url><loc>{SITE}{path}</loc><lastmod>{DATE}</lastmod>" +
+             (video if path == "film/" else "") + "</url>" for path in COPY]
+    write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n' +
           "\n".join(lines) + "\n</urlset>")
     ris = ["TY  - RPRT", "AU  - Keloth, Hanish", "TI  - " + TITLE, "PY  - 2026", "DA  - 2026/12/23",
            "PB  - StrandKit Research", "M1  - 01", "M3  - Technical preprint", "UR  - " + PAPER,
@@ -271,6 +357,9 @@ Data licensed under <a href="{CC}">CC BY 4.0</a>.</p>
 - [CSV]({DATA}occlusion.csv): Individual measurements, CC BY 4.0.
 - [Reproducible release]({RELEASE}): Training code, original weights, 264 reduced synthetic examples and upstream license information.
 - [Browser demonstration]({SITE}#stripes): Single case B070 with one training seed. No image upload is required.
+- [Video and transcript]({FILM}): Watch the B070 comparison and see the two training methods compared.
+- [Model card and LiteRT weights]({WEIGHTS}): Four CPU refiner exports and their input requirements.
+- [Dataset card]({MEASUREMENTS}): A mirror of the CSV and a Python example for checking the comparison.
 
 ## Interpreting the study
 

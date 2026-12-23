@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 <url><loc>https://hanishkeloth.github.io/strandkit-research/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://hanishkeloth.github.io/strandkit-research/paper/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://hanishkeloth.github.io/strandkit-research/data/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://hanishkeloth.github.io/strandkit-research/publications/</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://hanishkeloth.github.io/strandkit-research/film/</loc><lastmod>2026-12-23</lastmod>
+<video:video>
+  <video:thumbnail_loc>https://hanishkeloth.github.io/strandkit-research/film/poster.png</video:thumbnail_loc>
+  <video:title>When stripes look like hair</video:title>
+  <video:description>Watch a hair mask mistake stripes for hair. This 27-second animation shows one synthetic portrait and the results across 103 portraits and three training seeds.</video:description>
+  <video:content_loc>https://hanishkeloth.github.io/strandkit-research/film/strandkit-wide.mp4</video:content_loc>
+  <video:duration>27</video:duration>
+  <video:publication_date>2026-12-23</video:publication_date>
+  <video:family_friendly>yes</video:family_friendly>
+</video:video>
+</url>
 </urlset>

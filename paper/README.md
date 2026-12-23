@@ -23,3 +23,5 @@ The versioned PNGs are generated from actual study frames and model outputs. The
 The standard-library script `paper/discovery.py` exports the paired measurements to CSV, the data and publications pages, RIS citation, sitemap and metadata. The HTML companion reads the same metadata through `paper/web.py`. The checked-in social preview uses the B070 inputs. To regenerate it, install the optional `@napi-rs/canvas@1.2.1` package and run `node tools/preview.mjs` with Georgia and Arial available. Text rasterization may vary by platform.
 
 The paper, illustrations and project data are available under [CC BY 4.0](../LICENSE-CC-BY-4.0.txt). The source code that builds them uses [Apache 2.0](../LICENSE).
+
+The [short film and visual transcript](https://hanishkeloth.github.io/strandkit-research/film/) illustrate the B070 experiment. The two MP4s, poster and English description track are fixed media files. The discovery script checks the example, cohort and training comparison values against the frozen measurements before generating the watch page.

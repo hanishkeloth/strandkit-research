@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>When stripes look like hair · A StrandKit film by Hanish Keloth</title>
+<link rel="canonical" href="https://hanishkeloth.github.io/strandkit-research/film/">
+<link rel="author" href="https://hanishkeloth.github.io/strandkit-research/publications/">
+<link rel="sitemap" type="application/xml" href="https://hanishkeloth.github.io/strandkit-research/sitemap.xml">
+<meta name="description" content="Watch a hair mask mistake stripes for hair. This 27-second animation shows one synthetic portrait and the results across 103 portraits and three training seeds.">
+<meta name="author" content="Hanish Keloth">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@hanishkeloth">
+<meta name="twitter:title" content="When stripes look like hair · A StrandKit film by Hanish Keloth">
+<meta name="twitter:description" content="Watch a hair mask mistake stripes for hair. This 27-second animation shows one synthetic portrait and the results across 103 portraits and three training seeds.">
+<meta name="twitter:image" content="https://hanishkeloth.github.io/strandkit-research/film/poster.png">
+<meta name="twitter:image:alt" content="A striped tile covers a curved lock of hair in Hanish Keloth’s 3D illustration.">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="StrandKit Research">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="When stripes look like hair · A StrandKit film by Hanish Keloth">
+<meta property="og:description" content="Watch a hair mask mistake stripes for hair. This 27-second animation shows one synthetic portrait and the results across 103 portraits and three training seeds.">
+<meta property="og:url" content="https://hanishkeloth.github.io/strandkit-research/film/">
+<meta property="og:image" content="https://hanishkeloth.github.io/strandkit-research/film/poster.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="A striped tile covers a curved lock of hair in Hanish Keloth’s 3D illustration.">
+<meta property="og:video" content="https://hanishkeloth.github.io/strandkit-research/film/strandkit-wide.mp4">
+<meta property="og:video:secure_url" content="https://hanishkeloth.github.io/strandkit-research/film/strandkit-wide.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta property="og:video:width" content="1920">
+<meta property="og:video:height" content="1080">
+<meta property="video:duration" content="27">
+<script type="application/ld+json">{"@type":"VideoObject","@id":"https://hanishkeloth.github.io/strandkit-research/film/#film","name":"When stripes look like hair","url":"https://hanishkeloth.github.io/strandkit-research/film/","mainEntityOfPage":"https://hanishkeloth.github.io/strandkit-research/film/","description":"Watch a hair mask mistake stripes for hair. This 27-second animation shows one synthetic portrait and the results across 103 portraits and three training seeds.","thumbnailUrl":"https://hanishkeloth.github.io/strandkit-research/film/poster.png","contentUrl":"https://hanishkeloth.github.io/strandkit-research/film/strandkit-wide.mp4","uploadDate":"2026-12-23","duration":"PT27S","encodingFormat":"video/mp4","inLanguage":"en","author":{"@type":"Person","@id":"https://hanishkeloth.github.io/strandkit-research/publications/#author","name":"Hanish Keloth","url":"https://hanishkeloth.github.io/strandkit-research/publications/","sameAs":["https://github.com/hanishkeloth","https://www.linkedin.com/in/hanishkeloth/","https://x.com/hanishkeloth","https://huggingface.co/Hanish"]},"isAccessibleForFree":true,"isBasedOn":{"@type":"ScholarlyArticle","name":"Hair mask refinement under occlusion","url":"https://hanishkeloth.github.io/strandkit-research/paper/"},"@context":"https://schema.org"}</script>
+<link rel="icon" href="../demo/mark.svg">
+<link rel="stylesheet" href="../paper/screen.css">
+<link rel="stylesheet" href="../demo/research.css">
+</head><body>
+<header><a href="../">StrandKit Research</a><a href="../paper/">Preprint</a><a href="../data/">Data</a><a href="../film/">Film</a><a href="https://github.com/hanishkeloth/strandkit-research">GitHub ↗</a></header>
+<main>
+<section class="watch" aria-labelledby="film-title">
+<div class="kicker">Short film · 27 seconds</div>
+<h1 id="film-title">When stripes look like hair</h1>
+<p class="meta">By <a href="../publications/">Hanish Keloth</a> · 23 December 2026 · Music and on-screen text</p>
+<video controls playsinline preload="metadata" width="1920" height="1080" poster="poster.png"
+       aria-labelledby="film-title" aria-describedby="film-caption" src="strandkit-wide.mp4">
+  <track kind="descriptions" src="descriptions.vtt" srclang="en" label="English visual descriptions">
+  <a href="strandkit-wide.mp4">Download the 27-second film</a>
+</video>
+<p class="note" id="film-caption">A hair mask labels each pixel as hair or background. What happens when a solid object covering the hair gets stripes?</p>
+<div class="download"><a class="primary" href="../#stripes">Try this example ↗</a>
+<a href="#transcript">Read the transcript</a><a href="../data/#results">See all results</a></div>
+</section>
+<section id="transcript"><h2>Visual transcript</h2>
+<p class="meta">Instrumental music plays throughout. There is no narration.</p>
+<dl class="fields timeline">
+<dt>00:00</dt><dd>A 3D lock of hair turns. The tile across it flips from solid to striped. This opening shot illustrates the question.</dd>
+<dt>00:05</dt><dd>Two copies of synthetic portrait B070 show the same patch over the hair. Only its pattern changes. The Flat refiner was trained with solid covers. This example uses seed 6217.</dd>
+<dt>00:08</dt><dd>Green shows the hair mask and orange marks the mistakes inside the patch. Of 3,438 interior pixels, the model labels 12 as hair on the solid patch (0.35%) and 2,947 on the striped one (85.72%).</dd>
+<dt>00:13</dt><dd>The chart switches to averages over 103 synthetic portraits and three training seeds. The Flat model mislabels 1.78% of the solid patch and 60.26% of the striped patch.</dd>
+<dt>00:18</dt><dd>The Mixed model also saw textures during training. Error on the striped patch falls to 45.77%. Error on a separate dark rectangle rises from 12.15% to 63.19%.</dd>
+<dt>00:23</dt><dd>The 3D illustration returns with an invitation to <a href="../#solid">test the solid patch</a> and <a href="../#stripes">compare the stripes</a>. No camera or account is needed.</dd>
+</dl>
+<p class="notice">These synthetic tests measure how much of an opaque object the model mistakes for hair. They do not establish real-camera accuracy. <a href="../paper/">Read the AI-assisted technical preprint</a>.</p>
+</section>
+<section><h2>Download and reproduce</h2>
+<p>The short vertical cut ends after the averages. The widescreen version also compares two training methods.</p>
+<div class="download"><a href="strandkit-wide.mp4" download>Widescreen · 27 s · 11.6 MB</a>
+<a href="strandkit-portrait.mp4" download>Vertical · 19 s · 10.2 MB</a></div>
+<p class="source"><a href="https://huggingface.co/Hanish/strandkit-hair-mask-refiner">Model weights</a> · <a href="https://huggingface.co/datasets/Hanish/strandkit-occlusion">Dataset</a> ·
+<a href="https://github.com/hanishkeloth/strandkit-research/releases/tag/v0.1.0">Code and synthetic inputs</a></p>
+<p class="source">Join the discussion on <a href="https://www.linkedin.com/posts/hanishkeloth_computervision-opensource-ugcPost-7541498376337432576-l5f-/">LinkedIn</a> or <a href="https://x.com/hanishkeloth/status/2135733309405872241">X</a>.</p>
+</section></main>
+<footer><a href="../publications/">Hanish Keloth</a><a href="../#stripes">Try the experiment</a>
+<a href="../paper/strandkit.pdf">Download PDF</a><a href="https://creativecommons.org/licenses/by/4.0/">Paper and data · CC BY 4.0</a></footer>
+</body></html>

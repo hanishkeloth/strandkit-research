@@ -200,12 +200,37 @@ test(
       };
       await paperShot('paper-narrow', 320);
       await paperShot('paper', 1024);
-      for (const section of ['publications/', 'data/']) {
+      for (const section of ['publications/', 'data/', 'film/']) {
         await p.goto(url.href + section);
         assert.equal(await q('link[rel="canonical"]').getAttribute('href'),
           'https://hanishkeloth.github.io/strandkit-research/' + section);
         await paperShot(section.slice(0,-1), 990);
         await paperShot(section.slice(0,-1) + '-narrow', 320);
+      }
+      const movie=url.href+'film/strandkit-wide.mp4';
+      assert.equal((await c.request.head(movie)).headers()['content-type'],'video/mp4');
+      const part = (range) => c.request.get(movie, { headers: { Range: 'bytes='+range } });
+      const first = await part('0-7');
+      assert.equal(first.status(),206);
+      assert.equal((await first.body()).subarray(4).toString(),'ftyp');
+      assert.equal((await (await part('-16')).body()).length,16);
+      assert.equal((await part('999999999-')).status(),416);
+      assert.equal((await part('0-7,55-66')).status(),416);
+      assert.equal((await c.request.get(url.href+'film/private.mp4')).status(),404);
+      assert.equal(await q('video').getAttribute('poster'),'poster.png');
+      assert.equal(await q('video track[kind="descriptions"]').count(),1);
+      if (await q('video').evaluate(v=>v.canPlayType('video/mp4; codecs="avc1.640028, mp4a.40.2"'))) {
+        await p.waitForFunction(()=>document.querySelector('video').readyState>=1);
+        const state=await q('video').evaluate(async v=>{
+          const startPaused=v.paused;
+          v.muted=true;
+          await v.play();
+          v.currentTime=13;
+          return [startPaused,v.duration,v.videoWidth,v.videoHeight];
+        });
+        assert.deepEqual(state,[true,27,1920,1080]);
+        await p.waitForFunction(()=>document.querySelector('video').currentTime>13.05);
+        await q('video').evaluate(v=>v.pause());
       }
       await p.goto(url.href + '#stripes');
       await displayed('#probe-data');
@@ -228,7 +253,7 @@ test(
       await displayed('#hair-data');
       assert.equal(await p.evaluate(() => window.sim.requests.length), 0);
     } catch (e) {
-      console.error('Last status:', await q('#status').textContent(), errors);
+      console.error('Last status:', await p.evaluate(()=>document.querySelector('#status')?.textContent), errors);
       throw e;
     }
     assert.deepEqual(errors, []);

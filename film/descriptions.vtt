@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.800
+A tile on a rotating 3D lock of hair flips to reveal stripes.
+
+00:00:04.800 --> 00:00:07.900
+Two copies of the same synthetic portrait. Only the patch pattern changes.
+
+00:00:07.900 --> 00:00:12.650
+Orange marks errors. The Flat model mislabels 0.35 percent of the solid patch
+and 85.72 percent of the striped patch as hair.
+
+00:00:12.650 --> 00:00:18.150
+Across 103 synthetic portraits and three training seeds,
+the averages are 1.78 percent for solid and 60.26 percent for stripes.
+
+00:00:18.150 --> 00:00:23.100
+Texture training lowers striped error to 45.77 percent
+but raises dark patch error from 12.15 to 63.19 percent.
+
+00:00:23.100 --> 00:00:27.000
+The striped tile returns. Try the test in StrandKit without a camera.

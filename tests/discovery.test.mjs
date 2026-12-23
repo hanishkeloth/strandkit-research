@@ -45,7 +45,8 @@ test('The public table reproduces all object error rates without counting Base t
 
 test('Canonical study pages have consistent author, citations and public links without scripts', () => {
   const pages={'demo/index.html':['','WebApplication'],'paper/index.html':['paper/','ScholarlyArticle'],
-    'data/index.html':['data/','Dataset'],'publications/index.html':['publications/','ProfilePage']};
+    'data/index.html':['data/','Dataset'],'publications/index.html':['publications/','ProfilePage'],
+    'film/index.html':['film/','VideoObject']};
   const sitemap=read('sitemap.xml');
   assert.equal([...sitemap.matchAll(/<loc>/g)].length,Object.keys(pages).length);
   for (const [file,[path,kind]] of Object.entries(pages)) {
@@ -53,12 +54,30 @@ test('Canonical study pages have consistent author, citations and public links w
     assert(sitemap.includes('<loc>'+root+path+'</loc>'));
     assert(html.includes('<link rel="canonical" href="'+root+path+'">'));
     assert(html.includes('<meta property="og:url" content="'+root+path+'">'));
-    assert(html.includes('<meta property="og:image" content="'+root+'demo/strandkit-preview.png">'));
+    const preview=kind==='VideoObject'?'film/poster.png':'demo/strandkit-preview.png';
+    assert(html.includes('<meta property="og:image" content="'+root+preview+'">'));
     assert(!html.includes('noindex'));
     const markup=JSON.parse(html.match(/<script type="application\/ld\+json">(.+)<\/script>/)[1]);
     assert.equal(markup['@type'],kind);
     assert.equal(markup.url,root+path);
     assert.equal((markup.author||markup.creator||markup.mainEntity).name,'Hanish Keloth');
+    if(kind==='VideoObject') {
+      assert.equal(markup.duration,'PT27S');
+      assert.equal(markup.contentUrl,root+'film/strandkit-wide.mp4');
+      assert.equal(markup.thumbnailUrl,root+preview);
+      assert(sitemap.includes('<video:thumbnail_loc>'+markup.thumbnailUrl+'</video:thumbnail_loc>'));
+      assert(sitemap.includes('<video:content_loc>'+markup.contentUrl+'</video:content_loc>'));
+      assert(html.includes('src="strandkit-wide.mp4"') && !html.includes('autoplay'));
+      assert(html.includes('id="transcript"') && html.includes('src="descriptions.vtt"'));
+      const cues=read('film/descriptions.vtt');
+      assert(cues.startsWith('WEBVTT') && cues.includes('00:00:27.000'));
+      assert.equal([...cues.matchAll(/ --> /g)].length,6);
+      for(const name of ['wide','portrait']) {
+        const video=readFileSync('film/strandkit-'+name+'.mp4');
+        assert.equal(video.subarray(4,8).toString(),'ftyp');
+        assert(video.indexOf('moov')>0 && video.indexOf('moov')<video.indexOf('mdat'));
+      }
+    }
     if(kind==='Dataset') assert.equal(markup.distribution[0].contentUrl,root+'data/occlusion.csv');
     if(kind==='ScholarlyArticle') {
       assert.equal(markup.headline,'Hair mask refinement under occlusion');
