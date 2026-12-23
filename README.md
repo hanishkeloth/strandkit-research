@@ -10,6 +10,8 @@
 
 [Watch the 27-second film or read the transcript](https://hanishkeloth.github.io/strandkit-research/film/) · [Model weights on Hugging Face](https://huggingface.co/Hanish/strandkit-hair-mask-refiner) · [Dataset on Hugging Face](https://huggingface.co/datasets/Hanish/strandkit-occlusion)
 
+[One-page research brief with QR demo](https://hanishkeloth.github.io/strandkit-research/film/brief.pdf) · [Rebuild the 3D films and brief](film/README.md)
+
 [**Inspect all 8,240 masks**](https://hanishkeloth.github.io/strandkit-research/explore/) · Compare paired objects, change the portrait and see which pixels were counted. The explorer uses precomputed mask decisions, with display copies of the synthetic inputs. The separate CPU demo above runs inference in your browser.
 
 For a slide or code review, choose **Save figure** or **Copy case link** in the [Hugging Face Space](https://huggingface.co/spaces/Hanish/strandkit-mask-explorer). For a presentation without internet access, [download the offline explorer](https://hanishkeloth.github.io/strandkit-research/data/) or [build it with Node](explore/README.md#sharing-a-comparison).

@@ -1,0 +1,23 @@
+{
+  "name": "strandkit-film",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "author": "Hanish Keloth",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "inputs": "node assets.mjs",
+    "soundtrack": "node soundtrack.mjs",
+    "test": "node render.mjs preview && node render.mjs preview tall",
+    "start": "node render.mjs",
+    "render": "node soundtrack.mjs && node render.mjs && node render.mjs tall"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "playwright": "1.64.1",
+    "three": "0.181.2"
+  }
+}

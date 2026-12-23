@@ -14,6 +14,7 @@ const files = [
   'sitemap.xml',
   'publications/index.html',
   'film/index.html',
+  'film/brief.pdf',
   'film/poster.png',
   'film/descriptions.vtt',
   'film/strandkit-wide.mp4',

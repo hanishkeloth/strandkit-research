@@ -74,6 +74,19 @@ test('Canonical study pages have consistent author, citations and public links w
       assert(sitemap.includes('<video:content_loc>'+markup.contentUrl+'</video:content_loc>'));
       assert(html.includes('src="strandkit-wide.mp4"') && !html.includes('autoplay'));
       assert(html.includes('id="transcript"') && html.includes('src="descriptions.vtt"'));
+      assert(html.includes('href="brief.pdf"') && read('publications/index.html').includes('href="../film/brief.pdf"'));
+      assert.equal(readFileSync('film/brief.pdf').subarray(0,5).toString(),'%PDF-');
+      const scores=json('film/source/plates/scores.json');
+      const example=json('research/mixed.json').rows.find(r=>r.key==='B070');
+      const actual=json('research/mixed-summary.json');
+      for(const obj of ['flatBox','stripeBox']) {
+        const rate=example[obj]['6217-covers'].inside;
+        assert.deepEqual(scores[obj],{total:3438,error:Math.round(rate*3438),
+          mean:(actual[obj].inside.covers*100).toFixed(2),single:(rate*100).toFixed(2)});
+      }
+      for(const [k,obj] of [['stripe','stripeBox'],['dark','dark']]) {
+        assert.deepEqual(scores.trade[k],['covers','mixed'].map(m=>(actual[obj].inside[m]*100).toFixed(2)));
+      }
       const cues=read('film/descriptions.vtt');
       assert(cues.startsWith('WEBVTT') && cues.includes('00:00:27.000'));
       assert.equal([...cues.matchAll(/ --> /g)].length,6);

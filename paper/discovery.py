@@ -278,7 +278,7 @@ The <a href="{CODE}research/mixed.json">raw measurements</a> and
 <p>In the additional set, average overlap with estimated hair masks rose from 0.8555 to 0.9005 with the original refiner. The same refiner also selected 86.7% of a dark rectangle as hair. Training on solid objects reduced some errors, but patterned objects remained difficult.</p>
 <p class="note">AI-assisted research. This work has not been peer reviewed. Real-camera performance remains unmeasured.</p>
 <div class="download"><a class="primary" href="../paper/">Read online</a><a href="../paper/strandkit.pdf">PDF · 9 pages</a>
-<a href="../paper/citation.bib">BibTeX</a><a href="../paper/citation.ris">RIS</a></div>
+<a href="../film/brief.pdf">One-page brief</a><a href="../paper/citation.bib">BibTeX</a><a href="../paper/citation.ris">RIS</a></div>
 </section>
 <section><h2>Try the experiment</h2>
 <p>Use <a href="../#solid">a solid rectangle</a> and then <a href="../#stripes">a striped one</a> on portrait B070. Both links use the Flat model and seed 6217. Compare that single case with the full dataset.</p>
@@ -308,7 +308,7 @@ The <a href="{CODE}research/mixed.json">raw measurements</a> and
 </video>
 <p class="note" id="film-caption">A hair mask labels each pixel as hair or background. What happens when a solid object covering the hair gets stripes?</p>
 <div class="download"><a class="primary" href="../explore/">Inspect the masks ↗</a>
-<a href="#transcript">Read the transcript</a><a href="../data/#results">See all results</a></div>
+<a href="brief.pdf">One-page brief · PDF</a><a href="#transcript">Read the transcript</a><a href="../data/#results">See all results</a></div>
 </section>
 <section id="transcript"><h2>Visual transcript</h2>
 <p class="meta">Instrumental music plays throughout. There is no narration.</p>
@@ -324,6 +324,7 @@ The <a href="{CODE}research/mixed.json">raw measurements</a> and
 </section>
 <section><h2>Download and reproduce</h2>
 <p>The short vertical cut ends after the averages. The widescreen version also compares two training methods.</p>
+<p>For a class or presentation, print the <a href="brief.pdf">one-page research brief</a>. Its QR code opens the same B070 comparison. The <a href="{REPO}/tree/main/film">source files</a> include the Three.js animation, music, measured images and PDF layout.</p>
 <div class="download"><a href="strandkit-wide.mp4" download>Widescreen · 27 s · 11.6 MB</a>
 <a href="strandkit-portrait.mp4" download>Vertical · 19 s · 10.2 MB</a></div>
 <p class="source"><a href="{WEIGHTS}">Model weights</a> · <a href="{MEASUREMENTS}">Dataset</a> ·
@@ -373,6 +374,7 @@ The <a href="{CODE}research/mixed.json">raw measurements</a> and
 - [Reproducible release]({RELEASE}): Training code, original weights, 264 reduced synthetic examples and upstream license information.
 - [Browser demonstration]({SITE}#stripes): Single case B070 with one training seed. No image upload is required.
 - [Video and transcript]({FILM}): Watch the B070 comparison and see the two training methods compared.
+- [One-page brief]({FILM}brief.pdf): A printable chart with a QR code to the same example. Cite the preprint for the complete study.
 - [Model card and LiteRT weights]({WEIGHTS}): Four CPU refiner exports and their input requirements.
 - [Dataset card]({MEASUREMENTS}): A mirror of the CSV and a Python example for checking the comparison.
 

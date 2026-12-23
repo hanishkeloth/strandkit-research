@@ -66,7 +66,7 @@ const server = http.createServer(async (req, res) => {
     const trial = /^research\/pairs\/6217-(?:refit|covers|mixed)\/correction\.tflite$/.test(name);
     const resource = /^explore\/(?:cases-[0-8]\.bin|lab\.js|lab\.css|index\.html)$/.test(name) ||
       ['llms.txt', 'sitemap.xml', 'publications/index.html', 'data/index.html',
-      'data/occlusion.csv', 'data/occlusion.csv.sha256', 'film/index.html',
+      'data/occlusion.csv', 'data/occlusion.csv.sha256', 'film/index.html', 'film/brief.pdf',
       'film/poster.png', 'film/descriptions.vtt', 'film/strandkit-wide.mp4',
       'film/strandkit-portrait.mp4'].includes(name);
     if ((!resource && !trial && !/^(?:demo|assets|src|paper)\/[a-zA-Z0-9._\/-]+$/.test(name)) || name.includes('..'))
