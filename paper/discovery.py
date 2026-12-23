@@ -29,6 +29,7 @@ POSTER = FILM + "poster.png"
 POSTER_ALT = "A striped tile covers a curved lock of hair in Hanish Keloth’s 3D illustration."
 WEIGHTS = "https://huggingface.co/Hanish/strandkit-hair-mask-refiner"
 MEASUREMENTS = "https://huggingface.co/datasets/Hanish/strandkit-occlusion"
+SPACE = "https://huggingface.co/spaces/Hanish/strandkit-mask-explorer"
 LINKEDIN = "https://www.linkedin.com/posts/hanishkeloth_computervision-opensource-ugcPost-7541498376337432576-l5f-/"
 X_POST = "https://x.com/hanishkeloth/status/2135733309405872241"
 PNG = SITE + "demo/strandkit-preview.png"
@@ -87,7 +88,7 @@ def meta(path):
     if path == "paper/":
         item = article()
     elif path == "explore/":
-        item = {"@type": "WebApplication", "name": "StrandKit mask explorer", "url": url,
+        item = {"@type": "WebApplication", "name": "StrandKit mask explorer", "url": url, "sameAs": SPACE,
                 "description": desc, "author": PERSON, "applicationCategory": "EducationalApplication",
                 "operatingSystem": "Any", "isAccessibleForFree": True, "image": PNG,
                 "browserRequirements": "JavaScript, WebP, Canvas and DecompressionStream",
@@ -230,7 +231,9 @@ def build():
 <strong>60.26%</strong>. Both measurements use the same position, angle, size and training seeds.</p>
 <div class="download"><a class="primary" href="occlusion.csv" download>Download CSV · 8,240 rows</a>
 <a href="occlusion.csv.sha256">SHA-256</a><a href="../explore/">Inspect all 8,240 masks ↗</a></div>
-<p class="source">On Hugging Face · <a href="{MEASUREMENTS}">Browse the dataset</a> · <a href="{WEIGHTS}">Get the model weights</a></p>
+<p>Use <b>Copy case link</b> to share a comparison or <b>Save figure</b> to download a labeled PNG.
+For a presentation without internet access, <a href="../explore/StrandKit-Offline.html" download>download the offline explorer (17.9 MB)</a> and open the HTML file in a recent desktop browser.</p>
+<p class="source">On Hugging Face · <a href="{SPACE}">Open the Space</a> · <a href="{MEASUREMENTS}">Browse the dataset</a> · <a href="{WEIGHTS}">Get the model weights</a></p>
 </section>
 <section id="results"><h2>What changes with texture?</h2>
 <p>Each cell is the mean percentage of the object interior classified as hair. Lower is better.
@@ -280,7 +283,7 @@ The <a href="{CODE}research/mixed.json">raw measurements</a> and
 <section><h2>Try the experiment</h2>
 <p>Use <a href="../#solid">a solid rectangle</a> and then <a href="../#stripes">a striped one</a> on portrait B070. Both links use the Flat model and seed 6217. Compare that single case with the full dataset.</p>
 <div class="download"><a href="../film/">Watch the film</a><a href="../explore/">Compare masks</a><a href="../data/">Dataset</a><a href="{REPO}">Training code</a><a href="{WEIGHTS}">Model weights</a></div>
-<p class="source">Discuss this experiment on <a href="{LINKEDIN}">LinkedIn</a> or <a href="{X_POST}">X</a>.</p>
+<p class="source">Try the <a href="{SPACE}">Hugging Face Space</a> or discuss the experiment on <a href="{LINKEDIN}">LinkedIn</a> or <a href="{X_POST}">X</a>.</p>
 </section>""")
     example = next(row for row in payload["rows"] if row["key"] == "B070")
     area = payload["areas"]["flatBox"][1]
@@ -363,6 +366,7 @@ The <a href="{CODE}research/mixed.json">raw measurements</a> and
 - [{TITLE}]({PAPER}): Full paper, methods, limitations and references.
 - [Version DOI {DOI}](https://doi.org/{DOI}): Open preprint by Hanish Keloth on Zenodo.
 - [Interactive mask explorer]({SITE}explore/): All 8,240 binary outputs with individual measurements and paired comparisons.
+- [Hugging Face Space]({SPACE}): The same explorer with case links and exportable research figures.
 - [Author and publications]({PROFILE}): Hanish Keloth’s publication record for this project.
 - [Occlusion measurements]({DATA}): 8,240 observations on 103 synthetic portraits, eight objects and ten model outputs.
 - [CSV]({DATA}occlusion.csv): Individual measurements, CC BY 4.0.

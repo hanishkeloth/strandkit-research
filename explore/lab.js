@@ -231,10 +231,99 @@ function drawChart(o,objs,labels) {
   $('item').setAttribute('aria-valuetext',id(o.portrait)+' '+diff(delta[picked])+' percentage points');
   $('plot').setAttribute('aria-label',$('explain').textContent);
 }
-let serial=0;
+// Share only the last verified rendering. The canonical link reproduces the
+// selection even inside a Space iframe or a local, portable HTML file.
+const publicView='https://hanishkeloth.github.io/strandkit-research/explore/';
+let serial=0, displayed=null;
+function allowOutput(info) {
+  displayed=info;
+  $('figure').disabled=$('case-link').disabled=!info;
+  $('share-status').textContent='';
+  $('share-url').value='';
+  $('share-url').hidden=true;
+}
+async function copyCase() {
+  const selection=displayed;
+  if(!selection)return;
+  const url=publicView+selection.hash;
+  try {
+    await navigator.clipboard.writeText(url);
+    if(displayed===selection) {
+      $('share-url').hidden=true;
+      $('share-status').textContent='Case link copied.';
+    }
+  } catch {
+    if(displayed!==selection)return;
+    // Embedded apps and local files may have no clipboard permission.
+    const field=$('share-url');
+    field.value=url;field.hidden=false;
+    field.focus();field.select();
+    $('share-status').textContent='Copy the selected link.';
+  }
+}
+function figurePNG({o,zoomed}) {
+  const canvas=document.createElement('canvas');
+  canvas.width=1200;canvas.height=996;
+  const pen=canvas.getContext('2d');
+  const ink='#10342f',green='#00685a',rust='#ad421f',muted='#425e57';
+  pen.fillStyle='#f8f6ed';pen.fillRect(0,0,1200,996);
+  const write=(value,x,y,font,color=ink,align='left',w=1072)=>{
+    pen.font=font;pen.fillStyle=color;pen.textAlign=align;
+    pen.fillText(value,x,y,w);
+  };
+  const rule=y=>{pen.fillStyle='#c1d1c6';pen.fillRect(64,y,1072,2)};
+  write('StrandKit Research   /   Hair segmentation',64,53,'bold 25px Arial',green);
+  write('Hanish Keloth',1136,53,'bold 25px Arial',green,'right');
+  rule(77);
+  write($('pair').selectedOptions[0].text,64,143,'54px Georgia');
+  const arm=o.model==='Base'?'Base (MediaPipe)':o.model+'  ·  Seed '+o.seed;
+  write('Synthetic portrait '+id(o.portrait)+'  ·  '+arm,64,192,'25px Arial',muted,'left',754);
+  const mode={input:'Input',mask:'Mask',error:'Errors'}[o.view];
+  write(mode+'  /  '+(zoomed?'Patch detail':'Full portrait'),1136,192,'bold 23px Arial',ink,'right',307);
+  for(const [j,x] of [64,624].entries()) {
+    pen.drawImage($(j?'right':'left'),x,222,512,512);
+    write(pairs[o.pair][1][j],x,797,'bold 32px Arial',ink,'left',240);
+    write($('rate'+j).textContent,x+512,797,'48px Georgia',j?rust:green,'right',249);
+    write($('count'+j).textContent+' marked as hair',x,841,'25px Arial',muted,'left',512);
+  }
+  rule(875);
+  const legend={input:'One example. Percentages measure errors inside the opaque patch, excluding its edge.',
+    error:'Orange shows pixels mistaken for hair. The count excludes the edge of the patch.',
+    mask:'Green marks predicted hair. Inside the patch, orange is wrong and cream is correct.'};
+  write(legend[o.view],64,917,'24px Arial',ink);
+  write('Preprint   ·   doi.org/10.5281/zenodo.25569109',64,963,'bold 23px Arial',green);
+  write('CC BY 4.0',1136,963,'bold 23px Arial',green,'right');
+  return canvas;
+}
+function saveFigure() {
+  const selection=displayed;
+  if(!selection)return;
+  const {o,zoomed}=selection;
+  const name=['StrandKit',id(o.portrait),o.pair,o.model];
+  if(o.model!=='Base')name.push(o.seed);
+  name.push(o.view);
+  if(zoomed)name.push('zoom');
+  const failure=()=>{if(displayed===selection)$('share-status').textContent='Image export failed. Try again.'};
+  try {
+    // The canvas is copied before toBlob. A rapid selection change cannot
+    // combine the previous masks with a later pair of captions.
+    figurePNG(selection).toBlob(blob=>{
+      if(!blob)return failure();
+      const a=document.createElement('a');
+      const url=URL.createObjectURL(blob);
+      a.href=url;a.download=name.join('-')+'.png';
+      document.body.append(a);
+      try {a.click()} finally {
+        a.remove();
+        setTimeout(()=>URL.revokeObjectURL(url),60000);
+      }
+    },'image/png');
+  } catch {failure()}
+}
 async function render() {
   clearTimeout(slideTimer);
   const current=++serial, o=state();
+  allowOutput(null);
   const [objs,labels]=pairs[o.pair];
   $('seed').disabled=o.model==='Base';
   for(let j=0;j<2;j++)for(const el of document.querySelectorAll('.label'+j))el.textContent=labels[j];
@@ -254,6 +343,7 @@ async function render() {
     if(current!==serial)return;
     const rates=objs.map((obj,i)=>paint($(i?'right':'left'),record,o,obj,labels[i],i));
     setStatus('');
+    allowOutput({o,zoomed,hash:newHash});
     $('announce').textContent=id(o.portrait)+' '+o.model+'. '+labels[0]+' '+rates[0]+'. '+labels[1]+' '+rates[1]+'.';
   } catch(error) {
     if(current!==serial)return;
@@ -277,6 +367,8 @@ try {
   $('prev').onclick=()=>choose(state().portrait-1);
   $('next').onclick=()=>choose(state().portrait+1);
   $('reset').onclick=()=>{restore(fallback);render()};
+  $('case-link').onclick=copyCase;
+  $('figure').onclick=saveFigure;
   $('zoom').onclick=()=>{
     const btn=$('zoom');
     btn.setAttribute('aria-pressed',String(btn.getAttribute('aria-pressed')!=='true'));

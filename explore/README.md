@@ -6,6 +6,20 @@ The explorer displays 8,240 precomputed binary masks from 103 reduced synthetic 
 
 The individual images show one seed. The four rows of bars average all available seeds per method and then average the 103 portrait values. The lower plot shows the second patch’s error minus the first patch’s error, in percentage points, for each portrait. Its bars also average seeds within each portrait. A positive value means more of the second patch was mistakenly classified as hair. Neither training seeds nor pixels are extra subjects.
 
+## Sharing a comparison
+
+Use **Copy case link** to reproduce the current portrait, patch pair, model, seed, view and zoom on the public site. This works from the [Hugging Face Space](https://huggingface.co/spaces/Hanish/strandkit-mask-explorer) and from the offline edition. When a browser denies clipboard access the page selects the URL for manual copying.
+
+**Save figure** creates a 1200 × 996 PNG with the two displayed images, model, counts, portrait ID, byline, license and paper DOI. A captioned figure represents one example. Cite the full study for aggregate results.
+
+For travel or a presentation, download the single HTML file on the [data page](https://hanishkeloth.github.io/strandkit-research/data/). To build it yourself, use Node.js from the repository root.
+
+```sh
+node tools/offline.mjs
+```
+
+Open `runs/StrandKit-Offline.html` directly in a recent desktop browser. It contains the same nine mask packs, portrait previews, CSV, code and licenses. No network access is required for comparisons or exports. External research links open online. `npm run build:site` creates the same offline file under `dist/site/explore/`.
+
 ## Reproduce the display
 
 Run `npm start` from the repository root, then open [the local page](http://127.0.0.1:8044/explore/). The app loads a CSV and one small group of masks at a time from the same origin. It uses Canvas, WebP, JavaScript modules and the browser’s DecompressionStream API. No server-side inference, camera or analytics are required. The hash in the URL records the current selection. For example, [B070, Flat training, seed 6217, enlarged errors](https://hanishkeloth.github.io/strandkit-research/explore/#B070/box/Flat/6217/error/zoom).

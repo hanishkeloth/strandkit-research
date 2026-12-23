@@ -61,6 +61,11 @@ test('Canonical study pages have consistent author, citations and public links w
     assert.equal(markup['@type'],kind);
     assert.equal(markup.url,root+path);
     assert.equal((markup.author||markup.creator||markup.mainEntity).name,'Hanish Keloth');
+    if(path==='explore/') {
+      assert.equal(markup.sameAs,'https://huggingface.co/spaces/Hanish/strandkit-mask-explorer');
+      assert(read('data/index.html').includes('href="'+markup.sameAs+'"'));
+      assert(read('publications/index.html').includes('href="'+markup.sameAs+'"'));
+    }
     if(kind==='VideoObject') {
       assert.equal(markup.duration,'PT27S');
       assert.equal(markup.contentUrl,root+'film/strandkit-wide.mp4');

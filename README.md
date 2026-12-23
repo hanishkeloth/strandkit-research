@@ -12,6 +12,8 @@
 
 [**Inspect all 8,240 masks**](https://hanishkeloth.github.io/strandkit-research/explore/) · Compare paired objects, change the portrait and see which pixels were counted. The explorer uses precomputed mask decisions, with display copies of the synthetic inputs. The separate CPU demo above runs inference in your browser.
 
+For a slide or code review, choose **Save figure** or **Copy case link** in the [Hugging Face Space](https://huggingface.co/spaces/Hanish/strandkit-mask-explorer). For a presentation without internet access, [download the offline explorer](https://hanishkeloth.github.io/strandkit-research/data/) or [build it with Node](explore/README.md#sharing-a-comparison).
+
 | Synthetic portrait B055 | MediaPipe | StrandKit | Reference cutout |
 |:--:|:--:|:--:|:--:|
 | ![Synthetic adult with upright locks](paper/figures/B055-rgb.png) | ![Several small disconnected regions](paper/figures/B055-base.png) | ![Most of the silhouette recovered](paper/figures/B055-guarded.png) | ![Estimated target silhouette](paper/figures/B055-target.png) |

@@ -3,6 +3,7 @@
 import { mkdir, copyFile, writeFile, readdir, rename, mkdtemp, rm, lstat } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import assert from 'node:assert/strict';
+import {offlineHTML, offlineName} from './offline.mjs';
 const files = [
   'LICENSE',
   'LICENSE-CC-BY-4.0.txt',
@@ -49,9 +50,10 @@ try {
     await copyFile(origin, where);
   }
   await writeFile(join(tmp, '.nojekyll'), '');
+  await writeFile(join(tmp,'explore',offlineName),await offlineHTML());
   await rm('dist/site', { recursive: true, force: true });
   await rename(tmp, 'dist/site');
 } finally {
   await rm(tmp, { recursive: true, force: true });
 }
-console.log('Built', files.length + 2, 'static files under dist/site.');
+console.log('Built', files.length + 3, 'static files under dist/site.');

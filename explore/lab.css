@@ -68,6 +68,14 @@ figcaption strong{font-size:clamp(1.45rem,2.8vw,2.14rem);color:var(--teal)}
 .modes .note{font-size:.86rem;flex:1;min-width:160px}
 #zoom{font-size:.84rem;padding-inline:10px}
 #zoom[aria-pressed=true]{background:var(--teal);color:white}
+.outputs{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:14px}
+.outputs button{font-size:.86rem;min-height:38px;color:var(--teal)}
+.outputs button:disabled{opacity:.55}
+.outputs button:first-of-type{background:var(--teal);border-color:var(--teal);color:white}
+.outputs button:first-of-type:enabled:hover{background:#074e45}
+.outputs span{font-size:.84rem;flex:1 1 100px}
+.outputs span:empty{display:none}
+#share-url{border-radius:6px;border:1px solid var(--teal);font:inherit;width:100%;padding:9px;min-width:0}
 .aggregate{border-left:1px solid var(--line);padding-left:clamp(23px,4vw,54px)}
 .aggregate>p:first-of-type{margin:10px 0 14px}
 .chartkey{gap:22px}

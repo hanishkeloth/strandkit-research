@@ -5,6 +5,7 @@ import { createReadStream } from 'node:fs';
 import { pipeline } from 'node:stream/promises';
 import { dirname, extname, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {offlineHTML, offlineName} from './offline.mjs';
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const types = {
   '.png': 'image/png',
@@ -54,6 +55,14 @@ const server = http.createServer(async (req, res) => {
     let name = reqPath.slice(prefix.length);
     if (!name || name === 'index.html') name = 'demo/index.html';
     if (['paper/', 'publications/', 'data/', 'film/', 'explore/'].includes(name)) name += 'index.html';
+    if (name === 'explore/' + offlineName) {
+      const body = Buffer.from(await offlineHTML());
+      res.setHeader('Content-Type', 'text/html; charset=utf-8');
+      res.setHeader('Content-Disposition', 'attachment; filename="' + offlineName + '"');
+      res.setHeader('Content-Length', body.length);
+      res.setHeader('Cache-Control', 'no-store');
+      return done(200, req.method === 'GET' ? body : undefined);
+    }
     const trial = /^research\/pairs\/6217-(?:refit|covers|mixed)\/correction\.tflite$/.test(name);
     const resource = /^explore\/(?:cases-[0-8]\.bin|lab\.js|lab\.css|index\.html)$/.test(name) ||
       ['llms.txt', 'sitemap.xml', 'publications/index.html', 'data/index.html',

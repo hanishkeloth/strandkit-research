@@ -204,6 +204,15 @@ test(
         await p.goto(url.href + section);
         assert.equal(await q('link[rel="canonical"]').getAttribute('href'),
           'https://hanishkeloth.github.io/strandkit-research/' + section);
+        if(section==='data/') {
+          const name='StrandKit-Offline.html';
+          const [offline]=await Promise.all([p.waitForEvent('download'),
+            q('a[download][href="../explore/'+name+'"]').click()]);
+          assert.equal(offline.suggestedFilename(),name);
+          const {readFile}=await import('node:fs/promises');
+          const {offlineHTML}=await import('../tools/offline.mjs');
+          assert.equal((await readFile(await offline.path(),'utf8'))===await offlineHTML(),true);
+        }
         if(section==='explore/') {
           const settled=async()=> {
             await displayed('#cases[aria-busy="false"]');
@@ -284,6 +293,8 @@ test(
           await p.reload();
           await displayed('#failure');
           assert.equal(await q('#cases figure').first().getAttribute('aria-hidden'),'true');
+          assert.equal(await q('#figure').isDisabled(),true);
+          assert.equal(await q('#case-link').isDisabled(),true);
           assert.match(await q('#failure').innerText(),/could not be verified/);
           await p.unroute('**/data/occlusion.csv');
           await p.reload();
