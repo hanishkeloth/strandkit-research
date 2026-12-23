@@ -16,6 +16,12 @@ const types = {
   '.wasm': 'application/wasm',
   '.json': 'application/json',
   '.pdf': 'application/pdf',
+  '.xml': 'application/xml; charset=utf-8',
+  '.csv': 'text/csv; charset=utf-8',
+  '.txt': 'text/plain; charset=utf-8',
+  '.sha256': 'text/plain; charset=utf-8',
+  '.bib': 'application/x-bibtex',
+  '.ris': 'application/x-research-info-systems',
 };
 const port = Number(process.env.PORT ?? 8044);
 if (!Number.isInteger(port) || port < 0 || port > 65535) throw Error('Invalid port.');
@@ -42,9 +48,11 @@ const server = http.createServer(async (req, res) => {
     if (!reqPath.startsWith(prefix)) return done(404);
     let name = reqPath.slice(prefix.length);
     if (!name || name === 'index.html') name = 'demo/index.html';
-    if (name === 'paper/') name = 'paper/index.html';
+    if (['paper/', 'publications/', 'data/'].includes(name)) name += 'index.html';
     const trial = /^research\/pairs\/6217-(?:refit|covers|mixed)\/correction\.tflite$/.test(name);
-    if ((!trial && !/^(?:demo|assets|src|paper)\/[a-zA-Z0-9._\/-]+$/.test(name)) || name.includes('..'))
+    const resource = ['llms.txt', 'sitemap.xml', 'publications/index.html', 'data/index.html',
+      'data/occlusion.csv', 'data/occlusion.csv.sha256'].includes(name);
+    if ((!resource && !trial && !/^(?:demo|assets|src|paper)\/[a-zA-Z0-9._\/-]+$/.test(name)) || name.includes('..'))
       return done(404);
     const type = types[extname(name)];
     if (!type) return done(404);

@@ -6,6 +6,8 @@
 
 **Hanish Keloth** · Technical preprint · 23 December 2026
 
+[Run the striped rectangle test](https://hanishkeloth.github.io/strandkit-research/#stripes) · [Explore 8,240 measurements](https://hanishkeloth.github.io/strandkit-research/data/) · [Author and publications](https://hanishkeloth.github.io/strandkit-research/publications/)
+
 | Synthetic portrait B055 | MediaPipe | StrandKit | Reference cutout |
 |:--:|:--:|:--:|:--:|
 | ![Synthetic adult with upright locks](paper/figures/B055-rgb.png) | ![Several small disconnected regions](paper/figures/B055-base.png) | ![Most of the silhouette recovered](paper/figures/B055-guarded.png) | ![Estimated target silhouette](paper/figures/B055-target.png) |
@@ -37,10 +39,11 @@ Nine new CPU training runs explored why dark objects are selected. The numbers b
 |---|---:|---:|---:|---:|
 | Clean overlap, higher is better | 0.8555 | 0.9003 | 0.8992 | 0.8970 |
 | Dark rectangle error, lower is better | 51.86% | 86.42% | 12.15% | 63.19% |
+| Solid tilted rectangle error | 11.38% | 72.35% | 1.78% | 20.80% |
 | Striped rectangle error | 27.79% | 80.97% | 60.26% | 45.77% |
 | Checkerboard error | 0.13% | 46.20% | 50.29% | 24.26% |
 
-The rectangles differ in pose, color and position. [Table 4](https://hanishkeloth.github.io/strandkit-research/paper/) includes a separate solid rectangle matched to the striped one. No recipe won every test.
+The solid tilted and striped rectangles have matching geometry. With Flat training, changing only the pattern raised mean error from 1.78% to 60.26%. The dark rectangle is a separate test with a different position and angle. [Inspect the full table and CSV](https://hanishkeloth.github.io/strandkit-research/data/#results). No recipe won every test.
 
 The refiner has **20,237 parameters** and an **83,760-byte** exported file. It requires a separate base segmenter and eye coordinates. The historical refiner took a median 9.23 ms on an Apple M5 Max, with 47.19 ms for segmentation and correction together. Detection, display and camera work are excluded. Phone performance and real-user accuracy remain unmeasured.
 

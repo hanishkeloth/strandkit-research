@@ -9,10 +9,17 @@ const files = [
   'NOTICE',
   'THIRD_PARTY.md',
   'DATA.md',
+  'llms.txt',
+  'sitemap.xml',
+  'publications/index.html',
+  'data/index.html',
+  'data/occlusion.csv',
+  'data/occlusion.csv.sha256',
   'paper/index.html',
   'paper/strandkit.pdf',
   'paper/screen.css',
   'paper/citation.bib',
+  'paper/citation.ris',
 ];
 for (const dir of ['src', 'paper/figures', 'demo']) {
   for (const name of await readdir(dir)) {

@@ -13,9 +13,13 @@ python3 -m venv .paper-env
 .paper-env/bin/python -m pip install -r paper/requirements.txt
 npm run verify
 node paper/figures.mjs
+.paper-env/bin/python paper/discovery.py
 .paper-env/bin/python paper/build.py
+npm run build:site
 ```
 
 The versioned PNGs are generated from actual study frames and model outputs. The figure generator checks their scores against the saved rows. The typesetter uses built-in fonts, the issue date and the same text and measurements for PDF and HTML. No network calls occur during typesetting. A local draft can be generated with `python paper/build.py runs/strandkit.pdf --draft`. The accompanying HTML uses the stylesheet and figure directory in this folder.
+
+The standard-library script `paper/discovery.py` exports the paired measurements to CSV, the data and publications pages, RIS citation, sitemap and metadata. The HTML companion reads the same metadata through `paper/web.py`. The checked-in social preview uses the B070 inputs. To regenerate it, install the optional `@napi-rs/canvas@1.2.1` package and run `node tools/preview.mjs` with Georgia and Arial available. Text rasterization may vary by platform.
 
 The paper, illustrations and project data are available under [CC BY 4.0](../LICENSE-CC-BY-4.0.txt). The source code that builds them uses [Apache 2.0](../LICENSE).

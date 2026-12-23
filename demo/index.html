@@ -4,12 +4,33 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f8f7f2" />
-    <title>StrandKit Research · Hair masks and skin appearance by Hanish Keloth</title>
-    <meta name="author" content="Hanish Keloth" />
-    <meta
-      name="description"
-      content="Compare CPU hair masks, test synthetic obstructions and inspect skin appearance on your own device. An open source research demo by Hanish Keloth."
-    />
+    <!-- discovery:start -->
+    <title>StrandKit · Hair segmentation demo by Hanish Keloth</title>
+    <link rel="canonical" href="https://hanishkeloth.github.io/strandkit-research/">
+    <link rel="author" href="https://hanishkeloth.github.io/strandkit-research/publications/">
+    <link rel="sitemap" type="application/xml" href="https://hanishkeloth.github.io/strandkit-research/sitemap.xml">
+    <meta name="description" content="Test an open-source CPU hair mask on synthetic portraits. Switch between solid and striped objects, or try on-device skin appearance sampling.">
+    <meta name="author" content="Hanish Keloth">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@hanishkeloth">
+    <meta name="twitter:title" content="StrandKit · Hair segmentation demo by Hanish Keloth">
+    <meta name="twitter:description" content="Test an open-source CPU hair mask on synthetic portraits. Switch between solid and striped objects, or try on-device skin appearance sampling.">
+    <meta name="twitter:image" content="https://hanishkeloth.github.io/strandkit-research/demo/strandkit-preview.png">
+    <meta name="twitter:image:alt" content="The Flat model marked 1.78% of a solid rectangle and 60.26% of its striped counterpart as hair. Means across 103 synthetic portraits and three seeds.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="StrandKit Research">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="StrandKit · Hair segmentation demo by Hanish Keloth">
+    <meta property="og:description" content="Test an open-source CPU hair mask on synthetic portraits. Switch between solid and striped objects, or try on-device skin appearance sampling.">
+    <meta property="og:url" content="https://hanishkeloth.github.io/strandkit-research/">
+    <meta property="og:image" content="https://hanishkeloth.github.io/strandkit-research/demo/strandkit-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:alt" content="The Flat model marked 1.78% of a solid rectangle and 60.26% of its striped counterpart as hair. Means across 103 synthetic portraits and three seeds.">
+    <script type="application/ld+json">{"@type":"WebApplication","name":"StrandKit Research","url":"https://hanishkeloth.github.io/strandkit-research/","author":{"@type":"Person","@id":"https://hanishkeloth.github.io/strandkit-research/publications/#author","name":"Hanish Keloth","url":"https://hanishkeloth.github.io/strandkit-research/publications/","sameAs":["https://github.com/hanishkeloth","https://www.linkedin.com/in/hanishkeloth/","https://x.com/hanishkeloth","https://huggingface.co/Hanish"]},"applicationCategory":"DeveloperApplication","operatingSystem":"Any","browserRequirements":"JavaScript, WebAssembly and Web Workers","isAccessibleForFree":true,"description":"Test an open-source CPU hair mask on synthetic portraits. Switch between solid and striped objects, or try on-device skin appearance sampling.","image":"https://hanishkeloth.github.io/strandkit-research/demo/strandkit-preview.png","softwareVersion":"0.1.0","citation":{"@type":"ScholarlyArticle","name":"Hair mask refinement under occlusion","url":"https://hanishkeloth.github.io/strandkit-research/paper/"},"isBasedOn":{"@type":"SoftwareSourceCode","name":"StrandKit Research","codeRepository":"https://github.com/hanishkeloth/strandkit-research","license":"https://www.apache.org/licenses/LICENSE-2.0","author":{"@type":"Person","@id":"https://hanishkeloth.github.io/strandkit-research/publications/#author","name":"Hanish Keloth","url":"https://hanishkeloth.github.io/strandkit-research/publications/","sameAs":["https://github.com/hanishkeloth","https://www.linkedin.com/in/hanishkeloth/","https://x.com/hanishkeloth","https://huggingface.co/Hanish"]},"programmingLanguage":["JavaScript","Python"]},"@context":"https://schema.org"}</script>
+    <!-- discovery:end -->
     <meta name="referrer" content="no-referrer" />
     <meta
       http-equiv="Content-Security-Policy"
@@ -34,7 +55,7 @@
         >StrandKit</a
       >
       <nav aria-label="Project">
-        <a href="https://github.com/hanishkeloth/strandkit-research" target="_blank" rel="noopener noreferrer"
+        <a href="data/">Data</a><a href="https://github.com/hanishkeloth/strandkit-research" target="_blank" rel="noopener noreferrer"
           >GitHub ↗</a
         ><a href="paper/" target="_blank" rel="noopener">Read the paper ↗</a>
       </nav>
@@ -108,7 +129,7 @@
             <select id="object">
               <option value="dark">Dark rectangle</option>
               <option value="light">Light rectangle</option>
-              <option value="flatBox">Tilted rectangle</option>
+              <option value="flatBox">Solid tilted rectangle</option>
               <option value="stripeBox">Striped rectangle</option>
               <option value="flatOval">Solid oval</option>
               <option value="stripeOval">Striped oval</option>
@@ -126,7 +147,8 @@
             <div id="errors"></div>
             <p class="note">
               Lower is better. All three refiners use seed 6217. Flat adds solid rectangles to training. Mixed
-              also adds textures. Try B070 with the striped oval.
+              also adds textures. On B070, compare the solid tilted rectangle with the striped rectangle.
+              <a href="data/">See results for all 103 portraits</a>.
             </p>
           </div>
           <div id="skin-data" hidden>
@@ -158,11 +180,30 @@
           </div>
         </section>
       </div>
+      <section class="study" aria-labelledby="study-title">
+        <div>
+          <p class="eyebrow">Hair segmentation · Open research</p>
+          <h2 id="study-title">When do stripes look like hair?</h2>
+          <p>StrandKit is a small CPU model that refines a MediaPipe hair mask.
+            Try the same synthetic portrait with two opaque rectangles. Only the pattern changes.
+            Any part of the rectangle marked as hair is an error.</p>
+          <div class="study-links"><a href="#stripes">Try stripes</a><a href="#solid">Try solid</a>
+            <a href="paper/">Read the preprint</a></div>
+          <noscript><p>The portrait lab needs JavaScript. You can still read the paper and download all measurements.</p></noscript>
+        </div>
+        <div>
+          <p class="eyebrow">Mean share of object interior marked as hair</p>
+          <div class="paired"><div><strong>1.78%</strong>Solid</div><div><strong>60.26%</strong>Striped</div></div>
+          <p>These means cover 103 synthetic adult portraits and three training seeds for the Flat model.
+            The lab shows one portrait and seed at a time. Real-camera accuracy remains unmeasured.</p>
+          <a href="data/">Explore the 8,240 measurements</a>
+        </div>
+      </section>
     </main>
     <footer>
       <span
         >StrandKit Research by
-        <a href="https://github.com/hanishkeloth" rel="noopener noreferrer">Hanish Keloth</a></span
+        <a href="publications/">Hanish Keloth</a></span
       ><span
         ><a href="paper/strandkit.pdf">Paper PDF</a> ·
         <a

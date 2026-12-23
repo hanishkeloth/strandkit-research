@@ -200,6 +200,33 @@ test(
       };
       await paperShot('paper-narrow', 320);
       await paperShot('paper', 1024);
+      for (const section of ['publications/', 'data/']) {
+        await p.goto(url.href + section);
+        assert.equal(await q('link[rel="canonical"]').getAttribute('href'),
+          'https://hanishkeloth.github.io/strandkit-research/' + section);
+        await paperShot(section.slice(0,-1), 990);
+        await paperShot(section.slice(0,-1) + '-narrow', 320);
+      }
+      await p.goto(url.href + '#stripes');
+      await displayed('#probe-data');
+      assert.equal(await q('#object').inputValue(), 'stripeBox');
+      assert.equal(await q('#reset').inputValue(), 'B070');
+      assert.equal(await q('#errors strong').nth(2).textContent(), '85.7%');
+      assert.equal(await p.evaluate(() => window.sim.requests.length), 0);
+      await click('.study a[href="#solid"]');
+      await p.waitForFunction(() => document.getElementById('object').value === 'flatBox');
+      await displayed('#probe-data');
+      assert.equal(await q('#object').inputValue(),'flatBox');
+      assert.equal(await q('#errors strong').nth(2).textContent(), '0.3%');
+      await p.goBack();
+      await p.waitForFunction(() => document.getElementById('object').value === 'stripeBox');
+      await displayed('#probe-data');
+      assert.equal(await q('#errors strong').nth(2).textContent(), '85.7%');
+      assert.equal(await p.evaluate(() => window.sim.requests.length), 0);
+      await p.goto(url.href + 'data/');
+      await p.goto(url.href + '#camera');
+      await displayed('#hair-data');
+      assert.equal(await p.evaluate(() => window.sim.requests.length), 0);
     } catch (e) {
       console.error('Last status:', await q('#status').textContent(), errors);
       throw e;
