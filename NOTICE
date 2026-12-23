@@ -1,0 +1,19 @@
+StrandKit Research
+Copyright 2026 Hanish Keloth
+https://github.com/hanishkeloth/strandkit-research
+
+Original source code and original hair refiner weights are distributed
+under the Apache License, Version 2.0. See LICENSE.
+
+The paper, its illustrations, synthetic study data and research measurements
+are distributed under Creative Commons Attribution 4.0 International to
+the extent the publisher holds the relevant rights. See LICENSE-CC-BY-4.0.txt
+and DATA.md. Source code that builds or evaluates these artifacts is Apache-2.0.
+
+This distribution includes Google MediaPipe models and a modified Google
+LiteRT.js loader, with the LiteRT WebAssembly runtime and XNNPACK. It also
+includes OpenCV Zoo YuNet and a fixed-input conversion. Their own terms and
+notices apply. Consult THIRD_PARTY.md and retain the licenses in assets/.
+
+StrandKit is an independent project. Names of upstream projects identify
+the components in use. They do not imply sponsorship or endorsement.
