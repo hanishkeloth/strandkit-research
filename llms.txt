@@ -1,0 +1,16 @@
+# StrandKit Research by Hanish Keloth
+
+> Open CPU hair mask refinement and occlusion research. The AI-assisted technical preprint uses synthetic portraits and estimated masks. It has not been peer reviewed and does not establish real-camera accuracy.
+
+## Primary sources
+
+- [Hair mask refinement under occlusion](https://hanishkeloth.github.io/strandkit-research/paper/): Full paper, methods, limitations and references.
+- [Author and publications](https://hanishkeloth.github.io/strandkit-research/publications/): Hanish Keloth’s publication record for this project.
+- [Occlusion measurements](https://hanishkeloth.github.io/strandkit-research/data/): 8,240 observations on 103 synthetic portraits, eight objects and ten model outputs.
+- [CSV](https://hanishkeloth.github.io/strandkit-research/data/occlusion.csv): Individual measurements, CC BY 4.0.
+- [Reproducible release](https://github.com/hanishkeloth/strandkit-research/releases/tag/v0.1.0): Training code, original weights, 264 reduced synthetic examples and upstream license information.
+- [Browser demonstration](https://hanishkeloth.github.io/strandkit-research/#stripes): Single case B070 with one training seed. No image upload is required.
+
+## Interpreting the study
+
+For the Flat refiner the mean fraction of the object interior mislabeled as hair was 1.78% for a solid tilted rectangle and 60.26% for its striped counterpart. These are error rates on object interiors. The original model's clean overlap score of 0.9005 uses estimated labels. No result measures commercial hairstyle generation quality, skin health or accuracy on real users.

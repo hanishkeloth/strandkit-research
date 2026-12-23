@@ -320,6 +320,7 @@ async function load(file, example = 'portrait') {
       if (stamp !== seq) return;
       photo = new ImageData(pixels, 384, 384);
       badge = example + ' · Synthetic';
+      get('reset').value = example;
       return await analyze();
     }
     const blob = file || (await (await fetch('demo/portrait.webp')).blob());
@@ -387,4 +388,26 @@ window.addEventListener('pagehide', (e) => {
   release();
   if (!e.persisted) engine.close();
 });
-load();
+// Only public, fixed examples can be selected from an external link.
+// A fragment never includes an uploaded image, camera setting or file path.
+function openStudy() {
+  const probe = { '#stripes': 'stripeBox', '#solid': 'flatBox', '#occlusion': 'dark' }[location.hash];
+  if (!probe) return false;
+  mode = 'probe';
+  model = 'covers';
+  get('object').value = probe;
+  load(null, 'B070');
+  if (window.scrollY > 150) get('view').scrollIntoView({ block: 'center' });
+  return true;
+}
+window.addEventListener('hashchange', openStudy);
+for (const link of document.querySelectorAll('.study a[href^="#"]')) {
+  link.onclick = (event) => {
+    if (!event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && event.button === 0) {
+      event.preventDefault();
+      if (link.hash !== location.hash) history.pushState(null, '', link.hash);
+      openStudy();
+    }
+  };
+}
+if (!openStudy()) load();
