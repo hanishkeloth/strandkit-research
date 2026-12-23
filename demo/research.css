@@ -47,9 +47,34 @@ tbody tr:nth-child(3),tbody tr:nth-child(4) {
 .fields dd {
   margin: 0;
 }
+.watch {
+  padding-top: 24px;
+}
+.watch h1 {
+  font-size: clamp(2.15rem, 5.9vw, 3.45rem);
+  margin-bottom: 8px;
+}
+.watch video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin: 21px 0 16px;
+  border: 1px solid #c5d8cf;
+  border-radius: 10px;
+  background: #f8f6ee;
+}
+.watch video:focus-visible {
+  outline: 3px solid #c36315;
+  outline-offset: 3px;
+}
+.timeline dt {
+  font-variant-numeric: tabular-nums;
+}
 @media (max-width: 550px) {
   .fields { grid-template-columns: 1fr; gap: 3px; }
   .fields dd { margin-bottom: 14px; }
+  .watch { padding-top: 18px; }
   .download { gap: 12px 15px; }
   header { gap: 10px 19px; }
   header a:first-child { flex-basis: 100%; }

@@ -10,6 +10,9 @@
 - [CSV](https://hanishkeloth.github.io/strandkit-research/data/occlusion.csv): Individual measurements, CC BY 4.0.
 - [Reproducible release](https://github.com/hanishkeloth/strandkit-research/releases/tag/v0.1.0): Training code, original weights, 264 reduced synthetic examples and upstream license information.
 - [Browser demonstration](https://hanishkeloth.github.io/strandkit-research/#stripes): Single case B070 with one training seed. No image upload is required.
+- [Video and transcript](https://hanishkeloth.github.io/strandkit-research/film/): Watch the B070 comparison and see the two training methods compared.
+- [Model card and LiteRT weights](https://huggingface.co/Hanish/strandkit-hair-mask-refiner): Four CPU refiner exports and their input requirements.
+- [Dataset card](https://huggingface.co/datasets/Hanish/strandkit-occlusion): A mirror of the CSV and a Python example for checking the comparison.
 
 ## Interpreting the study
 
