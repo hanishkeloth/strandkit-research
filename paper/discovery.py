@@ -56,9 +56,11 @@ COPY = {
                       "Research by Hanish Keloth on CPU hair segmentation and occlusion. Read the StrandKit preprint, cite it and reproduce its results with public code and data."),
     "film/": (FILM_TITLE + " · A StrandKit film by Hanish Keloth",
               "Watch a hair mask mistake stripes for hair. This 27-second animation shows one synthetic portrait and the results across 103 portraits and three training seeds."),
+    "explore/": ("What fools a hair mask? · StrandKit mask explorer",
+                 "Compare 8,240 precomputed hair segmentation masks across 103 synthetic portraits. Inspect each mistake by test object, model and training seed."),
 }
-# Only add persistent identifiers after the archive has issued them.
-DOI = ""
+# The version DOI identifies the archived paper. The software and CSV are separate.
+DOI = "10.5281/zenodo.25569109"
 
 
 def article():
@@ -84,6 +86,13 @@ def meta(path):
     url = SITE + path
     if path == "paper/":
         item = article()
+    elif path == "explore/":
+        item = {"@type": "WebApplication", "name": "StrandKit mask explorer", "url": url,
+                "description": desc, "author": PERSON, "applicationCategory": "EducationalApplication",
+                "operatingSystem": "Any", "isAccessibleForFree": True, "image": PNG,
+                "browserRequirements": "JavaScript, WebP, Canvas and DecompressionStream",
+                "isBasedOn": {"@type": "Dataset", "name": "StrandKit occlusion measurements", "url": DATA},
+                "citation": {"@type": "ScholarlyArticle", "url": PAPER, "identifier": DOI, "name": TITLE}}
     elif path == "film/":
         item = {
             "@type": "VideoObject", "@id": FILM + "#film", "name": FILM_TITLE,
@@ -104,7 +113,7 @@ def meta(path):
             "keywords": ["computer vision", "hair segmentation", "occlusion", "synthetic portraits"],
             "measurementTechnique": "Share of the opaque object interior labeled hair at a 0.5 threshold",
             "variableMeasured": ["Interior false positive fraction", "Exterior IoU", "Exterior recall"],
-            "citation": {"@type": "ScholarlyArticle", "name": TITLE, "url": PAPER, "author": PERSON},
+            "citation": {"@type": "ScholarlyArticle", "name": TITLE, "url": PAPER, "identifier": DOI, "author": PERSON},
             "isBasedOn": CODE + "research/mixed.json",
             "distribution": [{"@type": "DataDownload", "contentUrl": DATA + "occlusion.csv",
                               "encodingFormat": "text/csv", "name": "Per-portrait measurements"}],
@@ -220,7 +229,7 @@ def build():
 <strong>1.78%</strong> of a solid tilted rectangle as hair. With stripes on that same shape, the mean rose to
 <strong>60.26%</strong>. Both measurements use the same position, angle, size and training seeds.</p>
 <div class="download"><a class="primary" href="occlusion.csv" download>Download CSV · 8,240 rows</a>
-<a href="occlusion.csv.sha256">SHA-256</a><a href="../#stripes">Try one case ↗</a></div>
+<a href="occlusion.csv.sha256">SHA-256</a><a href="../explore/">Inspect all 8,240 masks ↗</a></div>
 <p class="source">On Hugging Face · <a href="{MEASUREMENTS}">Browse the dataset</a> · <a href="{WEIGHTS}">Get the model weights</a></p>
 </section>
 <section id="results"><h2>What changes with texture?</h2>
@@ -251,7 +260,7 @@ The <a href="{CODE}research/mixed.json">raw measurements</a> and
 <a href="{REPO}/tree/v0.1.0/research">reproduction code</a> are public. The
 <a href="{RELEASE}">full release</a> includes all 264 reduced synthetic examples, including training and development data.</p>
 <p>Keloth, H. (2026). <a href="../paper/"><i>{TITLE}</i></a>. StrandKit Research, technical preprint 01.
-Data licensed under <a href="{CC}">CC BY 4.0</a>.</p>
+<a href="https://doi.org/{DOI}">DOI {DOI}</a>. Data licensed under <a href="{CC}">CC BY 4.0</a>.</p>
 <p class="source"><a href="../paper/citation.bib">BibTeX</a> · <a href="../paper/citation.ris">RIS</a> · <a href="{REPO}/blob/main/paper/discovery.py">CSV export source</a></p></section>""")
     page("publications/", f"""
 <section><div class="kicker">Computer vision · Publications</div><h1>Hanish Keloth</h1>
@@ -261,7 +270,7 @@ Data licensed under <a href="{CC}">CC BY 4.0</a>.</p>
 </section>
 <section id="strandkit"><div class="kicker">Technical preprint 01 · 23 December 2026</div>
 <h2><a class="title" href="../paper/">{TITLE}</a></h2>
-<p class="profile">Hanish Keloth · StrandKit Research</p>
+<p class="profile">Hanish Keloth · StrandKit Research · <a href="https://doi.org/{DOI}">DOI {DOI}</a></p>
 <p>The study compares a CPU hair mask refiner with the base segmenter and tests nine training runs against eight opaque objects. It reports results on 20 earlier synthetic portraits and 103 additional portraits separately.</p>
 <p>In the additional set, average overlap with estimated hair masks rose from 0.8555 to 0.9005 with the original refiner. The same refiner also selected 86.7% of a dark rectangle as hair. Training on solid objects reduced some errors, but patterned objects remained difficult.</p>
 <p class="note">AI-assisted research. This work has not been peer reviewed. Real-camera performance remains unmeasured.</p>
@@ -270,7 +279,7 @@ Data licensed under <a href="{CC}">CC BY 4.0</a>.</p>
 </section>
 <section><h2>Try the experiment</h2>
 <p>Use <a href="../#solid">a solid rectangle</a> and then <a href="../#stripes">a striped one</a> on portrait B070. Both links use the Flat model and seed 6217. Compare that single case with the full dataset.</p>
-<div class="download"><a href="../film/">Watch the film</a><a href="../data/">Explore the dataset</a><a href="{REPO}">Training code</a><a href="{WEIGHTS}">Model weights</a></div>
+<div class="download"><a href="../film/">Watch the film</a><a href="../explore/">Compare masks</a><a href="../data/">Dataset</a><a href="{REPO}">Training code</a><a href="{WEIGHTS}">Model weights</a></div>
 <p class="source">Discuss this experiment on <a href="{LINKEDIN}">LinkedIn</a> or <a href="{X_POST}">X</a>.</p>
 </section>""")
     example = next(row for row in payload["rows"] if row["key"] == "B070")
@@ -295,7 +304,7 @@ Data licensed under <a href="{CC}">CC BY 4.0</a>.</p>
   <a href="strandkit-wide.mp4">Download the 27-second film</a>
 </video>
 <p class="note" id="film-caption">A hair mask labels each pixel as hair or background. What happens when a solid object covering the hair gets stripes?</p>
-<div class="download"><a class="primary" href="../#stripes">Try this example ↗</a>
+<div class="download"><a class="primary" href="../explore/">Inspect the masks ↗</a>
 <a href="#transcript">Read the transcript</a><a href="../data/#results">See all results</a></div>
 </section>
 <section id="transcript"><h2>Visual transcript</h2>
@@ -318,12 +327,12 @@ Data licensed under <a href="{CC}">CC BY 4.0</a>.</p>
 <a href="{RELEASE}">Code and synthetic inputs</a></p>
 <p class="source">Join the discussion on <a href="{LINKEDIN}">LinkedIn</a> or <a href="{X_POST}">X</a>.</p>
 </section>""")
-    src = ROOT / "demo/index.html"
     start, end = "<!-- discovery:start -->", "<!-- discovery:end -->"
-    text = src.read_text(encoding="utf-8")
-    assert text.count(start) == text.count(end) == 1
-    write("demo/index.html", text.split(start)[0] + start + "\n    " + meta("").replace("\n", "\n    ") +
-          "\n    " + end + text.split(end)[1])
+    for src, page_id in [("demo/index.html", ""), ("explore/index.html", "explore/")]:
+        text = (ROOT / src).read_text(encoding="utf-8")
+        assert text.count(start) == text.count(end) == 1
+        write(src, text.split(start)[0] + start + "\n    " + meta(page_id).replace("\n", "\n    ") +
+              "\n    " + end + text.split(end)[1])
     video = f"""
 <video:video>
   <video:thumbnail_loc>{POSTER}</video:thumbnail_loc>
@@ -352,6 +361,8 @@ Data licensed under <a href="{CC}">CC BY 4.0</a>.</p>
 ## Primary sources
 
 - [{TITLE}]({PAPER}): Full paper, methods, limitations and references.
+- [Version DOI {DOI}](https://doi.org/{DOI}): Open preprint by Hanish Keloth on Zenodo.
+- [Interactive mask explorer]({SITE}explore/): All 8,240 binary outputs with individual measurements and paired comparisons.
 - [Author and publications]({PROFILE}): Hanish Keloth’s publication record for this project.
 - [Occlusion measurements]({DATA}): 8,240 observations on 103 synthetic portraits, eight objects and ten model outputs.
 - [CSV]({DATA}occlusion.csv): Individual measurements, CC BY 4.0.

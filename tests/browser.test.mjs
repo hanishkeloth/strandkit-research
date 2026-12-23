@@ -200,10 +200,95 @@ test(
       };
       await paperShot('paper-narrow', 320);
       await paperShot('paper', 1024);
-      for (const section of ['publications/', 'data/', 'film/']) {
+      for (const section of ['publications/', 'data/', 'explore/', 'film/']) {
         await p.goto(url.href + section);
         assert.equal(await q('link[rel="canonical"]').getAttribute('href'),
           'https://hanishkeloth.github.io/strandkit-research/' + section);
+        if(section==='explore/') {
+          const settled=async()=> {
+            await displayed('#cases[aria-busy="false"]');
+            assert.equal(await q('#failure').isVisible(),false);
+          };
+          const label=(name,value)=>q('input[name="'+name+'"][value="'+value+'"] + span');
+          await settled();
+          assert.equal(await q('#rate0').textContent(),'0.35%');
+          assert.equal(await q('#rate1').textContent(),'85.72%');
+          assert.deepEqual(await q('#bars .selected span').allTextContents(),['1.78%','60.26%']);
+          const hash=p.url();
+          await click('#zoom');
+          await settled();
+          assert(p.url().endsWith('/zoom'));
+          assert.equal(await q('#rate1').textContent(),'85.72%');
+          await shot('explore-zoom');
+          await click('#zoom');
+          await settled();
+          assert.equal(p.url(),hash);
+          await q('#portrait').selectOption('103');
+          await settled();
+          await click('#next');
+          await settled();
+          assert.equal(await q('#portrait').inputValue(),'1');
+          assert.deepEqual(await q('#bars .selected span').allTextContents(),['1.78%','60.26%']);
+          await click('#prev');
+          await settled();
+          assert.equal(await q('#portrait').inputValue(),'103');
+          for(const model of ['Base','Standard','Flat','Mixed']) {
+            await label('model',model).click();
+            assert.equal(await q('#seed').isDisabled(), model==='Base');
+            for(const pair of ['box','oval','tone','pattern']) {
+              await q('#pair').selectOption(pair);
+              await settled();
+              if(model!=='Base') {
+                await q('#seed').selectOption('6219');
+                await settled();
+              }
+            }
+          }
+          await label('view','input').click();
+          await settled();
+          await label('view','mask').click();
+          await settled();
+          await q('summary').click();
+          assert.equal(await q('#measure tr').count(),20);
+          assert.equal(await q('#measure tr.active').count(),2);
+          await q('#item').focus();
+          await p.keyboard.press('Home');
+          await p.waitForFunction(()=>document.querySelector('#portrait').value==='1');
+          await settled();
+          await p.goto(hash);
+          await p.waitForFunction(()=>document.querySelector('#portrait').value==='70');
+          await settled();
+          assert.equal(await q('#rate1').textContent(),'85.72%');
+          await q('summary').click();
+          await click('#reset');
+          await settled();
+          await shot('explore-mobile');
+          for(const width of [360,390,560,600,760,834,900,1024,1280]) {
+            await p.setViewportSize({width,height:925});
+            assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Overflow at '+width);
+          }
+          await shot('explore-desktop');
+          await label('view','mask').click();
+          await settled();
+          await shot('mask-desktop');
+          await label('view','error').click();
+          await settled();
+          assert.equal(await p.evaluate(()=>window.sim.requests.length),0);
+          await p.route('**/data/occlusion.csv',async r=>{
+            const response=await r.fetch();
+            const text=await response.text();
+            const body=text.replace(/B070,stripeBox,Flat,6217,3438,[^,]+,/,'B070,stripeBox,Flat,6217,3438,0,');
+            assert.notEqual(body,text);
+            await r.fulfill({response,body});
+          });
+          await p.reload();
+          await displayed('#failure');
+          assert.equal(await q('#cases figure').first().getAttribute('aria-hidden'),'true');
+          assert.match(await q('#failure').innerText(),/could not be verified/);
+          await p.unroute('**/data/occlusion.csv');
+          await p.reload();
+          await settled();
+        }
         await paperShot(section.slice(0,-1), 990);
         await paperShot(section.slice(0,-1) + '-narrow', 320);
       }

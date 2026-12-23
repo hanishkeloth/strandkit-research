@@ -44,6 +44,8 @@ export function buildProbe(condition) {
     }
   return {
     count: core.length,
+    // Give visualizations a copy of the exact output pixels used by fraction().
+    coreIndices: () => Uint32Array.from(core),
     visible,
     area: cover.reduce((a, b) => a + b, 0),
     apply(frame) {

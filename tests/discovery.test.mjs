@@ -46,7 +46,7 @@ test('The public table reproduces all object error rates without counting Base t
 test('Canonical study pages have consistent author, citations and public links without scripts', () => {
   const pages={'demo/index.html':['','WebApplication'],'paper/index.html':['paper/','ScholarlyArticle'],
     'data/index.html':['data/','Dataset'],'publications/index.html':['publications/','ProfilePage'],
-    'film/index.html':['film/','VideoObject']};
+    'film/index.html':['film/','VideoObject'],'explore/index.html':['explore/','WebApplication']};
   const sitemap=read('sitemap.xml');
   assert.equal([...sitemap.matchAll(/<loc>/g)].length,Object.keys(pages).length);
   for (const [file,[path,kind]] of Object.entries(pages)) {
@@ -84,6 +84,14 @@ test('Canonical study pages have consistent author, citations and public links w
       assert.equal(markup.encoding.contentUrl,root+'paper/strandkit.pdf');
       assert(html.includes('name="citation_pdf_url" content="'+markup.encoding.contentUrl+'"'));
       assert(html.includes('name="citation_author" content="Hanish Keloth"'));
+      const doi='10.5281/zenodo.25569109';
+      assert.equal(markup.identifier,doi);
+      assert(html.includes('name="citation_doi" content="'+doi+'"'));
+      assert(html.includes('href="https://doi.org/'+doi+'"'));
+      assert(read('paper/citation.bib').includes('doi = {'+doi+'}'));
+      assert(read('paper/citation.ris').includes('DO  - '+doi));
+      const [software,preprint]=read('CITATION.cff').split('preferred-citation:');
+      assert(preprint.includes('doi: "'+doi+'"') && !software.includes(doi));
     }
   }
   const png=readFileSync('demo/strandkit-preview.png');

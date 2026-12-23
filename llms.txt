@@ -5,6 +5,8 @@
 ## Primary sources
 
 - [Hair mask refinement under occlusion](https://hanishkeloth.github.io/strandkit-research/paper/): Full paper, methods, limitations and references.
+- [Version DOI 10.5281/zenodo.25569109](https://doi.org/10.5281/zenodo.25569109): Open preprint by Hanish Keloth on Zenodo.
+- [Interactive mask explorer](https://hanishkeloth.github.io/strandkit-research/explore/): All 8,240 binary outputs with individual measurements and paired comparisons.
 - [Author and publications](https://hanishkeloth.github.io/strandkit-research/publications/): Hanish Keloth’s publication record for this project.
 - [Occlusion measurements](https://hanishkeloth.github.io/strandkit-research/data/): 8,240 observations on 103 synthetic portraits, eight objects and ten model outputs.
 - [CSV](https://hanishkeloth.github.io/strandkit-research/data/occlusion.csv): Individual measurements, CC BY 4.0.

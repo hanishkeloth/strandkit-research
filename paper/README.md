@@ -2,7 +2,7 @@
 
 Hanish Keloth · 23 December 2026 · Technical preprint 01
 
-Read the [PDF](strandkit.pdf) or the [HTML version](https://hanishkeloth.github.io/strandkit-research/paper/). A [BibTeX entry](citation.bib) and [CITATION.cff](../CITATION.cff) are included. The work has no assigned DOI and has not been peer reviewed.
+Read the [PDF](strandkit.pdf) or the [HTML version](https://hanishkeloth.github.io/strandkit-research/paper/). The archived preprint is [DOI 10.5281/zenodo.25569109](https://doi.org/10.5281/zenodo.25569109). The [BibTeX entry](citation.bib), [RIS record](citation.ris) and [CITATION.cff](../CITATION.cff) cite this version. It has not been peer reviewed.
 
 ## Rebuild
 

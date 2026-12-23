@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self'">
+  <!-- discovery:start -->
+    <title>What fools a hair mask? · StrandKit mask explorer</title>
+    <link rel="canonical" href="https://hanishkeloth.github.io/strandkit-research/explore/">
+    <link rel="author" href="https://hanishkeloth.github.io/strandkit-research/publications/">
+    <link rel="sitemap" type="application/xml" href="https://hanishkeloth.github.io/strandkit-research/sitemap.xml">
+    <meta name="description" content="Compare 8,240 precomputed hair segmentation masks across 103 synthetic portraits. Inspect each mistake by test object, model and training seed.">
+    <meta name="author" content="Hanish Keloth">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@hanishkeloth">
+    <meta name="twitter:title" content="What fools a hair mask? · StrandKit mask explorer">
+    <meta name="twitter:description" content="Compare 8,240 precomputed hair segmentation masks across 103 synthetic portraits. Inspect each mistake by test object, model and training seed.">
+    <meta name="twitter:image" content="https://hanishkeloth.github.io/strandkit-research/demo/strandkit-preview.png">
+    <meta name="twitter:image:alt" content="The Flat model marked 1.78% of a solid rectangle and 60.26% of its striped counterpart as hair. Means across 103 synthetic portraits and three seeds.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="StrandKit Research">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="What fools a hair mask? · StrandKit mask explorer">
+    <meta property="og:description" content="Compare 8,240 precomputed hair segmentation masks across 103 synthetic portraits. Inspect each mistake by test object, model and training seed.">
+    <meta property="og:url" content="https://hanishkeloth.github.io/strandkit-research/explore/">
+    <meta property="og:image" content="https://hanishkeloth.github.io/strandkit-research/demo/strandkit-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:alt" content="The Flat model marked 1.78% of a solid rectangle and 60.26% of its striped counterpart as hair. Means across 103 synthetic portraits and three seeds.">
+    <script type="application/ld+json">{"@type":"WebApplication","name":"StrandKit mask explorer","url":"https://hanishkeloth.github.io/strandkit-research/explore/","description":"Compare 8,240 precomputed hair segmentation masks across 103 synthetic portraits. Inspect each mistake by test object, model and training seed.","author":{"@type":"Person","@id":"https://hanishkeloth.github.io/strandkit-research/publications/#author","name":"Hanish Keloth","url":"https://hanishkeloth.github.io/strandkit-research/publications/","sameAs":["https://github.com/hanishkeloth","https://www.linkedin.com/in/hanishkeloth/","https://x.com/hanishkeloth","https://huggingface.co/Hanish"]},"applicationCategory":"EducationalApplication","operatingSystem":"Any","isAccessibleForFree":true,"image":"https://hanishkeloth.github.io/strandkit-research/demo/strandkit-preview.png","browserRequirements":"JavaScript, WebP, Canvas and DecompressionStream","isBasedOn":{"@type":"Dataset","name":"StrandKit occlusion measurements","url":"https://hanishkeloth.github.io/strandkit-research/data/"},"citation":{"@type":"ScholarlyArticle","url":"https://hanishkeloth.github.io/strandkit-research/paper/","identifier":"10.5281/zenodo.25569109","name":"Hair mask refinement under occlusion"},"@context":"https://schema.org"}</script>
+    <!-- discovery:end -->
+  <link rel="icon" href="../demo/mark.svg">
+  <link rel="stylesheet" href="lab.css">
+  <script type="module" src="lab.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="../"><img src="../demo/mark.svg" width="31" height="31" alt="">StrandKit Research</a>
+  <nav aria-label="Study"><a href="../film/">Film</a><a href="../data/">Data</a><a href="../paper/">Paper</a><a href="https://github.com/hanishkeloth/strandkit-research">Code ↗</a></nav>
+</header>
+<main>
+  <div class="intro">
+    <div>
+      <p class="kicker">Hair segmentation <span> / </span> Mask explorer</p>
+      <h1>What fools a <em>hair mask?</em></h1>
+      <p>These patches cover the hair. Every pixel labeled hair inside a patch is a mistake.</p>
+    </div>
+    <a class="byline" href="../publications/">Hanish Keloth ↗</a>
+  </div>
+  <noscript><p>JavaScript is needed to inspect the masks. The <a href="../data/">full results table</a> works without it.</p></noscript>
+  <p role="alert" id="failure" hidden></p>
+  <fieldset id="controls" disabled>
+    <legend class="sr">Choose the comparison</legend>
+    <div class="tools">
+      <label for="pair">Patch pair
+        <select id="pair">
+          <option value="box">Solid vs. striped rectangle</option>
+          <option value="oval">Solid vs. striped oval</option>
+          <option value="tone">Dark vs. light rectangle</option>
+          <option value="pattern">Checks vs. gradient</option>
+        </select>
+      </label>
+      <fieldset><legend>Model</legend><div class="tabs">
+        <label><input type="radio" name="model" value="Base"><span>Base</span></label>
+        <label><input type="radio" name="model" value="Standard"><span>Standard</span></label>
+        <label><input type="radio" name="model" value="Flat" checked><span>Flat</span></label>
+        <label><input type="radio" name="model" value="Mixed"><span>Mixed</span></label>
+      </div></fieldset>
+      <button id="reset" type="button">Reset</button>
+    </div>
+    <div class="grid">
+      <section class="example" aria-labelledby="one">
+        <div class="subline">
+          <h2 id="one">One portrait</h2>
+          <div class="picker">
+            <button type="button" id="prev" aria-label="Previous portrait">←</button>
+            <select id="portrait" aria-label="Synthetic portrait"><option value="70">B070</option></select>
+            <button type="button" id="next" aria-label="Next portrait">→</button>
+          </div>
+          <label class="seed">Seed <select id="seed"><option>6217</option><option>6218</option><option>6219</option></select></label>
+        </div>
+        <div class="cases" id="cases" aria-busy="true">
+          <figure><canvas width="512" height="512" role="img" id="left" aria-label="First test image"></canvas>
+            <figcaption><span class="label0">Solid</span><strong id="rate0">—</strong><small id="count0"></small></figcaption>
+          </figure>
+          <figure><canvas width="512" height="512" role="img" id="right" aria-label="Second test image"></canvas>
+            <figcaption><span class="label1">Striped</span><strong id="rate1">—</strong><small id="count1"></small></figcaption>
+          </figure>
+          <div id="loading" role="status">Loading study masks…</div>
+        </div>
+        <div class="subline modes">
+          <fieldset><legend class="sr">Image view</legend><div class="tabs">
+            <label><input type="radio" name="view" value="input"><span>Input</span></label>
+            <label><input type="radio" name="view" value="error" checked><span>Errors</span></label>
+            <label><input type="radio" name="view" value="mask"><span>Mask</span></label>
+          </div></fieldset>
+          <button type="button" id="zoom" aria-pressed="false" aria-controls="left right">Zoom to patch</button>
+          <p class="note" id="legend"></p>
+        </div>
+        <p class="sr" id="announce" aria-live="polite"></p>
+      </section>
+      <section class="aggregate" aria-labelledby="all">
+        <h2 id="all">All 103 portraits</h2>
+        <p>Mean patch area mislabeled as hair. Lower is better.</p>
+        <div class="chartkey"><span class="label0">Solid</span><span class="label1">Striped</span></div>
+        <div id="bars"></div>
+        <p id="method" class="note"></p>
+        <p class="note">Each trained model averages three seeds per portrait. The base segmenter runs once. Changing the portrait or seed only changes the example.</p>
+      </section>
+    </div>
+    <section class="strip" aria-labelledby="rangeTitle">
+      <div>
+        <h2 id="rangeTitle">How much does it vary?</h2>
+        <p id="explain"></p>
+      </div>
+      <div class="range">
+        <div class="change"><strong id="changed"></strong><span id="focusCase"></span></div>
+        <div class="ticks">
+          <svg id="plot" role="img" aria-label="Differences in error by portrait" viewBox="0 0 1030 200" preserveAspectRatio="none"></svg>
+          <input type="range" id="item" min="1" max="103" value="70" aria-label="Explore portrait differences">
+        </div>
+        <div class="axis"><span>B001</span><span>Drag or use arrow keys</span><span>B103</span></div>
+      </div>
+    </section>
+    <details>
+      <summary>Check the measurements for <span id="table-title">B070</span></summary>
+      <p>Interior error counts pixels inside the patch core at a 0.5 probability threshold. Outside the patch, overlap and recall use estimated masks and exclude a padded boundary. Higher exterior scores indicate closer agreement with those estimates.</p>
+      <div class="table" tabindex="0" role="region" aria-label="Measurements for this portrait">
+        <table><thead><tr><th>Patch</th><th>Model</th><th>Seed</th><th>Error</th><th>Exterior IoU</th><th>Exterior recall</th></tr></thead><tbody id="measure"></tbody></table>
+      </div>
+      <a id="csv" href="../data/occlusion.csv" download>Download all 8,240 rows (CSV)</a>
+    </details>
+  </fieldset>
+  <section class="end">
+    <div><h2>What does the test show?</h2><p>Each pair uses the same shape, angle and position. Only the fill changes. With Flat training, the mean error rose from 1.78% on solid tilted rectangles to 60.26% on striped ones.</p></div>
+    <div><h2>What are the limits?</h2><p>These are precomputed masks from synthetic adult portraits. Preview images are compressed for display after inference. The study cannot establish real-camera accuracy. <a href="../paper/">Read the AI-assisted preprint</a>.</p></div>
+  </section>
+</main>
+<footer><a href="../#stripes">Run the CPU demo ↗</a><a href="https://huggingface.co/Hanish/strandkit-hair-mask-refiner">Model weights ↗</a><a href="https://huggingface.co/datasets/Hanish/strandkit-occlusion">Dataset ↗</a><a href="../publications/">Hanish Keloth</a></footer>
+</body>
+</html>

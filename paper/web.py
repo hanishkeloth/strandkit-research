@@ -109,7 +109,7 @@ def refs(rows):
 def finish(path, author, title):
     html.append(f"""<p class="source"><a href="https://creativecommons.org/licenses/by/4.0/">Paper and project data © 2026 {e(author)} · CC BY 4.0</a></p>
 </section></article></main>
-<footer><a href="../#stripes">Try the demo</a><a href="../film/">Watch the film</a><a href="../data/">Download data</a>
+<footer><a href="../#stripes">Try the demo</a><a href="../explore/">Inspect masks</a><a href="../film/">Watch the film</a><a href="../data/">Download data</a>
 <a href="../publications/">Publications</a><a href="citation.bib">BibTeX</a><a href="citation.ris">RIS</a>
 <a href="strandkit.pdf">Download PDF</a></footer>
 </body></html>""")

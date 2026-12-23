@@ -19,6 +19,7 @@ keywords:
 preferred-citation:
   type: report
   title: "Hair mask refinement under occlusion"
+  doi: "10.5281/zenodo.25569109"
   authors:
     - family-names: Keloth
       given-names: Hanish

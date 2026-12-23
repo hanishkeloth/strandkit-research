@@ -4,11 +4,13 @@
 
 [**Try the demo**](https://hanishkeloth.github.io/strandkit-research/) · [Read the preprint](https://hanishkeloth.github.io/strandkit-research/paper/) · [Download the PDF](https://hanishkeloth.github.io/strandkit-research/paper/strandkit.pdf) · [Reproduce the experiments](research/README.md)
 
-**Hanish Keloth** · Technical preprint · 23 December 2026
+**Hanish Keloth** · Technical preprint · 23 December 2026 · [DOI 10.5281/zenodo.25569109](https://doi.org/10.5281/zenodo.25569109)
 
 [Run the striped rectangle test](https://hanishkeloth.github.io/strandkit-research/#stripes) · [Explore 8,240 measurements](https://hanishkeloth.github.io/strandkit-research/data/) · [Author and publications](https://hanishkeloth.github.io/strandkit-research/publications/)
 
 [Watch the 27-second film or read the transcript](https://hanishkeloth.github.io/strandkit-research/film/) · [Model weights on Hugging Face](https://huggingface.co/Hanish/strandkit-hair-mask-refiner) · [Dataset on Hugging Face](https://huggingface.co/datasets/Hanish/strandkit-occlusion)
+
+[**Inspect all 8,240 masks**](https://hanishkeloth.github.io/strandkit-research/explore/) · Compare paired objects, change the portrait and see which pixels were counted. The explorer uses precomputed mask decisions, with display copies of the synthetic inputs. The separate CPU demo above runs inference in your browser.
 
 | Synthetic portrait B055 | MediaPipe | StrandKit | Reference cutout |
 |:--:|:--:|:--:|:--:|
@@ -72,7 +74,7 @@ This is a segmentation and appearance research project. It does not generate hai
 
 ## Cite and reuse
 
-Hanish Keloth. *Hair mask refinement under occlusion*. StrandKit Research, technical preprint 01, 2026. [BibTeX](paper/citation.bib) · [Citation metadata](CITATION.cff)
+Hanish Keloth. *Hair mask refinement under occlusion*. StrandKit Research, technical preprint 01, 2026. [Zenodo](https://doi.org/10.5281/zenodo.25569109) · [BibTeX](paper/citation.bib) · [Citation metadata](CITATION.cff)
 
 Original software and StrandKit refiner weights use [Apache 2.0](LICENSE). The paper, research measurements, figures and synthetic project data use [CC BY 4.0](LICENSE-CC-BY-4.0.txt) where applicable. Third-party files retain their own terms. Keep the [notice](NOTICE) and [attributions](THIRD_PARTY.md) with redistributions.
 

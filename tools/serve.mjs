@@ -19,6 +19,7 @@ const types = {
   '.json': 'application/json',
   '.pdf': 'application/pdf',
   '.mp4': 'video/mp4',
+  '.bin': 'application/octet-stream',
   '.vtt': 'text/vtt; charset=utf-8',
   '.xml': 'application/xml; charset=utf-8',
   '.csv': 'text/csv; charset=utf-8',
@@ -52,9 +53,10 @@ const server = http.createServer(async (req, res) => {
     if (!reqPath.startsWith(prefix)) return done(404);
     let name = reqPath.slice(prefix.length);
     if (!name || name === 'index.html') name = 'demo/index.html';
-    if (['paper/', 'publications/', 'data/', 'film/'].includes(name)) name += 'index.html';
+    if (['paper/', 'publications/', 'data/', 'film/', 'explore/'].includes(name)) name += 'index.html';
     const trial = /^research\/pairs\/6217-(?:refit|covers|mixed)\/correction\.tflite$/.test(name);
-    const resource = ['llms.txt', 'sitemap.xml', 'publications/index.html', 'data/index.html',
+    const resource = /^explore\/(?:cases-[0-8]\.bin|lab\.js|lab\.css|index\.html)$/.test(name) ||
+      ['llms.txt', 'sitemap.xml', 'publications/index.html', 'data/index.html',
       'data/occlusion.csv', 'data/occlusion.csv.sha256', 'film/index.html',
       'film/poster.png', 'film/descriptions.vtt', 'film/strandkit-wide.mp4',
       'film/strandkit-portrait.mp4'].includes(name);
